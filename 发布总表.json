@@ -56,6 +56,20 @@
     "image_sha256": "0354bb6f83b9bd8730655773d6d9c2c4a90d0c41e02b0a1d8691c2276b8db0d6"
   },
   {
+    "id": "由心咨询_016",
+    "group": "由心咨询",
+    "number": "016",
+    "image": "由心咨询_016.jpg",
+    "text": "由心咨询_016.txt",
+    "caption": "#由心咨询\n你正在经历一种情绪，还是你就是那份情绪？",
+    "quote": "“我是”当下这一刻的存在，是安排体验生活的意识，非体验本身。",
+    "signature": "米杉《由心咨询》第一章扎根本性",
+    "photo": "https://www.pexels.com/photo/shadow-of-plant-on-white-wall-10141350/",
+    "photographer": "le john",
+    "duplicate_of": "",
+    "image_sha256": "f86021e09870772bc913e5f786cf83db22c6ce9cf8f46246991afbf4eee40c36"
+  },
+  {
     "id": "由心咨询_030",
     "group": "由心咨询",
     "number": "030",
@@ -82,6 +96,34 @@
     "photographer": "Courtney Sargent",
     "duplicate_of": "",
     "image_sha256": "6eefa5393bab02b5f9d7af3af88fe7630aa1e9caf170b904e5d616d25c45fb50"
+  },
+  {
+    "id": "由心咨询_057",
+    "group": "由心咨询",
+    "number": "057",
+    "image": "由心咨询_057.jpg",
+    "text": "由心咨询_057.txt",
+    "caption": "#由心咨询\n想回到内在力量空间，可以怎样对待自己？",
+    "quote": "“内在父母”是我们可以真诚地表达关爱、无条件接纳、没有任何评判的那一部分。进入我们的内在父母，就是“回到我们内在力量空间”的另一种表达。内在父母是以心灵为中心的爱与信心的内在空间。它保持着与我们内在资源的联结，平和而快乐，热情而有信心。",
+    "signature": "米杉《由心咨询》第五章 锚定资源：联结内在父母",
+    "photo": "https://www.pexels.com/photo/a-green-plant-near-the-white-wall-6928488/",
+    "photographer": "cottonbro studio",
+    "duplicate_of": "",
+    "image_sha256": "948c0c1cdc64194cee782c9df71d26223115ac3716b617bae392885e5994a556"
+  },
+  {
+    "id": "由心咨询_059",
+    "group": "由心咨询",
+    "number": "059",
+    "image": "由心咨询_059.jpg",
+    "text": "由心咨询_059.txt",
+    "caption": "#由心咨询\n恐惧浮现时，怎样陪自己与感受待在一起？",
+    "quote": "康复与转化蕴藏在可以如此对话的能力中：“我感觉到你的感受，我与你在一起......让我们一起呼吸进入那个感受，让我们把感受放大一些......没有恐惧......只是呼吸......这只是一种感受，只是能量......让我们把这个能量转移到我的内心......”",
+    "signature": "米杉《由心咨询》第五章 锚定资源：联结内在父母",
+    "photo": "https://www.pexels.com/photo/breathtaking-mountain-sunrise-over-misty-valley-31716802/",
+    "photographer": "Marcelo Mora",
+    "duplicate_of": "",
+    "image_sha256": "286b355f77d210b87da52c917b0bde4d49527b54151b202d5abeafc541c06e9c"
   },
   {
     "id": "由心咨询_060",
@@ -124,6 +166,34 @@
     "photographer": "Lan Yao",
     "duplicate_of": "",
     "image_sha256": "2f259554dc94558d5c453893a1b8f6fb8a9f1ec8a30dc3417c36acc4cb439e6b"
+  },
+  {
+    "id": "由心咨询_075",
+    "group": "由心咨询",
+    "number": "075",
+    "image": "由心咨询_075.jpg",
+    "text": "由心咨询_075.txt",
+    "caption": "#由心咨询\n眼前的难题一直解不开时，回到内在可能带来什么变化？",
+    "quote": "当开始内在工作时，外在的问题不是变得不那么重要了就是突然之间容易处理了。内在工作总是比外在工作更为重要！因为，请记住，我们创造了自己的现实，我们吸引了自己的现实，这是对我们是谁、我们所发出的信息的回应。",
+    "signature": "米杉《由心咨询》第五章 锚定资源：联结内在父母",
+    "photo": "https://www.pexels.com/photo/misty-golden-sunrise-over-lush-hillside-30407736/",
+    "photographer": "Fabián Jiménez Román",
+    "duplicate_of": "",
+    "image_sha256": "189b7f0fa03cad3ebfb4a059bf9eb44a56c766d050c43b38074b63a4b6b941ae"
+  },
+  {
+    "id": "由心咨询_077",
+    "group": "由心咨询",
+    "number": "077",
+    "image": "由心咨询_077.jpg",
+    "text": "由心咨询_077.txt",
+    "caption": "#由心咨询\n想靠近受伤的内在小孩，此刻可以先留意什么？",
+    "quote": "内在小孩在我们的感受中存在，不是在过去，而是在当下。感受是去往创伤记忆的入口。我们感兴趣的是感受，而非对当前“问题”的描述。",
+    "signature": "米杉《由心咨询》第六章 对情绪能量进行工作：会见内在小孩",
+    "photo": "https://www.pexels.com/photo/calm-body-of-water-near-mountain-during-golden-hour-1926872/",
+    "photographer": "Brett Sayles",
+    "duplicate_of": "",
+    "image_sha256": "8dbfeeef672771629e389d8bbf3627698ec66d3521654088c5a384558670c468"
   },
   {
     "id": "由心咨询_080",
@@ -378,6 +448,48 @@
     "image_sha256": "be06d4f38a26387378df339fa6885a7316e24b4a2aca6c8dc10d48679e4247f5"
   },
   {
+    "id": "内在拥抱_017",
+    "group": "内在拥抱",
+    "number": "017",
+    "image": "内在拥抱_017.jpg",
+    "text": "内在拥抱_017.txt",
+    "caption": "#内在拥抱\n当你不再只靠惯性行事，哪一部分的自己可以来掌舵？",
+    "quote": "当人格由高我（Higher self）掌管，人格就能够在其最高最好的水平上运转。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第一章 我不是什么：人格",
+    "photo": "https://www.pexels.com/photo/landscape-photography-of-green-grass-field-during-golden-hour-926995/",
+    "photographer": "Alief Baldwin",
+    "duplicate_of": "",
+    "image_sha256": "89d212c7096f8fe968887d962ce4fb49378bc9d79b9a3eaf6e372c9c30ac2466"
+  },
+  {
+    "id": "内在拥抱_018",
+    "group": "内在拥抱",
+    "number": "018",
+    "image": "内在拥抱_018.jpg",
+    "text": "内在拥抱_018.txt",
+    "caption": "#内在拥抱\n面对眼前的黑暗，什么让你相信自己仍有转变的可能？",
+    "quote": "没有人完全或永远处于黑暗中，阻止我们本性自我存在的内在障碍也不是一个永久或固化的经验。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第一章 我不是什么：人格",
+    "photo": "https://www.pexels.com/photo/tranquil-water-surface-with-sunlight-reflections-38774551/",
+    "photographer": "Letícia Alvares",
+    "duplicate_of": "",
+    "image_sha256": "deea5c401a677408f513c86bba7f730055187967e1f22b3742ab4a5600b948a9"
+  },
+  {
+    "id": "内在拥抱_022",
+    "group": "内在拥抱",
+    "number": "022",
+    "image": "内在拥抱_022.jpg",
+    "text": "内在拥抱_022.txt",
+    "caption": "#内在拥抱\n当一种感受很强烈时，除了被它带走，你还可以站在什么位置？",
+    "quote": "我是观察者，我是那个经验生活的所在，但不必认同为它。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第二章 我是谁：自我",
+    "photo": "https://www.pexels.com/photo/green-parakeet-peeking-through-circular-opening-39300342/",
+    "photographer": "Lara Argento",
+    "duplicate_of": "",
+    "image_sha256": "ab97e28456703010f09a10ad6779bb34bb43b3e6e3e022d07b6596ce79c1abac"
+  },
+  {
     "id": "内在拥抱_023",
     "group": "内在拥抱",
     "number": "023",
@@ -390,6 +502,34 @@
     "photographer": "Lachlan Ross",
     "duplicate_of": "",
     "image_sha256": "53e9b1570a8377aa736b0e87b92a428f6d5e857cd2db8b3886ac67a764777dff"
+  },
+  {
+    "id": "内在拥抱_024",
+    "group": "内在拥抱",
+    "number": "024",
+    "image": "内在拥抱_024.jpg",
+    "text": "内在拥抱_024.txt",
+    "caption": "#内在拥抱\n你以为还在未来的哪一部分自己，已经在此刻存在？",
+    "quote": "我们的高我不只是一个“潜能”，它更是一个在当下的实在，是同样的“我”在另一个实相层面。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第二章 我是谁：自我",
+    "photo": "https://www.pexels.com/photo/serene-sunrise-over-misty-meadow-36742376/",
+    "photographer": "Tonmoy Bhakta",
+    "duplicate_of": "",
+    "image_sha256": "ba46877cdd98a5f62af2c1a5e6be2a1af89c4e24a23fdee53f9bb0034a692bb1"
+  },
+  {
+    "id": "内在拥抱_055",
+    "group": "内在拥抱",
+    "number": "055",
+    "image": "内在拥抱_055.jpg",
+    "text": "内在拥抱_055.txt",
+    "caption": "#内在拥抱\n面对眼前的议题，你可以从自己内在借助什么？",
+    "quote": "我们可以用我们的内在之光解决我们的任何议题。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第四章 能量心理学",
+    "photo": "https://www.pexels.com/photo/view-of-the-portland-head-light-cape-elizabeth-maine-usa-21830588/",
+    "photographer": "Vasilis Karkalas",
+    "duplicate_of": "",
+    "image_sha256": "b3e051a86830559f413815478c99412831b5fb6e9fff1de22e2981bd11d6b8f1"
   },
   {
     "id": "内在拥抱_066",
@@ -418,6 +558,20 @@
     "photographer": "Francesco Ungaro",
     "duplicate_of": "",
     "image_sha256": "505f3185d3142d06e3d25736c756116394f63e00c738926e5f65ff668a7b5a6c"
+  },
+  {
+    "id": "内在拥抱_083",
+    "group": "内在拥抱",
+    "number": "083",
+    "image": "内在拥抱_083.jpg",
+    "text": "内在拥抱_083.txt",
+    "caption": "#内在拥抱\n心理咨询除了处理旧议题，还能为困境打开什么？",
+    "quote": "心理咨询关注治疗未解决的议题，解决困难并且找到创造性的解决办法。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/sunlit-room-with-plant-by-window-in-lviv-37405088/",
+    "photographer": "Alexander Zvir",
+    "duplicate_of": "",
+    "image_sha256": "5d84305c2581be36357fb3031c35c74838b6862e808f6a6af7a5e86d9e2844c3"
   },
   {
     "id": "内在拥抱_123",
