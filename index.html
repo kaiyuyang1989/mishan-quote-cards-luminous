@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f4ef">
+  <title>米杉金句卡片 · 光感升级版</title>
+  <style>
+    :root { --ink:#312c35; --muted:#726a72; --edge:#e9e0df; --ground:#f8f4ef; --accent:#80647a }
+    * { box-sizing:border-box }
+    body { margin:0; color:var(--ink); background:linear-gradient(180deg,#f7eaf0 0,#faf6f0 310px,#f8f4ef 100%); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif }
+    header { max-width:1160px; margin:auto; padding:50px 24px 28px; text-align:center }
+    .brand { font-family:"Songti SC","Noto Serif CJK SC",serif; font-size:20px; letter-spacing:.17em }
+    .rule { width:112px; height:1px; background:var(--ink); margin:14px auto 28px }
+    h1 { font-family:"Songti SC","Noto Serif CJK SC",serif; font-weight:400; font-size:clamp(30px,4vw,46px); line-height:1.35; margin:0 0 10px }
+    header p { color:var(--muted); line-height:1.7; margin:8px 0; font-size:15px }
+    .tools { max-width:1160px; margin:auto; padding:0 24px 22px; display:flex; align-items:center; flex-wrap:wrap; gap:10px }
+    input, select { border:1px solid var(--edge); background:#fffdfb; color:var(--ink); border-radius:8px; padding:11px 13px; font-size:15px }
+    input { flex:1; min-width:210px }
+    #count { color:var(--muted); font-size:14px }
+    main { max-width:1160px; margin:auto; padding:0 24px 48px; display:grid; gap:22px }
+    article { display:grid; grid-template-columns:minmax(280px,440px) minmax(0,1fr); gap:28px; background:#fffdfb; padding:20px; border:1px solid var(--edge); border-radius:13px; box-shadow:0 7px 32px #63575d0b }
+    .poster { display:block; align-self:start }
+    .poster img { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:contain; border-radius:4px }
+    .details { min-width:0; display:flex; flex-direction:column; padding:12px 7px 4px }
+    .id { color:var(--muted); letter-spacing:.07em; font-size:14px }
+    .caption { white-space:pre-line; font-family:"Songti SC","Noto Serif CJK SC",serif; font-size:clamp(22px,2.5vw,29px); line-height:1.7; margin:28px 0; flex:1; overflow-wrap:anywhere }
+    .actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px }
+    button,.actions a { font:inherit; font-size:15px; padding:11px 16px; border-radius:7px; cursor:pointer; text-decoration:none }
+    button { color:#fff; background:var(--accent); border:1px solid var(--accent) }
+    .actions a { color:var(--ink); background:#fff; border:1px solid var(--edge) }
+    .hint { color:var(--muted); font-size:13px; line-height:1.6; margin-top:13px }
+    #more { display:none; margin:4px auto 42px; min-width:140px }
+    footer { text-align:center; color:var(--muted); font-size:13px; padding:0 20px 38px }
+    @media(max-width:730px){header{padding:30px 18px 22px}.tools{padding:0 14px 16px}main{padding:0 14px 30px;gap:15px}article{display:block;padding:12px}.details{padding:16px 5px 5px}.caption{margin:14px 0 24px;font-size:23px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">扎根本性</div><div class="rule" aria-hidden="true"></div>
+    <h1>米杉金句卡片 · 光感升级版</h1>
+    <p>真实摄影、舒展排版和清晰原文。每张海报都配有一条可直接复制的提问。</p>
+    <p id="progress">正在读取已完成的卡片……</p>
+  </header>
+  <section class="tools" aria-label="筛选卡片">
+    <select id="book" aria-label="按书籍筛选"><option value="">全部书籍</option><option value="由心咨询">由心咨询</option><option value="内在拥抱">内在拥抱</option></select>
+    <input id="search" type="search" aria-label="搜索编号和原文" placeholder="搜索编号或卡片原文">
+    <span id="count" aria-live="polite"></span>
+  </section>
+  <main id="cards"></main>
+  <button id="more" type="button">加载更多</button>
+  <footer>图片为 1080 × 1080 原质量 JPG。微信内如无法直接保存，点开图片后长按保存。</footer>
+  <script>
+    let all = [], filtered = [], shown = 0;
+    const pageSize = 24;
+    const cards = document.getElementById('cards');
+    const more = document.getElementById('more');
+    function posterUrl(item){ return '卡片/' + encodeURIComponent(item.image) }
+    function createCard(item){
+      const article = document.createElement('article');
+      const photo = document.createElement('a'); photo.className='poster'; photo.href=posterUrl(item); photo.target='_blank'; photo.rel='noopener'; photo.title='打开高清原图';
+      const img = document.createElement('img'); img.src=posterUrl(item); img.alt=item.group+' · '+item.number; img.loading='lazy'; photo.append(img);
+      const details=document.createElement('div'); details.className='details';
+      const id=document.createElement('div'); id.className='id'; id.textContent=item.group+' · '+item.number;
+      const caption=document.createElement('div'); caption.className='caption'; caption.textContent=item.caption;
+      const actions=document.createElement('div'); actions.className='actions';
+      const copy=document.createElement('button'); copy.type='button'; copy.textContent='复制文案'; copy.onclick=()=>copyCaption(item.caption,copy);
+      const save=document.createElement('a'); save.href=posterUrl(item); save.download=item.image; save.textContent='保存海报';
+      const hint=document.createElement('div'); hint.className='hint'; hint.textContent='图片与文案同编号；点击图片可打开原图。';
+      actions.append(copy,save); details.append(id,caption,actions,hint); article.append(photo,details); return article;
+    }
+    async function copyCaption(value,button){
+      let ok=false;
+      try { await navigator.clipboard.writeText(value); ok=true } catch(e) {}
+      if(!ok){ const area=document.createElement('textarea'); area.value=value; area.style.position='fixed'; area.style.left='-9999px'; document.body.append(area); area.select(); try{ok=document.execCommand('copy')}catch(e){} area.remove() }
+      const original=button.textContent; button.textContent=ok?'已复制':'请长按文案复制'; setTimeout(()=>button.textContent=original,1800);
+    }
+    function appendPage(){ const end=Math.min(shown+pageSize,filtered.length); const fragment=document.createDocumentFragment(); for(;shown<end;shown++)fragment.append(createCard(filtered[shown])); cards.append(fragment); more.style.display=shown<filtered.length?'block':'none' }
+    function filterCards(){ const book=document.getElementById('book').value; const q=document.getElementById('search').value.trim(); filtered=all.filter(item=>(!book||item.group===book)&&(!q||(item.id+' '+item.quote+' '+item.caption).includes(q))); cards.replaceChildren(); shown=0; document.getElementById('count').textContent='找到 '+filtered.length+' 张'; appendPage() }
+    more.onclick=appendPage; document.getElementById('book').onchange=filterCards; document.getElementById('search').oninput=filterCards;
+    fetch('发布总表.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{ all=data; document.getElementById('progress').textContent='已完成 '+all.length+' / 353 张，按验收顺序持续更新。';filterCards() }).catch(()=>{document.getElementById('progress').textContent='卡片暂时无法载入，请稍后刷新。'});
+  </script>
+</body>
+</html>

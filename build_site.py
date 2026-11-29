@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Copy only formally approved V4 JPG/TXT pairs into the independent site."""
+from __future__ import annotations
+
+import hashlib
+import json
+import shutil
+from pathlib import Path
+
+from PIL import Image
+import zxingcpp
+
+ROOT = Path(__file__).resolve().parent
+DELIVERY = Path('/Users/mac/Downloads/米杉著作金句卡片_晨光升级版_发布目录')
+BASE = Path('/Users/mac/Downloads/米杉著作金句卡片_自然光升级版_发布目录/发布总表.json')
+QR = 'http://weixin.qq.com/r/QBPG3qvE6vaVre_990ZS'
+
+
+def read_json(path: Path):
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def sha(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def check_qr(image: Image.Image, ident: str) -> None:
+    for size in (1080, 720, 480):
+        test = image if size == 1080 else image.resize((size, size))
+        found = [result.text for result in zxingcpp.read_barcodes(test)]
+        if QR not in found:
+            raise ValueError(f'{ident}: QR decode failed at {size}px')
+
+
+def main() -> None:
+    approved = read_json(DELIVERY / '已验收编号.json')
+    sources = read_json(DELIVERY / '摄影来源记录.json')
+    if not isinstance(approved, list) or len(set(approved)) != len(approved):
+        raise ValueError('Approved IDs must be a unique list')
+    baseline = {row['id']: row for row in read_json(BASE)}
+    unknown = set(approved) - set(baseline)
+    if unknown:
+        raise ValueError(f'Unknown IDs: {sorted(unknown)}')
+    if set(approved) - set(sources):
+        raise ValueError('Approved IDs missing photo provenance')
+    public = ROOT / '卡片'
+    public.mkdir(exist_ok=True)
+    entries = []
+    for ident in approved:
+        row = baseline[ident].copy()
+        photo = DELIVERY / '卡片' / f'{ident}.jpg'
+        copy = DELIVERY / '卡片' / f'{ident}.txt'
+        if not photo.is_file() or not copy.is_file():
+            raise FileNotFoundError(f'Missing JPG/TXT pair: {ident}')
+        if copy.read_text(encoding='utf-8').strip() != row['caption'].strip():
+            raise ValueError(f'{ident}: caption differs from approved baseline')
+        with Image.open(photo) as im:
+            if im.size != (1080, 1080) or im.format != 'JPEG':
+                raise ValueError(f'{ident}: wrong image size or format')
+            check_qr(im, ident)
+        for source in (photo, copy):
+            destination = public / source.name
+            if not destination.exists() or sha(destination) != sha(source):
+                shutil.copy2(source, destination)
+            if sha(destination) != sha(source):
+                raise ValueError(f'{ident}: site copy differs from delivery file')
+        row['photo'] = sources[ident]['photo_url']
+        row['photographer'] = sources[ident]['photographer']
+        row['image_sha256'] = sha(photo)
+        entries.append(row)
+    (ROOT / '发布总表.json').write_text(json.dumps(entries, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    extras = {p.stem for p in public.glob('*.jpg')} - set(approved)
+    if extras:
+        raise ValueError(f'Unapproved JPGs in site folder: {sorted(extras)}')
+    print(f'Built {len(entries)} approved cards, each with JPG/TXT, QR, and source record.')
+
+
+if __name__ == '__main__':
+    main()
