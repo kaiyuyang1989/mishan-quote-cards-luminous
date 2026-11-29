@@ -78,7 +78,7 @@
     function appendPage(){ const end=Math.min(shown+pageSize,filtered.length); const fragment=document.createDocumentFragment(); for(;shown<end;shown++)fragment.append(createCard(filtered[shown])); cards.append(fragment); more.style.display=shown<filtered.length?'block':'none' }
     function filterCards(){ const book=document.getElementById('book').value; const q=document.getElementById('search').value.trim(); filtered=all.filter(item=>(!book||item.group===book)&&(!q||(item.id+' '+item.quote+' '+item.caption).includes(q))); cards.replaceChildren(); shown=0; document.getElementById('count').textContent='找到 '+filtered.length+' 张'; appendPage() }
     more.onclick=appendPage; document.getElementById('book').onchange=filterCards; document.getElementById('search').oninput=filterCards;
-    fetch('发布总表.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{ all=data; document.getElementById('progress').textContent='已完成 '+all.length+' / 353 张，按验收顺序持续更新。';filterCards() }).catch(()=>{document.getElementById('progress').textContent='卡片暂时无法载入，请稍后刷新。'});
+    fetch('发布总表.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{ all=data; document.getElementById('progress').textContent='已完成 '+all.length+' / 353 张，逐张验收后持续更新。';filterCards() }).catch(()=>{document.getElementById('progress').textContent='卡片暂时无法载入，请稍后刷新。'});
   </script>
 </body>
 </html>

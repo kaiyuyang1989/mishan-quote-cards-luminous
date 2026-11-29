@@ -37,7 +37,8 @@ def main() -> None:
     sources = read_json(DELIVERY / '摄影来源记录.json')
     if not isinstance(approved, list) or len(set(approved)) != len(approved):
         raise ValueError('Approved IDs must be a unique list')
-    baseline = {row['id']: row for row in read_json(BASE)}
+    source_rows = read_json(BASE)
+    baseline = {row['id']: row for row in source_rows}
     unknown = set(approved) - set(baseline)
     if unknown:
         raise ValueError(f'Unknown IDs: {sorted(unknown)}')
@@ -46,7 +47,9 @@ def main() -> None:
     public = ROOT / '卡片'
     public.mkdir(exist_ok=True)
     entries = []
-    for ident in approved:
+    approved_set = set(approved)
+    ordered_ids = [row['id'] for row in source_rows if row['id'] in approved_set]
+    for ident in ordered_ids:
         row = baseline[ident].copy()
         photo = DELIVERY / '卡片' / f'{ident}.jpg'
         copy = DELIVERY / '卡片' / f'{ident}.txt'

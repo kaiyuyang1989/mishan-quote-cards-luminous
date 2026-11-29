@@ -1,5 +1,19 @@
 [
   {
+    "id": "由心咨询_001",
+    "group": "由心咨询",
+    "number": "001",
+    "image": "由心咨询_001.jpg",
+    "text": "由心咨询_001.txt",
+    "caption": "#由心咨询\n当外在处境让你觉得无力时，你愿意先从内在改变什么？",
+    "quote": "本性治疗认为，外部环境主要是一个人内在现实的反应。它旨在带来内在改变，这种内在改变将会吸引或者允许一个更和谐满意的外部现实的到来。它旨在帮助来访者看到他正在完全地创造自己的现实并赋予其力量。",
+    "signature": "米杉《由心咨询》序言",
+    "photo": "https://www.pexels.com/photo/silhouette-of-mountains-under-cloudy-sky-during-twilight-13214245/",
+    "photographer": "Diana ✨",
+    "duplicate_of": "",
+    "image_sha256": "2ef2678abf07694efd1d87832ec11bd51055350da028426689ccc1629fdc1704"
+  },
+  {
     "id": "由心咨询_139",
     "group": "由心咨询",
     "number": "139",
@@ -54,19 +68,5 @@
     "photographer": "Dmytro Koplyk",
     "duplicate_of": "",
     "image_sha256": "735686c4e7004452d8b0986b5ceed644f062f0a9df641f8703a0af6da0707f75"
-  },
-  {
-    "id": "由心咨询_001",
-    "group": "由心咨询",
-    "number": "001",
-    "image": "由心咨询_001.jpg",
-    "text": "由心咨询_001.txt",
-    "caption": "#由心咨询\n当外在处境让你觉得无力时，你愿意先从内在改变什么？",
-    "quote": "本性治疗认为，外部环境主要是一个人内在现实的反应。它旨在带来内在改变，这种内在改变将会吸引或者允许一个更和谐满意的外部现实的到来。它旨在帮助来访者看到他正在完全地创造自己的现实并赋予其力量。",
-    "signature": "米杉《由心咨询》序言",
-    "photo": "https://www.pexels.com/photo/silhouette-of-mountains-under-cloudy-sky-during-twilight-13214245/",
-    "photographer": "Diana ✨",
-    "duplicate_of": "",
-    "image_sha256": "2ef2678abf07694efd1d87832ec11bd51055350da028426689ccc1629fdc1704"
   }
 ]
