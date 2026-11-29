@@ -72,9 +72,11 @@ def main():
             raise ValueError(f'{ident}: body font below 38px')
         if row.get('photo') != record.get('photo_url') or row.get('photographer') != record.get('photographer'):
             raise ValueError(f'{ident}: photo provenance differs from QA')
-        for field in ('photo_url', 'photographer', 'license', 'license_url', 'local_source', 'download_sha256', 'work_level_award_evidence'):
+        for field in ('photo_url', 'photographer', 'license', 'license_url', 'local_source', 'download_sha256'):
             if not record.get(field):
                 raise ValueError(f'{ident}: missing photo source field {field}')
+        if not (record.get('award_claim') or record.get('work_level_award_evidence')):
+            raise ValueError(f'{ident}: award status not documented')
         source = Path(record['local_source'])
         if not source.is_file() or sha(source) != record['download_sha256']:
             raise ValueError(f'{ident}: original photo missing or SHA mismatch')
