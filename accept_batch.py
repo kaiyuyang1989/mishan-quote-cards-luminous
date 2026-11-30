@@ -10,6 +10,7 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -32,6 +33,21 @@ def sha(path: Path):
 
 def photo_key(url: str):
     return url.strip().lower().split('?', 1)[0].rstrip('/')
+
+
+def validate_award(record: dict, ident: str) -> None:
+    """New cards must use the awarded work, rather than a prizewinning photographer."""
+    page = record.get('official_award_page') or record.get('award_page')
+    rank = record.get('work_level_award') or record.get('award_rank')
+    verification = record.get('award_verification') or record.get('work_level_award_evidence')
+    if not page or not rank or not verification:
+        raise ValueError(f'{ident}: missing work-level award page, result, or image match')
+    if re.search(r'(?i)shortlist|selected|finalist|top\s*\d+|入围|精选|未找到|无作品级|不标注', str(rank)):
+        raise ValueError(f'{ident}: selection or unknown award is not a prize')
+    if not re.search(r'(?i)(?:\b(?:1st|2nd|3rd)\s+place\b|\bgrand\s+prize\b|\bwinner\b|\b(?:first|second|third)\s+prize\b|第[一二三]名|[123]等奖)', str(rank)):
+        raise ValueError(f'{ident}: rank does not identify a winner or placed work')
+    if not str(page).startswith('https://'):
+        raise ValueError(f'{ident}: official award page must be HTTPS')
 
 
 def main():
@@ -82,8 +98,7 @@ def main():
         for field in ('photo_url', 'photographer', 'license', 'license_url', 'local_source', 'download_sha256'):
             if not record.get(field):
                 raise ValueError(f'{ident}: missing photo source field {field}')
-        if not (record.get('award_claim') or record.get('work_level_award_evidence')):
-            raise ValueError(f'{ident}: award status not documented')
+        validate_award(record, ident)
         source = Path(record['local_source'])
         if not source.is_file() or sha(source) != record['download_sha256']:
             raise ValueError(f'{ident}: original photo missing or SHA mismatch')
