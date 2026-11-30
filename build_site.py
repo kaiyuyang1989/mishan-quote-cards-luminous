@@ -32,6 +32,20 @@ def check_qr(image: Image.Image, ident: str) -> None:
             raise ValueError(f'{ident}: QR decode failed at {size}px')
 
 
+def mobile_qa_by_image() -> set[tuple[str, str]]:
+    """Only publish images admitted after the phone readability review."""
+    passed = set()
+    for path in (DELIVERY / '验收记录').glob('*.json'):
+        for row in read_json(path).get('checks', []):
+            contrast = row.get('contrast_p10', {})
+            if (row.get('body_font_size', 0) >= 48
+                    and contrast.get('body', 0) >= 7.0
+                    and min(contrast.get('brand', 0), contrast.get('signature', 0)) >= 4.5
+                    and all(row.get('qr_scans', {}).get(str(size)) for size in (1080, 720, 480))):
+                passed.add((row['id'], row['image_sha256']))
+    return passed
+
+
 def main() -> None:
     approved = read_json(DELIVERY / '已验收编号.json')
     sources = read_json(DELIVERY / '摄影来源记录.json')
@@ -44,6 +58,7 @@ def main() -> None:
         raise ValueError(f'Unknown IDs: {sorted(unknown)}')
     if set(approved) - set(sources):
         raise ValueError('Approved IDs missing photo provenance')
+    mobile_qa = mobile_qa_by_image()
     public = ROOT / '卡片'
     public.mkdir(exist_ok=True)
     entries = []
@@ -55,6 +70,8 @@ def main() -> None:
         copy = DELIVERY / '卡片' / f'{ident}.txt'
         if not photo.is_file() or not copy.is_file():
             raise FileNotFoundError(f'Missing JPG/TXT pair: {ident}')
+        if (ident, sha(photo)) not in mobile_qa:
+            raise ValueError(f'{ident}: missing phone readability acceptance for this exact image')
         if copy.read_text(encoding='utf-8').strip() != row['caption'].strip():
             raise ValueError(f'{ident}: caption differs from approved baseline')
         with Image.open(photo) as im:

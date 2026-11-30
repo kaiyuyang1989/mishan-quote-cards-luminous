@@ -11,7 +11,7 @@
     "photo": "https://www.pexels.com/photo/silhouette-of-mountains-under-cloudy-sky-during-twilight-13214245/",
     "photographer": "Diana ✨",
     "duplicate_of": "",
-    "image_sha256": "2ef2678abf07694efd1d87832ec11bd51055350da028426689ccc1629fdc1704"
+    "image_sha256": "cd3b64f032dfef4e7b5ccff98bdc178c8259f7979194e325e8f70e106c05a2c0"
   },
   {
     "id": "由心咨询_006",
@@ -25,7 +25,7 @@
     "photo": "https://www.pexels.com/photo/sea-under-scenic-sky-at-sunset-20451677/",
     "photographer": "Lisa Pinciroli",
     "duplicate_of": "",
-    "image_sha256": "1bf24178d7079d138826bef30311b79769d096c5545a49915160ff5ec9d8d913"
+    "image_sha256": "9e2f3e096be867850ed3585c900a6f9473e3f88093b6ba699331111573a42d13"
   },
   {
     "id": "由心咨询_009",
@@ -39,7 +39,7 @@
     "photo": "https://www.pexels.com/photo/breathtaking-sunrise-over-misty-field-landscape-34699265/",
     "photographer": "Rino Adamo",
     "duplicate_of": "",
-    "image_sha256": "b47f27ea81b38f77ae5fd04c26ab0a1832d533ba4c76839ace2fc220b7b7ac86"
+    "image_sha256": "6d08de05adc2716ac54560130613139fd7b1a1d0c21dff7245d58f4194edad97"
   },
   {
     "id": "由心咨询_013",
@@ -53,7 +53,7 @@
     "photo": "https://www.pexels.com/photo/scenic-view-of-mountain-during-dawn-1881621/",
     "photographer": "Miriam Espacio",
     "duplicate_of": "",
-    "image_sha256": "0354bb6f83b9bd8730655773d6d9c2c4a90d0c41e02b0a1d8691c2276b8db0d6"
+    "image_sha256": "2511f92682b0d669e439c22b17ea92d62f17343e214150ffdab8434093fa5ccc"
   },
   {
     "id": "由心咨询_016",
@@ -67,7 +67,21 @@
     "photo": "https://www.pexels.com/photo/shadow-of-plant-on-white-wall-10141350/",
     "photographer": "le john",
     "duplicate_of": "",
-    "image_sha256": "f86021e09870772bc913e5f786cf83db22c6ce9cf8f46246991afbf4eee40c36"
+    "image_sha256": "7ef7b380de4799d70737011c7dd8af88966bae6c575eea827b56e760db4db660"
+  },
+  {
+    "id": "由心咨询_025",
+    "group": "由心咨询",
+    "number": "025",
+    "image": "由心咨询_025.jpg",
+    "text": "由心咨询_025.txt",
+    "caption": "#由心咨询\n当头脑安静下来，哪些内在能力更容易浮现？",
+    "quote": "当我们思维静止，我们可以对更深层的自我敞开，接受它的指引。我们可以有顿悟、常识、智慧，我们可以发展理解、接纳、交往，我们可以有正确的认识、灵感、直觉。我们可以表现出共情和幽默，成为一面清晰的镜子，赋予力量，给予欣赏，用正确的语言，做正确的事情。",
+    "signature": "米杉《由心咨询》第二章安于当下",
+    "photo": "https://www.pexels.com/photo/a-long-wooden-pier-in-the-middle-of-a-lake-27680754/",
+    "photographer": "Tommes Frites",
+    "duplicate_of": "",
+    "image_sha256": "5093f4b9f97eb63ff41b45bbdc2afc1a0a6c7f3d4126d0748a0cf3f55d699dea"
   },
   {
     "id": "由心咨询_030",
@@ -81,7 +95,21 @@
     "photo": "https://www.pexels.com/photo/a-mountain-valley-in-mist-17477394/",
     "photographer": "Gülşah Aydoğan",
     "duplicate_of": "",
-    "image_sha256": "a9c432ec87ef2943f6847a9b37b8e755692e9317ebe11c73ad32eb613555cdff"
+    "image_sha256": "bfa7d84827c09cae406e6633a547b0a042064856f3c0677bbad37690f20a9219"
+  },
+  {
+    "id": "由心咨询_033",
+    "group": "由心咨询",
+    "number": "033",
+    "image": "由心咨询_033.jpg",
+    "text": "由心咨询_033.txt",
+    "caption": "#由心咨询\n当一个人被真正听见，他更可能放下什么？",
+    "quote": "真正地倾听，积极地倾听，是与他人高质量同在的一种表达，这可以使得他人褪去伪装，表达出任何内心的包袱。",
+    "signature": "米杉《由心咨询》第三章 与来访者面对面 匹配、倾听、镜射、赋力",
+    "photo": "https://www.pexels.com/photo/women-having-a-conversation-at-home-8997942/",
+    "photographer": "PNW Production",
+    "duplicate_of": "",
+    "image_sha256": "cc1747ec35875d920af066423f29f2b3ee77ec8357649790dd9403de32e851ed"
   },
   {
     "id": "由心咨询_048",
@@ -95,7 +123,21 @@
     "photo": "https://www.pexels.com/photo/a-person-walking-on-brown-grass-field-under-the-blue-sky-8025479/",
     "photographer": "Courtney Sargent",
     "duplicate_of": "",
-    "image_sha256": "6eefa5393bab02b5f9d7af3af88fe7630aa1e9caf170b904e5d616d25c45fb50"
+    "image_sha256": "f696f9d496e04f2e07f9f47f25ebb54b5ae9bddeacbc9c608a2fdc7a13fc3c58"
+  },
+  {
+    "id": "由心咨询_052",
+    "group": "由心咨询",
+    "number": "052",
+    "image": "由心咨询_052.jpg",
+    "text": "由心咨询_052.txt",
+    "caption": "#由心咨询\n想让对方更容易听见你，你可以放下什么、说出什么？",
+    "quote": "当我们在负责任的立场而非在受害者的立场进行沟通时，交流变得简单许多。表达感受、需要、开放的要求，没有任何评判和责备，这都使对方更容易听得到。反之，受害者模式会直接导致冲突。",
+    "signature": "米杉《由心咨询》第四章 做出选择：从受害意识到肩负责任",
+    "photo": "https://www.pexels.com/photo/couple-reaching-out-to-each-other-against-the-sky-8204489/",
+    "photographer": "Taryn Elliott",
+    "duplicate_of": "",
+    "image_sha256": "a6e831d96d7f3ba8ff0e54586fa905ddfd40dfab1454d17e3d04810c40a3aeaa"
   },
   {
     "id": "由心咨询_057",
@@ -109,7 +151,7 @@
     "photo": "https://www.pexels.com/photo/a-green-plant-near-the-white-wall-6928488/",
     "photographer": "cottonbro studio",
     "duplicate_of": "",
-    "image_sha256": "948c0c1cdc64194cee782c9df71d26223115ac3716b617bae392885e5994a556"
+    "image_sha256": "e319c7df266df91a56797b7518c2bfaf5b5a20958a76444f86d235cefa86eeac"
   },
   {
     "id": "由心咨询_059",
@@ -123,7 +165,7 @@
     "photo": "https://www.pexels.com/photo/breathtaking-mountain-sunrise-over-misty-valley-31716802/",
     "photographer": "Marcelo Mora",
     "duplicate_of": "",
-    "image_sha256": "286b355f77d210b87da52c917b0bde4d49527b54151b202d5abeafc541c06e9c"
+    "image_sha256": "419a6afa9897976abfc8d436a8b92b11f92069f8231074695e6b23fcccbe7e98"
   },
   {
     "id": "由心咨询_060",
@@ -137,7 +179,7 @@
     "photo": "https://www.pexels.com/photo/stunning-sunrise-reflection-on-calm-lake-36356852/",
     "photographer": "Cara Denison",
     "duplicate_of": "",
-    "image_sha256": "a6ac66788a5a9782c502307c22902fcabf03b24f72a79e8fde8a2cd86b266a2e"
+    "image_sha256": "70f7d42dbb16de93e0d6518ce97ce4e8f235619190e9111b11e71512f9a9fe59"
   },
   {
     "id": "由心咨询_066",
@@ -151,7 +193,7 @@
     "photo": "https://www.pexels.com/photo/serene-sunrise-over-misty-field-landscape-28574015/",
     "photographer": "Violetta B",
     "duplicate_of": "",
-    "image_sha256": "da446fedaaaa55c5b964d3a238257ef80049357e19dca133f62ac3e116ffa836"
+    "image_sha256": "0abaac9bebd29978cd2a61e1b2104453a1f62cff95de84746fc3418ecd47caf0"
   },
   {
     "id": "由心咨询_069",
@@ -165,7 +207,7 @@
     "photo": "https://www.pexels.com/photo/photo-of-a-foggy-pathway-10114964/",
     "photographer": "Lan Yao",
     "duplicate_of": "",
-    "image_sha256": "2f259554dc94558d5c453893a1b8f6fb8a9f1ec8a30dc3417c36acc4cb439e6b"
+    "image_sha256": "ee4387f8811172553490adad93ad94c990c9dc76c4ea1e6748d662e1300794df"
   },
   {
     "id": "由心咨询_075",
@@ -179,7 +221,7 @@
     "photo": "https://www.pexels.com/photo/misty-golden-sunrise-over-lush-hillside-30407736/",
     "photographer": "Fabián Jiménez Román",
     "duplicate_of": "",
-    "image_sha256": "189b7f0fa03cad3ebfb4a059bf9eb44a56c766d050c43b38074b63a4b6b941ae"
+    "image_sha256": "27829122931866e77d13220c33435ee3fb3e2ed56762a4e80c66214f635ee9e1"
   },
   {
     "id": "由心咨询_077",
@@ -193,7 +235,7 @@
     "photo": "https://www.pexels.com/photo/calm-body-of-water-near-mountain-during-golden-hour-1926872/",
     "photographer": "Brett Sayles",
     "duplicate_of": "",
-    "image_sha256": "8dbfeeef672771629e389d8bbf3627698ec66d3521654088c5a384558670c468"
+    "image_sha256": "8f2acf448a0f57bccfa6888c62f56137541652552bacd71e8c5cac938f80ce38"
   },
   {
     "id": "由心咨询_080",
@@ -207,7 +249,7 @@
     "photo": "https://www.pexels.com/photo/serene-woman-in-sunlit-field-of-tall-grass-37692653/",
     "photographer": "Huỳnh Như Mavi",
     "duplicate_of": "",
-    "image_sha256": "4d66b5df6dd34f6cdfb81f0b664987ede7194f72c56e1b356bf112bea4db4db7"
+    "image_sha256": "49a22dc3539cc543c37a886d61e49bce16834a737632a077090f518823d6cd96"
   },
   {
     "id": "由心咨询_084",
@@ -221,7 +263,21 @@
     "photo": "https://www.pexels.com/de-de/foto/hauser-berg-nebel-hoch-18741896/",
     "photographer": "Tobi &Chris",
     "duplicate_of": "",
-    "image_sha256": "10d34ba13477a401adf2234484077df9cab45f38aa644298031c9ea79360f44f"
+    "image_sha256": "a5d27f9c4675174f1d77388a6d515b0bfb79a74dfaa63f9f3eec6e3cf3aff2b5"
+  },
+  {
+    "id": "由心咨询_089",
+    "group": "由心咨询",
+    "number": "089",
+    "image": "由心咨询_089.jpg",
+    "text": "由心咨询_089.txt",
+    "caption": "#由心咨询\n当你期待外界先改变，可以怎样回到真正有力量的地方？",
+    "quote": "转换可以发生在眨眼之间，也可以花费一生的时间......资源在那里等着你去采用，你全部潜在的光亮在那里等你去进入。不会有任何真正的变化来自外界，只有内在资源空间才能带来真正的变化。放松，呼吸......与你自己同在，敞开面对你真实的力量......",
+    "signature": "米杉《由心咨询》第六章 对情绪能量进行工作：会见内在小孩",
+    "photo": "https://www.pexels.com/photo/breathtaking-sunrise-over-misty-alpine-mountains-34095239/",
+    "photographer": "Ahmet Yüksek",
+    "duplicate_of": "",
+    "image_sha256": "f0e87353fe630cc9d28558774de732019fa5331d30ba780706628ee9c1b08c4e"
   },
   {
     "id": "由心咨询_093",
@@ -235,7 +291,7 @@
     "photo": "https://www.pexels.com/photo/stunning-mangrove-trees-in-nusa-tenggara-indonesia-32281031/",
     "photographer": "Cak Pan",
     "duplicate_of": "",
-    "image_sha256": "c6aebbc150d5cce02c31c674f4c762c8560df34f34d0cb632e6f0671669a5d04"
+    "image_sha256": "5e35563f80043de52f555863177a5b91a06b7c9128acd69dc3cf49081e8686de"
   },
   {
     "id": "由心咨询_112",
@@ -249,7 +305,7 @@
     "photo": "https://www.pexels.com/photo/minimalist-concrete-staircase-in-sunlight-40535771/",
     "photographer": "Spain Buddy",
     "duplicate_of": "",
-    "image_sha256": "a334b783f2b07180a8e25f7f89537b269e20f194eff796ca7c74202e5113fde9"
+    "image_sha256": "261f82b2c0b6cd9fc175143e01f3b35166ab1673287e9e2ccc32cb7cec879f4b"
   },
   {
     "id": "由心咨询_118",
@@ -263,7 +319,7 @@
     "photo": "https://www.pexels.com/photo/enchanting-forest-path-with-morning-mist-29451794/",
     "photographer": "Thomas P",
     "duplicate_of": "",
-    "image_sha256": "ddff9990025c9639388bedd476ab9dacd2acc8891191cd026bac66060626d062"
+    "image_sha256": "64dec6a8cebfa019867dc1b93796e42d7de436652112fb0cacde59267efb4376"
   },
   {
     "id": "由心咨询_121",
@@ -277,7 +333,7 @@
     "photo": "https://www.pexels.com/photo/green-plant-in-room-under-sunlight-5257586/",
     "photographer": "Samson Katt",
     "duplicate_of": "",
-    "image_sha256": "7b543ad88d3e46c79942abf0b47650a87cbb23affc8e9086164bb88fd5ac901c"
+    "image_sha256": "8c4f4bf13afbab2055f7bcb467378276f88ea580d7b952fec1bfa3e6628dfcff"
   },
   {
     "id": "由心咨询_129",
@@ -291,7 +347,35 @@
     "photo": "https://www.pexels.com/photo/snowy-mountain-peaks-in-pink-sky-4326894/",
     "photographer": "ArtHouse Studio",
     "duplicate_of": "",
-    "image_sha256": "f546edd7142538201d07ca2ce113c9de56bbae76849e976331d0410a6926a9b2"
+    "image_sha256": "a5c735722f707eaa8b4eb1144fcb09483e72868620c9210e06a3b72a9e1c60e9"
+  },
+  {
+    "id": "由心咨询_132",
+    "group": "由心咨询",
+    "number": "132",
+    "image": "由心咨询_132.jpg",
+    "text": "由心咨询_132.txt",
+    "caption": "#由心咨询\n一个真正能动起来的目标，会怎样说出你想要的？",
+    "quote": "为了帮助来访者走出无助的困境，拥有清晰的意愿、坚强的动力，我们必须要保证从要做某事或拥有某种状态开始，而非从停止做某事或不要成为怎样的状态出发。",
+    "signature": "米杉《由心咨询》第八章 设定目标",
+    "photo": "https://www.pexels.com/photo/tranquil-road-at-dawn-with-mountains-34969160/",
+    "photographer": "Sena Arslan",
+    "duplicate_of": "",
+    "image_sha256": "dba5a7b82ba324d8a308b202c402ee3b75866aa4a3998d493aa43daf9b9ce460"
+  },
+  {
+    "id": "由心咨询_136",
+    "group": "由心咨询",
+    "number": "136",
+    "image": "由心咨询_136.jpg",
+    "text": "由心咨询_136.txt",
+    "caption": "#由心咨询\n梦除了指出正在面对的问题，还会带来什么线索？",
+    "quote": "梦为梦者和咨询师都提供了指引。梦会指示出来访者当前正在面对或处理（有意识或无意识）的问题的性质，也会透露出来访者可以得到的资源和可能找到的解决办法。那些最可能记住的梦常常是最有帮助的梦。",
+    "signature": "米杉《由心咨询》第九章 对梦工作",
+    "photo": "https://www.pexels.com/photo/cozy-morning-sunlight-on-a-tidy-bed-28513847/",
+    "photographer": "Diana ✨",
+    "duplicate_of": "",
+    "image_sha256": "bc40babd650a35868e9a980d48472e8f967e7569b63fda6223c94e06626de7b7"
   },
   {
     "id": "由心咨询_139",
@@ -305,7 +389,7 @@
     "photo": "https://www.pexels.com/photo/elegant-silhouette-behind-sheer-curtains-in-sunlit-room-30337241/",
     "photographer": "Tiarra Sorte",
     "duplicate_of": "",
-    "image_sha256": "46beef066ad73332c4d2a2a8119634afc9ead009a0707b2cf7c900804ab5e8f1"
+    "image_sha256": "f0458da3d6e63c01987fbbd9525c69d6ccf6f75169c09c12f2ac84e937f15ddb"
   },
   {
     "id": "由心咨询_141",
@@ -319,7 +403,7 @@
     "photo": "https://www.pexels.com/photo/woman-standing-in-a-field-with-two-children-18423188/",
     "photographer": "Andrey Castillejos",
     "duplicate_of": "",
-    "image_sha256": "32eee4b603d762edca5e86d9feb4429a2ae81c593ecb7749de84c9c2b013d4be"
+    "image_sha256": "9db61db16a6a82f8436b52dd175d25031d8f388f9c05ce23dbdaf50a7ea0556f"
   },
   {
     "id": "由心咨询_143",
@@ -333,7 +417,7 @@
     "photo": "https://www.pexels.com/photo/sunlit-corridor-with-arched-windows-in-kuala-lumpur-37025335/",
     "photographer": "Afiqah Ct",
     "duplicate_of": "",
-    "image_sha256": "58939e5544facff58672f626d916698297a8b13333460ba2e0802acbcee83304"
+    "image_sha256": "132b06d313e6ab76624f624f10d205f46879c8d69fdb69b81142588c9ad111fb"
   },
   {
     "id": "由心咨询_149",
@@ -347,7 +431,7 @@
     "photo": "https://www.pexels.com/photo/serene-misty-morning-landscape-at-sunrise-36189148/",
     "photographer": "Manda Walker",
     "duplicate_of": "",
-    "image_sha256": "5d45a6d9d81e3258a5d2c78e8a3d978f4d86e2ebf1eed1d5c1518febee18f694"
+    "image_sha256": "a448c2ec0ae8e9075494c90a5d98464b70266dd8f4320b36c845af4b4305b107"
   },
   {
     "id": "由心咨询_154",
@@ -361,7 +445,7 @@
     "photo": "https://www.pexels.com/photo/serene-sunset-over-reflective-lake-landscape-29020617/",
     "photographer": "Raul Ling",
     "duplicate_of": "",
-    "image_sha256": "8406f4cf47ea573d1ca1e6e3e5b5fdd8d642d7cdec52cc8466f3afc57e94eff5"
+    "image_sha256": "58df80aa296e3545b1103a140ea292b40129306aa90eb4e9816da5b91b912c99"
   },
   {
     "id": "由心咨询_156",
@@ -375,7 +459,21 @@
     "photo": "https://www.pexels.com/photo/lake-near-mountains-under-purple-sky-13316355/",
     "photographer": "Jean-Daniel Francoeur",
     "duplicate_of": "",
-    "image_sha256": "6188c29f3f0b1b6f91daedd7ed2d8c8a4a52a4defcad1ea0996936f769dc702d"
+    "image_sha256": "fad30aed78b414c7d6358ad3dcbf71af3ba33626c8ca0372bad77c3315144e84"
+  },
+  {
+    "id": "由心咨询_159",
+    "group": "由心咨询",
+    "number": "159",
+    "image": "由心咨询_159.jpg",
+    "text": "由心咨询_159.txt",
+    "caption": "#由心咨询\n梦在讲谁的内心故事？",
+    "quote": "有一个原则，梦阐述梦者内心世界的一些事情，而非外在环境。我们知道有一些例外，但是，在我们对梦了解之后就知道这是我们的第一选择。",
+    "signature": "米杉《由心咨询》第九章 对梦工作",
+    "photo": "https://www.pexels.com/photo/mountains-reflection-in-lake-5748392/",
+    "photographer": "Ray Bilcliff",
+    "duplicate_of": "",
+    "image_sha256": "d4a5f4243ecf07b422701bb5093e6ea8d9b837c1e53256e9314c7cfb1f5740e8"
   },
   {
     "id": "由心咨询_177",
@@ -389,7 +487,7 @@
     "photo": "https://www.pexels.com/photo/brown-deer-surrounded-by-grass-during-sunset-88230/",
     "photographer": "Piet Bakker",
     "duplicate_of": "",
-    "image_sha256": "5ee1c1b646973850120bd8b7fbab7e4e41333321f1dac2ad3d554f386eeaa8f7"
+    "image_sha256": "4dc834ceb2d83281c0be306b33676be2e01c6e46fc81ba0e499ad3a1960c297b"
   },
   {
     "id": "由心咨询_197",
@@ -403,7 +501,7 @@
     "photo": "https://www.pexels.com/photo/anonymous-woman-looking-in-mirror-in-room-6597550/",
     "photographer": "Zizi zi",
     "duplicate_of": "",
-    "image_sha256": "3a21845f4b5209013bbcf27dd991537e26420d7598ccc39cf273dd5610fb0d41"
+    "image_sha256": "56c1280fe83afc0d68a749c3e9d87ffcb323a1f433d22ae993d0e6f030cb25bb"
   },
   {
     "id": "内在拥抱_001",
@@ -417,7 +515,7 @@
     "photo": "https://www.pexels.com/photo/mountainous-landscape-at-dawn-with-soft-fog-30736941/",
     "photographer": "Eva Hamitaj",
     "duplicate_of": "",
-    "image_sha256": "90e3fb98678ec4ec7affcaee56ace65ed0429510354a4ad91e15279f34fbaf3e"
+    "image_sha256": "563c9816d97789d6030f7b1b0e02e14d1f10934eb59e80a97b4e500024aa43c4"
   },
   {
     "id": "内在拥抱_008",
@@ -431,7 +529,7 @@
     "photo": "https://www.pexels.com/photo/empty-hallway-with-white-walls-7224921/",
     "photographer": "cottonbro studio",
     "duplicate_of": "",
-    "image_sha256": "56c6701411bdd972acebe74c208c2c6d55d8b9687103739229b2e70cb3e4cc33"
+    "image_sha256": "6ef90fde0b68016efaf3b7e6554c2ea8bee20cf1a0e09434cf28bc5990a78142"
   },
   {
     "id": "内在拥抱_011",
@@ -445,7 +543,7 @@
     "photo": "https://www.pexels.com/photo/golden-sunrise-over-misty-forest-pathway-35283674/",
     "photographer": "Philipp Fahlbusch",
     "duplicate_of": "",
-    "image_sha256": "be06d4f38a26387378df339fa6885a7316e24b4a2aca6c8dc10d48679e4247f5"
+    "image_sha256": "b707d54e991972c018e01720d377dfba2fae06de09a5440c69c7a72e1e51200a"
   },
   {
     "id": "内在拥抱_017",
@@ -459,7 +557,7 @@
     "photo": "https://www.pexels.com/photo/landscape-photography-of-green-grass-field-during-golden-hour-926995/",
     "photographer": "Alief Baldwin",
     "duplicate_of": "",
-    "image_sha256": "89d212c7096f8fe968887d962ce4fb49378bc9d79b9a3eaf6e372c9c30ac2466"
+    "image_sha256": "8ee608ed4071c4aa20e243a38b9185a013232eeb0cf85fe5ced8c575b33d4852"
   },
   {
     "id": "内在拥抱_018",
@@ -473,7 +571,21 @@
     "photo": "https://www.pexels.com/photo/tranquil-water-surface-with-sunlight-reflections-38774551/",
     "photographer": "Letícia Alvares",
     "duplicate_of": "",
-    "image_sha256": "deea5c401a677408f513c86bba7f730055187967e1f22b3742ab4a5600b948a9"
+    "image_sha256": "9c93d84485298a8f0629b029504e16c828b58cf2ace79fa0f426d4d8fa608ccb"
+  },
+  {
+    "id": "内在拥抱_020",
+    "group": "内在拥抱",
+    "number": "020",
+    "image": "内在拥抱_020.jpg",
+    "text": "内在拥抱_020.txt",
+    "caption": "#内在拥抱\n走出熟悉的人格描述，你还能与自己的哪一部分建立联结？",
+    "quote": "我们可以通过一些方式来学习发展与我们“超越”于人格的那部分建立更深层的联结的办法，那一部分是一直存在的，与更为广泛的东西相联结。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第二章 我是谁：自我",
+    "photo": "https://www.pexels.com/photo/photo-of-person-standing-on-cliff-2476033/",
+    "photographer": "Anthony Cowan",
+    "duplicate_of": "",
+    "image_sha256": "888b7467bb5fd360cdd4d8bf04e2af1dbca52439966dd72d2599d3ab2a06cd7d"
   },
   {
     "id": "内在拥抱_022",
@@ -487,7 +599,7 @@
     "photo": "https://www.pexels.com/photo/green-parakeet-peeking-through-circular-opening-39300342/",
     "photographer": "Lara Argento",
     "duplicate_of": "",
-    "image_sha256": "ab97e28456703010f09a10ad6779bb34bb43b3e6e3e022d07b6596ce79c1abac"
+    "image_sha256": "e2c60f3744076723928bc4c07c6ac56c836e5bb08c843e64982dfbe7369e0460"
   },
   {
     "id": "内在拥抱_023",
@@ -501,7 +613,7 @@
     "photo": "https://www.pexels.com/photo/dangerous-shark-swimming-underwater-of-sea-5967796/",
     "photographer": "Lachlan Ross",
     "duplicate_of": "",
-    "image_sha256": "53e9b1570a8377aa736b0e87b92a428f6d5e857cd2db8b3886ac67a764777dff"
+    "image_sha256": "c1befbd66ee9b314264fa031bfd83296d3674117b3fb4057dd9c7a868457d835"
   },
   {
     "id": "内在拥抱_024",
@@ -515,7 +627,63 @@
     "photo": "https://www.pexels.com/photo/serene-sunrise-over-misty-meadow-36742376/",
     "photographer": "Tonmoy Bhakta",
     "duplicate_of": "",
-    "image_sha256": "ba46877cdd98a5f62af2c1a5e6be2a1af89c4e24a23fdee53f9bb0034a692bb1"
+    "image_sha256": "87d84f4aa9d59f6211ad4eed653053db578b449ebf10ce0f76fdd516e43462b3"
+  },
+  {
+    "id": "内在拥抱_028",
+    "group": "内在拥抱",
+    "number": "028",
+    "image": "内在拥抱_028.jpg",
+    "text": "内在拥抱_028.txt",
+    "caption": "#内在拥抱\n当你怀疑自己缺少爱与智慧，真正需要练习的是什么？",
+    "quote": "你不可能去培养你的内在之光，你的智慧、意志力或爱。你只能够去扎根你的本性，敞开面对这些特质。你拥有它们。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第二章 我是谁：自我",
+    "photo": "https://www.pexels.com/photo/view-of-a-tree-on-an-empty-beach-and-the-sea-under-a-pink-sky-at-sunset-15207550/",
+    "photographer": "Collab Media",
+    "duplicate_of": "",
+    "image_sha256": "cb30e79f9690dc0657f87a1d5b520c20e69eddcc8b1a0c85f307ebe5c44d1c01"
+  },
+  {
+    "id": "内在拥抱_030",
+    "group": "内在拥抱",
+    "number": "030",
+    "image": "内在拥抱_030.jpg",
+    "text": "内在拥抱_030.txt",
+    "caption": "#内在拥抱\n面对一个重要选择，怎样放下“选对了没有”的重担？",
+    "quote": "选择是我们的，对此无需评判，无所谓好坏对错。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第二章 我是谁：自我",
+    "photo": "https://unsplash.com/photos/daisy-flower-on-green-background-PNx-De3lWwo",
+    "photographer": "Mantas Sinkevičius",
+    "duplicate_of": "",
+    "image_sha256": "1677bff86f5a057aceac6576ebd7905fd3f69345c0ea5d319df199beec500d4e"
+  },
+  {
+    "id": "内在拥抱_031",
+    "group": "内在拥抱",
+    "number": "031",
+    "image": "内在拥抱_031.jpg",
+    "text": "内在拥抱_031.txt",
+    "caption": "#内在拥抱\n人生里的两面性无法消失时，我们还能怎样与它相处？",
+    "quote": "二元性在我们出生时来到我们身边，直到我们最后一次呼吸才会离开。我们不能否认二元性，也不能完全脱离它，但我们能平衡它，取消它的影响。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第二章 我是谁：自我",
+    "photo": "https://www.pexels.com/photo/hand-beside-a-white-wall-7912891/",
+    "photographer": "POI",
+    "duplicate_of": "",
+    "image_sha256": "6cdd594f9734ea500f558b59c838ac95c6531fed6abe7cc69abc2bdb432cee26"
+  },
+  {
+    "id": "内在拥抱_045",
+    "group": "内在拥抱",
+    "number": "045",
+    "image": "内在拥抱_045.jpg",
+    "text": "内在拥抱_045.txt",
+    "caption": "#内在拥抱\n当你觉得自己已经定型，还有什么潜能正等着被你激发？",
+    "quote": "我们DNA信息能够显示我们过去所拥有的，以及我们具有的所有潜能。我们可以联结这些信息，激发这些潜能。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第三章 成长与疗愈的过程",
+    "photo": "https://www.pexels.com/photo/woman-walking-on-a-field-at-sunset-12241512/",
+    "photographer": "Zayceva Tatiana",
+    "duplicate_of": "",
+    "image_sha256": "8635f2eb50a8dae55b1037bd1e541f2d3f6d34b55d39a9fdbf53a8215bce65a0"
   },
   {
     "id": "内在拥抱_055",
@@ -529,7 +697,35 @@
     "photo": "https://www.pexels.com/photo/view-of-the-portland-head-light-cape-elizabeth-maine-usa-21830588/",
     "photographer": "Vasilis Karkalas",
     "duplicate_of": "",
-    "image_sha256": "b3e051a86830559f413815478c99412831b5fb6e9fff1de22e2981bd11d6b8f1"
+    "image_sha256": "38eff28f4a6931db5bafecddf3fdcdbefbc40b521fc77f68010392302b573e11"
+  },
+  {
+    "id": "内在拥抱_058",
+    "group": "内在拥抱",
+    "number": "058",
+    "image": "内在拥抱_058.jpg",
+    "text": "内在拥抱_058.txt",
+    "caption": "#内在拥抱\n当你以为一个行动只影响自己，万事万物之间还有什么关系？",
+    "quote": "万事万物都相互关联，万事万物都彼此回应。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第五章 系统心理学",
+    "photo": "https://www.pexels.com/de-de/foto/feld-landwirtschaft-kuh-weide-18758628/",
+    "photographer": "Carolin Wenske",
+    "duplicate_of": "",
+    "image_sha256": "840e173a6d5d8dfc2fbf0128056d132712e4e7b0f1403d693b8ff16dbef04c5d"
+  },
+  {
+    "id": "内在拥抱_061",
+    "group": "内在拥抱",
+    "number": "061",
+    "image": "内在拥抱_061.jpg",
+    "text": "内在拥抱_061.txt",
+    "caption": "#内在拥抱\n在你想实现的梦背后，哪些内在因素是主要驱动力？",
+    "quote": "我们的感受和思维模式是我们梦背后的主要驱动力。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第五章 系统心理学",
+    "photo": "https://www.pexels.com/photo/short-eared-owl-in-flight-over-grassy-field-36057993/",
+    "photographer": "Veronika Andrews",
+    "duplicate_of": "",
+    "image_sha256": "d8890b79164b2e1a041c342090d09bac1bd6310816fbf1d9d95ef15c687138de"
   },
   {
     "id": "内在拥抱_066",
@@ -543,7 +739,35 @@
     "photo": "https://www.pexels.com/photo/birds-flying-on-the-air-during-golden-hour-8675169/",
     "photographer": "Siva Seshappan",
     "duplicate_of": "",
-    "image_sha256": "3748915440b35023176848277485b52730a07ce02297614679bf7c0f9db74a58"
+    "image_sha256": "a44c6b378b6ba324a5f65bb839037e8519c1e5d312771e922da5c83d84d07823"
+  },
+  {
+    "id": "内在拥抱_069",
+    "group": "内在拥抱",
+    "number": "069",
+    "image": "内在拥抱_069.jpg",
+    "text": "内在拥抱_069.txt",
+    "caption": "#内在拥抱\n当你以为生活已经被看透，还有什么可能值得期待？",
+    "quote": "生活远比我们认为的要神奇得多。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第五章 系统心理学",
+    "photo": "https://www.pexels.com/photo/rainbow-over-the-mountains-19858473/",
+    "photographer": "H. Aydın",
+    "duplicate_of": "",
+    "image_sha256": "3e567ae1d70d5fd7a33fb30c930baadf5f7492c91f0c20dc02dd3cd2c8c7eace"
+  },
+  {
+    "id": "内在拥抱_076",
+    "group": "内在拥抱",
+    "number": "076",
+    "image": "内在拥抱_076.jpg",
+    "text": "内在拥抱_076.txt",
+    "caption": "#内在拥抱\n别人身上那个让你反感的点，可能在提醒你清理什么？",
+    "quote": "当你指出另一个人身上你所不喜欢的东西，可以肯定的是你自己身上也有。而你接下来的工作就是要清除那个你不喜欢的点。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第五章 系统心理学",
+    "photo": "https://www.pexels.com/photo/hand-casting-shadow-on-wall-18725571/",
+    "photographer": "EVA VAR",
+    "duplicate_of": "",
+    "image_sha256": "a075d8121330bb1065bb1fbbe4a00a38ab63ca2f7740f332cc8cc872ee31f393"
   },
   {
     "id": "内在拥抱_080",
@@ -557,7 +781,7 @@
     "photo": "https://www.pexels.com/photo/giraffe-reflecting-in-pond-26729469/",
     "photographer": "Francesco Ungaro",
     "duplicate_of": "",
-    "image_sha256": "505f3185d3142d06e3d25736c756116394f63e00c738926e5f65ff668a7b5a6c"
+    "image_sha256": "2faca8404121308cc81a9781c568c74707cca0a471aae96114ba31db4f2f823f"
   },
   {
     "id": "内在拥抱_083",
@@ -571,7 +795,63 @@
     "photo": "https://www.pexels.com/photo/sunlit-room-with-plant-by-window-in-lviv-37405088/",
     "photographer": "Alexander Zvir",
     "duplicate_of": "",
-    "image_sha256": "5d84305c2581be36357fb3031c35c74838b6862e808f6a6af7a5e86d9e2844c3"
+    "image_sha256": "4ae10f369d02de8c694f3abfb1bcebb2abf59a37c647493cc6c638130f1484e1"
+  },
+  {
+    "id": "内在拥抱_085",
+    "group": "内在拥抱",
+    "number": "085",
+    "image": "内在拥抱_085.jpg",
+    "text": "内在拥抱_085.txt",
+    "caption": "#内在拥抱\n不同心理学方法各有所长，什么视角能把它们整合起来？",
+    "quote": "本性治疗是一种折中的心理辅导方式，它将几种主流方法的元素结合，包括精神分析学和认知行为主义，在一个全新的视角即超个人心理学下进行整合。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/serene-sunrise-over-misty-forest-lake-28518780/",
+    "photographer": "Raul Ling",
+    "duplicate_of": "",
+    "image_sha256": "00e397b08070b95b181da5d93819e31d411d52425dacf484659ffebe5918a124"
+  },
+  {
+    "id": "内在拥抱_092",
+    "group": "内在拥抱",
+    "number": "092",
+    "image": "内在拥抱_092.jpg",
+    "text": "内在拥抱_092.txt",
+    "caption": "#内在拥抱\n扎根本性时，先要如何对待那些尚未解决的情绪和想法？",
+    "quote": "通过扎根本性实现内在转化，这实际上意味着未解决（低振动）的情绪及思维能量需要被识别和转化，从而带到个体更高振动的层面上。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/stone-staircase-on-street-on-sunny-day-6858677/",
+    "photographer": "Jill Burrow",
+    "duplicate_of": "",
+    "image_sha256": "d29d19be58fc65a7024323a7d8aafbd75a5766f87ce717e4f7770a3dc0c2303d"
+  },
+  {
+    "id": "内在拥抱_114",
+    "group": "内在拥抱",
+    "number": "114",
+    "image": "内在拥抱_114.jpg",
+    "text": "内在拥抱_114.txt",
+    "caption": "#内在拥抱\n如果暂时不分析，此时此地可以先回到哪里？",
+    "quote": "不要思考，只是感受，此时此地，在身体里，进入我们更深的本质的存在。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://unsplash.com/photos/SN1BwLn4BhM",
+    "photographer": "Johanna Buguet",
+    "duplicate_of": "",
+    "image_sha256": "eff44e5474c6a9148019cebb27465e84412014c12134ec381214a3d14215abf4"
+  },
+  {
+    "id": "内在拥抱_115",
+    "group": "内在拥抱",
+    "number": "115",
+    "image": "内在拥抱_115.jpg",
+    "text": "内在拥抱_115.txt",
+    "caption": "#内在拥抱\n要让内在的沉静持续下来，需要什么样的行动？",
+    "quote": "要想达到并保持一个令人满意的内在沉静的水平，那就需要坚定的决心和毅力，需要一种持续的意志力和行动。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/solitary-hiker-on-mountain-summit-at-sunset-31846705/",
+    "photographer": "Luke Miller",
+    "duplicate_of": "",
+    "image_sha256": "e863cea85c76deedcfe2c85b8fa271372476967c4e2e7ef49b781f94655b7ba3"
   },
   {
     "id": "内在拥抱_123",
@@ -585,7 +865,35 @@
     "photo": "https://www.pexels.com/photo/ancient-stone-ruins-with-arched-entrance-35647383/",
     "photographer": "Smadar Bergman",
     "duplicate_of": "",
-    "image_sha256": "f6d64562f5ab4c73b0719024e41a927763fee632115acefdca1fa7bf9efb0e29"
+    "image_sha256": "7ca4dd4ea9589a13f3f620e2c8e4b3c5c452a2fd07889af71f5d9326c965b213"
+  },
+  {
+    "id": "内在拥抱_126",
+    "group": "内在拥抱",
+    "number": "126",
+    "image": "内在拥抱_126.jpg",
+    "text": "内在拥抱_126.txt",
+    "caption": "#内在拥抱\n为什么有时要放大感受，才更能安住其中？",
+    "quote": "放大，是让来访者锚定在感受的经验里的一个工具。引导放大感受的目的是要减少恐惧。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://unsplash.com/photos/solar-eclipse-with-diamond-ring-effect-RVc7KCmFRdc",
+    "photographer": "Rafael Garcin",
+    "duplicate_of": "",
+    "image_sha256": "1e772394eaf5c1b4e5e1134c7f4d450e5144389f74470aa60f8c3b2a1a032f79"
+  },
+  {
+    "id": "内在拥抱_128",
+    "group": "内在拥抱",
+    "number": "128",
+    "image": "内在拥抱_128.jpg",
+    "text": "内在拥抱_128.txt",
+    "caption": "#内在拥抱\n难受的能量出现时，我们怎样从靠近走向转化？",
+    "quote": "我们只想敞开面对那种能量，吸入它，拥抱它，与它交流，并最终“转化”它。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://unsplash.com/photos/volcanic-eruption-at-night-KhsmX_xEhss",
+    "photographer": "Wolfgang Hasselmann",
+    "duplicate_of": "",
+    "image_sha256": "1af9a91830ef031e8ed81f5c0f5796fe76e73fd8b020ad803b24bb216ecbee23"
   },
   {
     "id": "内在拥抱_131",
@@ -599,7 +907,21 @@
     "photo": "https://www.pexels.com/photo/friends-enjoying-a-beach-sunset-view-36930033/",
     "photographer": "Clarence Gaspar",
     "duplicate_of": "",
-    "image_sha256": "af5bf907e19034d090c3016860b8e7b3b94d06122938cc65b781750d503a26cb"
+    "image_sha256": "14b4496e038f30d279216647d1e0c8e75e1814c3fb2bc3be0825b345a1fc8264"
+  },
+  {
+    "id": "内在拥抱_132",
+    "group": "内在拥抱",
+    "number": "132",
+    "image": "内在拥抱_132.jpg",
+    "text": "内在拥抱_132.txt",
+    "caption": "#内在拥抱\n受伤的内在空间向你靠近时，它真正等待的是什么？",
+    "quote": "受伤的内在空间只是身体里的能量，所有那些都是在寻求我们的关爱接纳。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://unsplash.com/photos/woman-embracing-herself-in-a-dark-forest-zbFAH9cZZ7s",
+    "photographer": "Hanna Lazar",
+    "duplicate_of": "",
+    "image_sha256": "6b3c97843124c9f8a952bb82129d221a6639b5b2f81daabeb6cecd791b241b61"
   },
   {
     "id": "内在拥抱_142",
@@ -613,7 +935,35 @@
     "photo": "https://www.pexels.com/photo/boy-sitting-by-the-window-reading-a-book-with-warm-light-7494572/",
     "photographer": "Artem Podrez",
     "duplicate_of": "",
-    "image_sha256": "2fa08179a431b012ce10c6677c4fd78e91460863cfd168914842b5090b4a1609"
+    "image_sha256": "a08ab01cdcab215022be73d8d63e7369b99ab8b88808b3f1eef5c2cee5eaa8d8"
+  },
+  {
+    "id": "内在拥抱_143",
+    "group": "内在拥抱",
+    "number": "143",
+    "image": "内在拥抱_143.jpg",
+    "text": "内在拥抱_143.txt",
+    "caption": "#内在拥抱\n教育若是唤醒，孩子身上哪些东西值得被看见？",
+    "quote": "教育是一个唤醒沉睡的内在的过程，是一个彰显个体具体特质和潜力的过程。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第七章 情感教育与超个人教育",
+    "photo": "https://www.pexels.com/photo/photo-of-girl-reading-book-3755707/",
+    "photographer": "Andrea Piacquadio",
+    "duplicate_of": "",
+    "image_sha256": "3ae12e65515accee60b8f0f24363d0f964a0108d23483eeb525703373792e3b2"
+  },
+  {
+    "id": "内在拥抱_144",
+    "group": "内在拥抱",
+    "number": "144",
+    "image": "内在拥抱_144.jpg",
+    "text": "内在拥抱_144.txt",
+    "caption": "#内在拥抱\n当孩子愿意学习，他可能在回应谁给他的什么？",
+    "quote": "儿童和其他任何人一样，是为某个人的爱而学习。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第七章 情感教育与超个人教育",
+    "photo": "https://www.pexels.com/photo/mother-and-daughter-on-grass-1683975/",
+    "photographer": "Daria Obymaha",
+    "duplicate_of": "",
+    "image_sha256": "f61b9fa1ac64d076f401bc6d14f77ea6b43c52c5706cf18190ec3cefe338bb55"
   },
   {
     "id": "内在拥抱_148",
@@ -627,7 +977,7 @@
     "photo": "https://www.pexels.com/photo/majestic-mountain-silhouette-at-sunrise-35141850/",
     "photographer": "Domenico Adornato",
     "duplicate_of": "",
-    "image_sha256": "f4a7a2221cecad2051db433dd150e9c045b840cda638de501ec8f76c26f4d359"
+    "image_sha256": "976822c422d7eb01ecfc275cbf14ecb0634633b2f38021856a8a843db54e68e1"
   },
   {
     "id": "内在拥抱_150",
@@ -641,7 +991,7 @@
     "photo": "https://www.pexels.com/photo/hands-touching-gently-in-warm-sunset-light-28961731/",
     "photographer": "Jonathan Borba",
     "duplicate_of": "",
-    "image_sha256": "2159175ed135f76e73a1b45cfc39591c822d126a03234bcc32514e6749adb7f1"
+    "image_sha256": "953b0edda6e83bc056f3e9718b77f476ff1afa265dcc9e3a76cbd31778b621f7"
   },
   {
     "id": "内在拥抱_151",
@@ -655,6 +1005,6 @@
     "photo": "https://unsplash.com/photos/deer-in-profile-with-golden-bokeh-KhqdjmAvumU",
     "photographer": "Dmytro Koplyk",
     "duplicate_of": "",
-    "image_sha256": "735686c4e7004452d8b0986b5ceed644f062f0a9df641f8703a0af6da0707f75"
+    "image_sha256": "2c19ef66055fd5ff5b3a7b6e3a0603d7a7160e7849722b96c17f8d8e47b36879"
   }
 ]

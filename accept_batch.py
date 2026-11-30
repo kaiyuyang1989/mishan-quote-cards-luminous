@@ -30,6 +30,10 @@ def sha(path: Path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def photo_key(url: str):
+    return url.strip().lower().split('?', 1)[0].rstrip('/')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('candidate_dir', type=Path)
@@ -66,10 +70,13 @@ def main():
             raise ValueError(f'{ident}: caption differs from official V3 copy')
         if not all(row.get('qr_scans', {}).get(str(size)) for size in (1080, 720, 480)):
             raise ValueError(f'{ident}: QR evidence incomplete')
-        if min(row.get('contrast_p10', {}).values()) < 4.5:
-            raise ValueError(f'{ident}: text contrast below 4.5')
-        if row.get('font_size', 0) < 38:
-            raise ValueError(f'{ident}: body font below 38px')
+        contrast = row.get('contrast_p10', {})
+        if contrast.get('body', 0) < 7.0:
+            raise ValueError(f'{ident}: body text contrast below 7.0')
+        if min(contrast.get('brand', 0), contrast.get('signature', 0)) < 4.5:
+            raise ValueError(f'{ident}: brand or signature contrast below 4.5')
+        if row.get('font_size', 0) < 48:
+            raise ValueError(f'{ident}: body font below 48px')
         if row.get('photo') != record.get('photo_url') or row.get('photographer') != record.get('photographer'):
             raise ValueError(f'{ident}: photo provenance differs from QA')
         for field in ('photo_url', 'photographer', 'license', 'license_url', 'local_source', 'download_sha256'):
@@ -80,15 +87,16 @@ def main():
         source = Path(record['local_source'])
         if not source.is_file() or sha(source) != record['download_sha256']:
             raise ValueError(f'{ident}: original photo missing or SHA mismatch')
+        key = photo_key(record['photo_url'])
         colliding = [other for other, data in current_sources.items()
-                     if other != ident and data['photo_url'] == record['photo_url']]
+                     if other != ident and photo_key(data['photo_url']) == key]
         if colliding:
             raise ValueError(f'{ident}: photo source already used by {colliding}')
-        if record['photo_url'] in batch_urls:
+        if key in batch_urls:
             raise ValueError(f'{ident}: photo source repeated in this batch')
-        batch_urls.add(record['photo_url'])
+        batch_urls.add(key)
         v3_collision = [other for other, data in v3_photos.items()
-                        if other != ident and data['photo'] == record['photo_url']]
+                        if other != ident and photo_key(data['photo']) == key]
         if v3_collision:
             raise ValueError(f'{ident}: photo source already used by V3 {v3_collision}')
         with Image.open(jpg) as img:
@@ -107,25 +115,39 @@ def main():
     if not args.apply:
         print('Dry run only. Visually review every image, then rerun with --apply.')
         return
+    stamp = dt.datetime.now().astimezone().strftime('%Y%m%d_%H%M%S_%f')
+    backup_dir = DELIVERY / '旧图备份' / f'{stamp}_{len(checks)}张'
+    previous_sources = {}
     for ident in args.ids:
         for ext in ('jpg', 'txt'):
             source = folder / f'{ident}.{ext}'
             destination = DELIVERY / '卡片' / source.name
+            if destination.exists():
+                backup_dir.mkdir(parents=True, exist_ok=True)
+                backup = backup_dir / source.name
+                shutil.copy2(destination, backup)
+                if sha(destination) != sha(backup):
+                    raise ValueError(f'{ident}: previous {ext} backup differs')
             shutil.copy2(source, destination)
             if sha(source) != sha(destination):
                 raise ValueError(f'{ident}: delivery copy differs')
+        if ident in current_sources:
+            previous_sources[ident] = current_sources[ident]
         current_sources[ident] = sources[ident]
         if ident not in approved:
             approved.append(ident)
+    if previous_sources:
+        (backup_dir / '原摄影来源记录.json').write_text(
+            json.dumps(previous_sources, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     (DELIVERY / '已验收编号.json').write_text(json.dumps(approved, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     (DELIVERY / '摄影来源记录.json').write_text(json.dumps(current_sources, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     logdir = DELIVERY / '验收记录'
     logdir.mkdir(exist_ok=True)
-    stamp = dt.datetime.now().astimezone().strftime('%Y%m%d_%H%M%S')
     (logdir / f'{stamp}_{len(checks)}张.json').write_text(
         json.dumps({'reviewed_at': dt.datetime.now().astimezone().isoformat(),
                     'status': '正式目录已验收；文案待小扎发送',
-                    'source_file': str(source_file), 'checks': checks}, ensure_ascii=False, indent=2) + '\n',
+                    'source_file': str(source_file), 'backup_dir': str(backup_dir) if previous_sources else None,
+                    'checks': checks}, ensure_ascii=False, indent=2) + '\n',
         encoding='utf-8')
     print(f'Accepted {len(checks)} cards; formal total {len(approved)}.')
 
