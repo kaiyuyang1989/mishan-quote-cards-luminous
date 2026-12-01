@@ -266,6 +266,20 @@
     "image_sha256": "a5d27f9c4675174f1d77388a6d515b0bfb79a74dfaa63f9f3eec6e3cf3aff2b5"
   },
   {
+    "id": "由心咨询_086",
+    "group": "由心咨询",
+    "number": "086",
+    "image": "由心咨询_086.jpg",
+    "text": "由心咨询_086.txt",
+    "caption": "#由心咨询\n身体里像被“冻住”的情绪，可能怎样重新流动？",
+    "quote": "情绪能量可以郁结在我们的身体里，可以液化成泪水、汗水或者其他液体，或者汽化后自由流动。我们可以把冰冷郁结的情绪能量转变为自由流动的生命力。这项工作极其重要。",
+    "signature": "米杉《由心咨询》第六章 对情绪能量进行工作：会见内在小孩",
+    "photo": "https://www.pexels.com/uk-ua/photo/39980547/",
+    "photographer": "Uday Ahir",
+    "duplicate_of": "",
+    "image_sha256": "cb3f1db19e2cabc06a3d2bfbc6a09e5bf65f4510a2189f12ff50e9a04c19a7d5"
+  },
+  {
     "id": "由心咨询_089",
     "group": "由心咨询",
     "number": "089",
@@ -672,6 +686,20 @@
     "image_sha256": "6cdd594f9734ea500f558b59c838ac95c6531fed6abe7cc69abc2bdb432cee26"
   },
   {
+    "id": "内在拥抱_035",
+    "group": "内在拥抱",
+    "number": "035",
+    "image": "内在拥抱_035.jpg",
+    "text": "内在拥抱_035.txt",
+    "caption": "#内在拥抱\n如果心智仍在青春期，你愿意怎样看待那个还在成长的自己？",
+    "quote": "绝大多数人类的心智发育才刚刚开始，人类尚处在心智发育的青春期。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第三章 成长与疗愈的过程",
+    "photo": "https://www.pexels.com/photo/frog-in-rain-on-eucalyptus-leaf-32319179/",
+    "photographer": "Hengga Wang",
+    "duplicate_of": "",
+    "image_sha256": "2bb9064f37352217360c6f6d3a84bd675ffe24845b2d32deb2b525b15b00e5dc"
+  },
+  {
     "id": "内在拥抱_045",
     "group": "内在拥抱",
     "number": "045",
@@ -894,6 +922,20 @@
     "photographer": "Wolfgang Hasselmann",
     "duplicate_of": "",
     "image_sha256": "1af9a91830ef031e8ed81f5c0f5796fe76e73fd8b020ad803b24bb216ecbee23"
+  },
+  {
+    "id": "内在拥抱_130",
+    "group": "内在拥抱",
+    "number": "130",
+    "image": "内在拥抱_130.jpg",
+    "text": "内在拥抱_130.txt",
+    "caption": "#内在拥抱\n从无力的内在小孩走出，可以借用哪个有力量的视角？",
+    "quote": "必须要有一种内在空间的转变，即有意脱离内在小孩无能为力的状况，并进入内在父母的有力量的视角。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/woman-gazing-at-scenic-mountain-range-reflection-37569630/",
+    "photographer": "Justyna Sieczka",
+    "duplicate_of": "",
+    "image_sha256": "f288d1453c9a7d287284e95b13dbaf04f2792436d68ddeeb61ea343f5d9d72b3"
   },
   {
     "id": "内在拥抱_131",
