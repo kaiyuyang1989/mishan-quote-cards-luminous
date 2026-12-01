@@ -13,6 +13,7 @@ import json
 import re
 import shutil
 from pathlib import Path
+from urllib.parse import urlparse
 
 from PIL import Image
 import zxingcpp
@@ -32,7 +33,21 @@ def sha(path: Path):
 
 
 def photo_key(url: str):
-    return url.strip().lower().split('?', 1)[0].rstrip('/')
+    """Match the same photo across localized pages and direct image URLs."""
+    parsed = urlparse(url.strip())
+    host = parsed.netloc.lower()
+    path = parsed.path.rstrip('/')
+    if host.endswith('pexels.com'):
+        direct = re.search(r'/photos/(\d+)(?:/|$)', path)
+        page = re.search(r'/(?:photo|foto)/(?:[^/]*-)?(\d{4,})$', path)
+        match = direct or page
+        if match:
+            return 'pexels:' + match.group(1)
+    if host.endswith('unsplash.com') and '/photos/' in path:
+        token = re.search(r'([A-Za-z0-9_-]{11})$', path)
+        if token:
+            return 'unsplash:' + token.group(1)
+    return (host + path).lower()
 
 
 def validate_award(record: dict, ident: str) -> None:
