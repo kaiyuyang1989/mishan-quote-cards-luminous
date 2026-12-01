@@ -163,7 +163,10 @@ def main():
                 raise ValueError(f'{ident}: delivery copy differs')
         if ident in current_sources:
             previous_sources[ident] = current_sources[ident]
-        current_sources[ident] = sources[ident]
+        current_sources[ident] = {
+            **sources[ident],
+            'status': '正式目录已验收；网站发布待逐字节确认；文案待小扎发送',
+        }
         if ident not in approved:
             approved.append(ident)
     if previous_sources:
