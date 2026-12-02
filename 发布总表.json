@@ -741,6 +741,20 @@
     "image_sha256": "4dc834ceb2d83281c0be306b33676be2e01c6e46fc81ba0e499ad3a1960c297b"
   },
   {
+    "id": "由心咨询_188",
+    "group": "由心咨询",
+    "number": "188",
+    "image": "由心咨询_188.jpg",
+    "text": "由心咨询_188.txt",
+    "caption": "#由心咨询\n一次呼吸，可以把身体和什么重新联结？",
+    "quote": "呼吸是显化我们对物质世界的意识与意愿的最强有力的工具，呼吸是一个将我们的本性与我们的物质实在即身体联结的强有力的工具。",
+    "signature": "米杉《由心咨询》第十一章呼吸、放松与观想",
+    "photo": "https://www.pexels.com/photo/stunning-aerial-view-of-navagio-beach-in-greece-38014550/",
+    "photographer": "Vasilis Karkalas",
+    "duplicate_of": "",
+    "image_sha256": "2a4b6ba59bcfe001857fbf4afe71ff4a9dd83d89195ea4deb7f6dff455f2194e"
+  },
+  {
     "id": "由心咨询_197",
     "group": "由心咨询",
     "number": "197",
@@ -1047,6 +1061,20 @@
     "photographer": "Ahmed",
     "duplicate_of": "",
     "image_sha256": "6c2057f9d084e80df8097d1853c39cebaedf822d4ecc28306f4fc611aa429c57"
+  },
+  {
+    "id": "内在拥抱_040",
+    "group": "内在拥抱",
+    "number": "040",
+    "image": "内在拥抱_040.jpg",
+    "text": "内在拥抱_040.txt",
+    "caption": "#内在拥抱\n除了改变行为，教育与治疗还在为哪种深层品质创造空间？",
+    "quote": "超个人的教育与本性治疗都在为“本性特质”能够进入人格而创造条件。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第三章 成长与疗愈的过程",
+    "photo": "https://www.pexels.com/photo/charming-rustic-cottage-in-a-polish-village-garden-37451182/",
+    "photographer": "Yuliya Duzhaya",
+    "duplicate_of": "",
+    "image_sha256": "729162e757f12e27532a83abcffe2c3e729ba8a46414a8cd775dad205960b4f9"
   },
   {
     "id": "内在拥抱_043",
@@ -1775,6 +1803,20 @@
     "photographer": "Mohamed Saied",
     "duplicate_of": "",
     "image_sha256": "4734584ca05383a821de296f96a55bf80ad28d3f953a19960612eaf8ed8d9e36"
+  },
+  {
+    "id": "内在拥抱_117",
+    "group": "内在拥抱",
+    "number": "117",
+    "image": "内在拥抱_117.jpg",
+    "text": "内在拥抱_117.txt",
+    "caption": "#内在拥抱\n当情绪很强烈时，怎样辨认真正的“灵感”？",
+    "quote": "真实的“灵感”来自高的层面，换句话说，它通常是不诉诸感情的，与通常的人格模式不同。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/women-walking-and-carrying-bowls-on-heads-near-river-20414188/",
+    "photographer": "Rowlandzy",
+    "duplicate_of": "",
+    "image_sha256": "7ff626dd57b80f97c63fea6e98c1743204505bc74210164f66a17e4d2b490c16"
   },
   {
     "id": "内在拥抱_118",
