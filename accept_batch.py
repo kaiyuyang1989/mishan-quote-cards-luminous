@@ -54,7 +54,7 @@ def validate_award(record: dict, ident: str) -> None:
     """New cards must use the awarded work, rather than a prizewinning photographer."""
     page = record.get('official_award_page') or record.get('award_page')
     rank = record.get('work_level_award') or record.get('award_rank')
-    verification = record.get('award_verification') or record.get('work_level_award_evidence')
+    verification = record.get('work_level_award_evidence') or record.get('award_verification')
     if not page or not rank or not verification:
         raise ValueError(f'{ident}: missing work-level award page, result, or image match')
     if re.search(r'(?i)shortlist|selected|finalist|top\s*\d+|入围|精选|未找到|无作品级|不标注', str(rank)):
@@ -163,8 +163,12 @@ def main():
                 raise ValueError(f'{ident}: delivery copy differs')
         if ident in current_sources:
             previous_sources[ident] = current_sources[ident]
+        source_record = sources[ident]
         current_sources[ident] = {
-            **sources[ident],
+            **source_record,
+            'official_award_page': source_record.get('official_award_page') or source_record.get('award_page'),
+            'work_level_award': source_record.get('work_level_award') or source_record.get('award_rank'),
+            'work_level_award_evidence': source_record.get('work_level_award_evidence') or source_record.get('award_verification'),
             'status': '正式目录已验收；网站发布待逐字节确认；文案待小扎发送',
         }
         if ident not in approved:
