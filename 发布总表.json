@@ -308,6 +308,20 @@
     "image_sha256": "ee4387f8811172553490adad93ad94c990c9dc76c4ea1e6748d662e1300794df"
   },
   {
+    "id": "由心咨询_070",
+    "group": "由心咨询",
+    "number": "070",
+    "image": "由心咨询_070.jpg",
+    "text": "由心咨询_070.txt",
+    "caption": "#由心咨询\n当内在小孩牵着生活走，你会怎样把方向交回内在父母？",
+    "quote": "只要是内在小孩控制着我们的生活，就一定会陷入问题。我们一旦决定回到我们的本性，让内在父母指引我们的生活，真正的变革转化就会到来。",
+    "signature": "米杉《由心咨询》第五章 锚定资源：联结内在父母",
+    "photo": "https://www.pexels.com/photo/man-walking-in-dark-railway-station-22765202/",
+    "photographer": "Kyle Miller",
+    "duplicate_of": "",
+    "image_sha256": "716e8719f296cd92b6a4354bbcdafbe3b590fec57018083e330ac318663ecfd8"
+  },
+  {
     "id": "由心咨询_075",
     "group": "由心咨询",
     "number": "075",
@@ -1127,10 +1141,10 @@
     "caption": "#内在拥抱\n当你觉得自己已经定型，还有什么潜能正等着被你激发？",
     "quote": "我们DNA信息能够显示我们过去所拥有的，以及我们具有的所有潜能。我们可以联结这些信息，激发这些潜能。",
     "signature": "米杉《内在父母与内在小孩的拥抱》第三章 成长与疗愈的过程",
-    "photo": "https://www.pexels.com/photo/woman-walking-on-a-field-at-sunset-12241512/",
-    "photographer": "Zayceva Tatiana",
+    "photo": "https://www.pexels.com/photo/scenic-canal-view-in-roermond-netherlands-40339125/",
+    "photographer": "Kyrylo Velchev",
     "duplicate_of": "",
-    "image_sha256": "8635f2eb50a8dae55b1037bd1e541f2d3f6d34b55d39a9fdbf53a8215bce65a0"
+    "image_sha256": "967439b0f5fab63eb8dc20ede76d97ccf913ceb5da9d43560c4b18c232c527d6"
   },
   {
     "id": "内在拥抱_047",
