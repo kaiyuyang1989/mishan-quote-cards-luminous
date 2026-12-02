@@ -428,10 +428,10 @@
     "caption": "#由心咨询\n当思维制造焦虑时，什么体验能帮你重新联结内心的力量？",
     "quote": "从头脑到身体的转换体验往往给人注入深入的力量，人们通过它与以心灵为中心的意识进行重新联结，离开由思维模式制造的焦虑。",
     "signature": "米杉《由心咨询》第六章 对情绪能量进行工作：会见内在小孩",
-    "photo": "https://www.pexels.com/photo/serene-woman-in-sunlit-field-of-tall-grass-37692653/",
-    "photographer": "Huỳnh Như Mavi",
+    "photo": "https://www.pexels.com/photo/romantic-moment-in-warsaw-s-old-town-square-37368852/",
+    "photographer": "Ganijon Matkarimov",
     "duplicate_of": "",
-    "image_sha256": "49a22dc3539cc543c37a886d61e49bce16834a737632a077090f518823d6cd96"
+    "image_sha256": "8f50c47d4c3158f910282540dc8f05a9329f1ada5c9326c01bc35b338f02b25a"
   },
   {
     "id": "由心咨询_084",
@@ -991,6 +991,20 @@
     "photographer": "Philipp Fahlbusch",
     "duplicate_of": "",
     "image_sha256": "b707d54e991972c018e01720d377dfba2fae06de09a5440c69c7a72e1e51200a"
+  },
+  {
+    "id": "内在拥抱_014",
+    "group": "内在拥抱",
+    "number": "014",
+    "image": "内在拥抱_014.jpg",
+    "text": "内在拥抱_014.txt",
+    "caption": "#内在拥抱\n那些还没被用起来的才能，可能正藏在你内在的哪里？",
+    "quote": "我们深层的无意识可以抵达我们称之为更高层的无意识，那是个体才能和潜能休眠而有待开发的部分。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第一章 我不是什么：人格",
+    "photo": "https://www.pexels.com/photo/road-between-autumn-trees-3198924/",
+    "photographer": "Tara Robinson",
+    "duplicate_of": "",
+    "image_sha256": "bfc1a9a2f825d77382b17c4b9e84565d4726a6c3ce64cb54f7369d7b3b6244c5"
   },
   {
     "id": "内在拥抱_017",
