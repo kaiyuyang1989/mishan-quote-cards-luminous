@@ -70,6 +70,8 @@ def main():
     parser.add_argument('candidate_dir', type=Path)
     parser.add_argument('ids', nargs='+', help='Only the IDs already visually approved by a person')
     parser.add_argument('--source-record', type=Path, help='Defaults to candidate_dir/摄影来源记录.json')
+    parser.add_argument('--caption-revision', action='append', default=[], metavar='ID',
+                        help='Explicitly approve a reviewed question that improves the V3 copy for this ID')
     parser.add_argument('--apply', action='store_true', help='Copy files and update the formal publication list')
     args = parser.parse_args()
     folder = args.candidate_dir
@@ -82,6 +84,8 @@ def main():
     current_sources = read_json(DELIVERY / '摄影来源记录.json')
     if len(args.ids) != len(set(args.ids)):
         raise ValueError('Repeated input ID')
+    if len(args.caption_revision) != len(set(args.caption_revision)) or not set(args.caption_revision) <= set(args.ids):
+        raise ValueError('Caption revision IDs must be unique and included in this batch')
     if not isinstance(sources, dict):
         raise ValueError('Photo source records must be keyed by card ID')
     checks = []
@@ -97,8 +101,17 @@ def main():
             raise ValueError(f'{ident}: candidate image changed after QA')
         if not all(row.get(field) is True for field in ('quote_exact', 'attribution_exact', 'caption_exact')):
             raise ValueError(f'{ident}: quote, attribution, or caption check failed')
-        if txt.read_text(encoding='utf-8').strip() != baseline[ident]['caption'].strip():
-            raise ValueError(f'{ident}: caption differs from official V3 copy')
+        caption = txt.read_text(encoding='utf-8').strip()
+        caption_revised = caption != baseline[ident]['caption'].strip()
+        if caption_revised:
+            if ident not in args.caption_revision:
+                raise ValueError(f'{ident}: caption differs from official V3 copy; review and pass --caption-revision {ident}')
+            if row.get('caption') != caption or not row.get('caption_review'):
+                raise ValueError(f'{ident}: revised caption needs matching QA text and editorial reason')
+            if not caption.startswith('#' + baseline[ident]['group'] + '\n') or not caption.endswith('？'):
+                raise ValueError(f'{ident}: revised caption needs the matching book tag and one question')
+        elif ident in args.caption_revision:
+            raise ValueError(f'{ident}: caption revision was requested, but the caption is unchanged')
         if not all(row.get('qr_scans', {}).get(str(size)) for size in (1080, 720, 480)):
             raise ValueError(f'{ident}: QR evidence incomplete')
         contrast = row.get('contrast_p10', {})
@@ -138,6 +151,8 @@ def main():
                     raise ValueError(f'{ident}: QR cannot be read at {size}px')
         previous = DELIVERY / '卡片' / jpg.name
         checks.append({'id': ident, 'image_sha256': sha(jpg), 'caption_sha256': sha(txt),
+                       'caption_revised_from_v3': caption_revised,
+                       'caption_review': row.get('caption_review') if caption_revised else None,
                        'previous_image_sha256': sha(previous) if previous.exists() else None,
                        'photo_url': record['photo_url'], 'body_font_size': row['font_size'],
                        'contrast_p10': row['contrast_p10'], 'qr_scans': row['qr_scans']})
@@ -169,6 +184,8 @@ def main():
             'official_award_page': source_record.get('official_award_page') or source_record.get('award_page'),
             'work_level_award': source_record.get('work_level_award') or source_record.get('award_rank'),
             'work_level_award_evidence': source_record.get('work_level_award_evidence') or source_record.get('award_verification'),
+            'caption_revision_from_v3': ident in args.caption_revision,
+            'caption_revision_reason': qa_rows[ident].get('caption_review') if ident in args.caption_revision else None,
             'status': '正式目录已验收；网站发布待逐字节确认；文案待小扎发送',
         }
         if ident not in approved:

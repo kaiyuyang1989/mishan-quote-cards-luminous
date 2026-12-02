@@ -72,8 +72,11 @@ def main() -> None:
             raise FileNotFoundError(f'Missing JPG/TXT pair: {ident}')
         if (ident, sha(photo)) not in mobile_qa:
             raise ValueError(f'{ident}: missing phone readability acceptance for this exact image')
-        if copy.read_text(encoding='utf-8').strip() != row['caption'].strip():
-            raise ValueError(f'{ident}: caption differs from approved baseline')
+        caption = copy.read_text(encoding='utf-8').strip()
+        if caption != row['caption'].strip():
+            if not sources[ident].get('caption_revision_from_v3') or not sources[ident].get('caption_revision_reason'):
+                raise ValueError(f'{ident}: caption differs from approved baseline without reviewed revision')
+            row['caption'] = caption
         with Image.open(photo) as im:
             if im.size != (1080, 1080) or im.format != 'JPEG':
                 raise ValueError(f'{ident}: wrong image size or format')
