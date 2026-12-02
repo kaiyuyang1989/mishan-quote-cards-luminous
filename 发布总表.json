@@ -802,13 +802,13 @@
     "number": "129",
     "image": "由心咨询_129.jpg",
     "text": "由心咨询_129.txt",
-    "caption": "#由心咨询\n想改变外在处境，目标要先转向哪一种内在改变？",
+    "caption": "#由心咨询\n当外在处境迟迟不变，你愿意先看清自己正在向外发出什么？",
     "quote": "外在条件的变化只可能通过他们内在环境的改变而发生。我们必须要看清自己，我们发送出怎样的思维模式和感受给外界，而设定适当目标的重要指导方针就是我们经常需要把外在目标重构为内在目标。",
     "signature": "米杉《由心咨询》第八章 设定目标",
-    "photo": "https://www.pexels.com/photo/snowy-mountain-peaks-in-pink-sky-4326894/",
-    "photographer": "ArtHouse Studio",
+    "photo": "https://www.pexels.com/photo/black-and-white-portrait-of-a-stylish-woman-in-chicago-36614939/",
+    "photographer": "Mariya Klyachko",
     "duplicate_of": "",
-    "image_sha256": "a5c735722f707eaa8b4eb1144fcb09483e72868620c9210e06a3b72a9e1c60e9"
+    "image_sha256": "0e40e2ea8068ccf0ae25ba00655a55413b120faf6af4bac7c935d477bf6f7243"
   },
   {
     "id": "由心咨询_130",
@@ -2810,6 +2810,20 @@
     "photographer": "Raymond Petrik",
     "duplicate_of": "",
     "image_sha256": "dd5f90ce6d5750e50528088405e7e47fed8eed3529bbbc2d45666cea192b0a85"
+  },
+  {
+    "id": "内在拥抱_138",
+    "group": "内在拥抱",
+    "number": "138",
+    "image": "内在拥抱_138.jpg",
+    "text": "内在拥抱_138.txt",
+    "caption": "#内在拥抱\n当同一种内在限制反复出现，你会先听听它像谁的声音？",
+    "quote": "在多数个案中，我们必须要对来访者内化的父母模型进行工作，因为那些内化的父母模型经常是作为局限的子人格在进行工作。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/man-standing-looking-around-in-lecture-room-11456615/",
+    "photographer": "John Paul Tougan",
+    "duplicate_of": "",
+    "image_sha256": "f60662c7dae4850e24e82adc2f29e0a9a75bb098c67ff37cf78d221ad3890cef"
   },
   {
     "id": "内在拥抱_139",

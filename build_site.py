@@ -49,6 +49,9 @@ def mobile_qa_by_image() -> set[tuple[str, str]]:
 def main() -> None:
     approved = read_json(DELIVERY / '已验收编号.json')
     sources = read_json(DELIVERY / '摄影来源记录.json')
+    previous_manifest = ROOT / '发布总表.json'
+    published_sha = ({row['id']: row.get('image_sha256') for row in read_json(previous_manifest)}
+                     if previous_manifest.exists() else {})
     if not isinstance(approved, list) or len(set(approved)) != len(approved):
         raise ValueError('Approved IDs must be a unique list')
     source_rows = read_json(BASE)
@@ -77,10 +80,14 @@ def main() -> None:
             if not sources[ident].get('caption_revision_from_v3') or not sources[ident].get('caption_revision_reason'):
                 raise ValueError(f'{ident}: caption differs from approved baseline without reviewed revision')
             row['caption'] = caption
+        image_sha = sha(photo)
         with Image.open(photo) as im:
             if im.size != (1080, 1080) or im.format != 'JPEG':
                 raise ValueError(f'{ident}: wrong image size or format')
-            check_qr(im, ident)
+            # An identical image was already scanned at publication. The exact
+            # current image also has its own phone QA record above.
+            if published_sha.get(ident) != image_sha:
+                check_qr(im.copy(), ident)
         for source in (photo, copy):
             destination = public / source.name
             if not destination.exists() or sha(destination) != sha(source):
@@ -89,7 +96,7 @@ def main() -> None:
                 raise ValueError(f'{ident}: site copy differs from delivery file')
         row['photo'] = sources[ident]['photo_url']
         row['photographer'] = sources[ident]['photographer']
-        row['image_sha256'] = sha(photo)
+        row['image_sha256'] = image_sha
         entries.append(row)
     (ROOT / '发布总表.json').write_text(json.dumps(entries, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     extras = {p.stem for p in public.glob('*.jpg')} - set(approved)
