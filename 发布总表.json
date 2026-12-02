@@ -56,6 +56,20 @@
     "image_sha256": "2511f92682b0d669e439c22b17ea92d62f17343e214150ffdab8434093fa5ccc"
   },
   {
+    "id": "由心咨询_014",
+    "group": "由心咨询",
+    "number": "014",
+    "image": "由心咨询_014.jpg",
+    "text": "由心咨询_014.txt",
+    "caption": "#由心咨询\n当你觉得自己不够明亮，是光消失了，还是灯罩挡住了它？",
+    "quote": "我们都像是一个个散发着光亮的灯泡，被许多个人化的灯罩所包围。",
+    "signature": "米杉《由心咨询》第一章扎根本性",
+    "photo": "https://www.pexels.com/photo/elegant-minimalist-white-dress-with-flower-39180930/",
+    "photographer": "Tanita Lupa",
+    "duplicate_of": "",
+    "image_sha256": "693eb72e24a317dd76582eef004cef7a4b166f4be882fc61001ce1fd824a04f8"
+  },
+  {
     "id": "由心咨询_016",
     "group": "由心咨询",
     "number": "016",
@@ -1243,6 +1257,20 @@
     "photographer": "Esra Bürcün Erşahin",
     "duplicate_of": "",
     "image_sha256": "55067b827301adcf03b05ba19f987023978c115b511714de3b1ceeb37709c02b"
+  },
+  {
+    "id": "内在拥抱_113",
+    "group": "内在拥抱",
+    "number": "113",
+    "image": "内在拥抱_113.jpg",
+    "text": "内在拥抱_113.txt",
+    "caption": "#内在拥抱\n当身体、情绪或念头抓住你，冥想邀请你松开什么？",
+    "quote": "冥想需要祛除对身体、情绪和思维的认同。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/traditional-dance-performer-in-sumedang-40409539/",
+    "photographer": "Jeny Godjali",
+    "duplicate_of": "",
+    "image_sha256": "a04d8c565cc514176bc1ec09fdd9a8c5c825df5cd9b8d10427351be422556b52"
   },
   {
     "id": "内在拥抱_114",
