@@ -1147,6 +1147,20 @@
     "image_sha256": "ccd2eb1600630973e3b9f805e60a4b88fa9dce91f3ac89f6924866248175c37c"
   },
   {
+    "id": "内在拥抱_072",
+    "group": "内在拥抱",
+    "number": "072",
+    "image": "内在拥抱_072.jpg",
+    "text": "内在拥抱_072.txt",
+    "caption": "#内在拥抱\n周围的恐惧升起时，你会先向哪里寻找驱散它的力量？",
+    "quote": "只有我们的内在之光可以驱走周遭的黑暗，只有我们自身的关爱可以驱散周遭的恐惧。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第五章 系统心理学",
+    "photo": "https://www.pexels.com/photo/18372641/",
+    "photographer": "FURKAN GÜNEŞ",
+    "duplicate_of": "",
+    "image_sha256": "198281d97f4c51137b48bebffa037bc104f18a049169e66b849b750f58e62ae8"
+  },
+  {
     "id": "内在拥抱_074",
     "group": "内在拥抱",
     "number": "074",
@@ -1341,6 +1355,20 @@
     "photographer": "Riccardo Bertolo",
     "duplicate_of": "",
     "image_sha256": "3697a390386f32495a73db6ec8b0f64e38865ebc7ac440530e421f5ffed49981"
+  },
+  {
+    "id": "内在拥抱_105",
+    "group": "内在拥抱",
+    "number": "105",
+    "image": "内在拥抱_105.jpg",
+    "text": "内在拥抱_105.txt",
+    "caption": "#内在拥抱\n一个新的选择，可以同时落在哪些内外层面？",
+    "quote": "澄清意愿就是要做出新的选择，设定目标（包括存在目标、行动目标、内在目标和外在目标）。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/29956767/",
+    "photographer": "Dmytro Kormylets",
+    "duplicate_of": "",
+    "image_sha256": "d9bdf4821a56479d08f339896cac3bf0d76251dc5a70452c97ebb3ab09a2437e"
   },
   {
     "id": "内在拥抱_106",
