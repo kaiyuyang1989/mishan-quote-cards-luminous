@@ -176,10 +176,10 @@
     "caption": "#由心咨询\n当一个人被真正听见，他更可能放下什么？",
     "quote": "真正地倾听，积极地倾听，是与他人高质量同在的一种表达，这可以使得他人褪去伪装，表达出任何内心的包袱。",
     "signature": "米杉《由心咨询》第三章 与来访者面对面 匹配、倾听、镜射、赋力",
-    "photo": "https://www.pexels.com/photo/women-having-a-conversation-at-home-8997942/",
-    "photographer": "PNW Production",
+    "photo": "https://www.pexels.com/photo/woman-smiling-with-flowers-in-a-summer-garden-39934487/",
+    "photographer": "Ken Cheatham",
     "duplicate_of": "",
-    "image_sha256": "cc1747ec35875d920af066423f29f2b3ee77ec8357649790dd9403de32e851ed"
+    "image_sha256": "0c38d90b665dc4d162da41d22301f2d16f5c34a02349fe08cbfdb3a7949cf613"
   },
   {
     "id": "由心咨询_034",
@@ -1215,6 +1215,20 @@
     "photographer": "Ahmed",
     "duplicate_of": "",
     "image_sha256": "6c2057f9d084e80df8097d1853c39cebaedf822d4ecc28306f4fc611aa429c57"
+  },
+  {
+    "id": "内在拥抱_039",
+    "group": "内在拥抱",
+    "number": "039",
+    "image": "内在拥抱_039.jpg",
+    "text": "内在拥抱_039.txt",
+    "caption": "#内在拥抱\n想要真正成长，除了学习新东西，还需要清理什么？",
+    "quote": "清除那些我们不想要的负面程序，以及那些过时的软件，是我们成长和疗愈的必要组成部分。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第三章 成长与疗愈的过程",
+    "photo": "https://www.pexels.com/photo/reindeers-resting-under-a-rainbow-in-norwegian-mountains-33391698/",
+    "photographer": "Bingqian Li",
+    "duplicate_of": "",
+    "image_sha256": "67210650214300616ee146ac896babfd21cf0ecea6478568d991e493ad022c38"
   },
   {
     "id": "内在拥抱_040",
