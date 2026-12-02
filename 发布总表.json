@@ -280,6 +280,20 @@
     "image_sha256": "4183852a385acabf477cdd1ba4af242b4b6d01103fc975ef35802f99fb2dc421"
   },
   {
+    "id": "由心咨询_079",
+    "group": "由心咨询",
+    "number": "079",
+    "image": "由心咨询_079.jpg",
+    "text": "由心咨询_079.txt",
+    "caption": "#由心咨询\n当自己越说越困在头脑里，怎样把注意力带回身体？",
+    "quote": "最简单也是最有效的让我们的来访者从头脑转换到身体的方法就是请他们停止说话，把注意力集中在他们的身体上。",
+    "signature": "米杉《由心咨询》第六章 对情绪能量进行工作：会见内在小孩",
+    "photo": "https://www.pexels.com/photo/professional-diver-entering-blue-pool-surface-38223491/",
+    "photographer": "Célio Júnior",
+    "duplicate_of": "",
+    "image_sha256": "48f0473b9b077fc278a5a45aa77dbb753254b9dde18be4bf6953f33dba2b4102"
+  },
+  {
     "id": "由心咨询_080",
     "group": "由心咨询",
     "number": "080",
@@ -334,6 +348,20 @@
     "photographer": "Ahmet Yüksek",
     "duplicate_of": "",
     "image_sha256": "f0e87353fe630cc9d28558774de732019fa5331d30ba780706628ee9c1b08c4e"
+  },
+  {
+    "id": "由心咨询_090",
+    "group": "由心咨询",
+    "number": "090",
+    "image": "由心咨询_090.jpg",
+    "text": "由心咨询_090.txt",
+    "caption": "#由心咨询\n当一个真相还未浮现，你能给它留出什么？",
+    "quote": "疗愈发生在背负着过去的能量被带入内在父母的意识中。\n任何需要显露出来的真相都有他们自己的时间表。",
+    "signature": "米杉《由心咨询》第六章 对情绪能量进行工作：会见内在小孩",
+    "photo": "https://www.pexels.com/photo/child-playing-in-fountain-at-belo-horizonte-landmark-39418037/",
+    "photographer": "Malcoln Oliveira",
+    "duplicate_of": "",
+    "image_sha256": "1ce5334f3f6ac1e1ea55e891462473a5164b7cd74a475249b4db7ba166fe2556"
   },
   {
     "id": "由心咨询_093",
@@ -1369,6 +1397,20 @@
     "photographer": "Silvio Pelegrin",
     "duplicate_of": "",
     "image_sha256": "98b8b00ace15ac4856fdb4be5f1acc482eef3c3b8070fbcde0055e6e97a4c38b"
+  },
+  {
+    "id": "内在拥抱_129",
+    "group": "内在拥抱",
+    "number": "129",
+    "image": "内在拥抱_129.jpg",
+    "text": "内在拥抱_129.txt",
+    "caption": "#内在拥抱\n识别困住自己的信念时，还可以回看哪类经历？",
+    "quote": "在任何合适的时候，识别与创伤性经历有关的信念模式。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/view-of-the-split-rock-lighthouse-on-the-north-shore-of-lake-superior-in-22815303/",
+    "photographer": "Caleb Falkenhagen",
+    "duplicate_of": "",
+    "image_sha256": "ad12fc5057b3266d684afdc6e9cfcce3bdf9cccfb6652eba24e6183052607c89"
   },
   {
     "id": "内在拥抱_130",
