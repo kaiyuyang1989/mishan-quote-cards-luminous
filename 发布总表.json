@@ -504,6 +504,20 @@
     "image_sha256": "5e35563f80043de52f555863177a5b91a06b7c9128acd69dc3cf49081e8686de"
   },
   {
+    "id": "由心咨询_095",
+    "group": "由心咨询",
+    "number": "095",
+    "image": "由心咨询_095.jpg",
+    "text": "由心咨询_095.txt",
+    "caption": "#由心咨询\n想让奇迹有机会发生，你今天会怎样看待身边的人和事？",
+    "quote": "如果你喜欢奇迹发生，请你现在就调整好自己，如果你准备好迎接它们，它们就会发生。期待最好的，从每一件事情上、每一个人身上发现最好的。保持完全的开放与信任，凡事皆有可能！",
+    "signature": "米杉《由心咨询》第七章 对认知模式进行工作",
+    "photo": "https://www.pexels.com/photo/surfer-jumps-on-sea-wave-20111605/",
+    "photographer": "Samuel Jerónimo",
+    "duplicate_of": "",
+    "image_sha256": "a5215c8ef659eda17fae43c13d114c8dbe11cba3881e8109564340a9a4b829d0"
+  },
+  {
     "id": "由心咨询_097",
     "group": "由心咨询",
     "number": "097",
@@ -2419,6 +2433,20 @@
     "photographer": "Andreas Schnabl",
     "duplicate_of": "",
     "image_sha256": "0c3df4348832ebf3b87c6ab205b71563c758ba596db923da51c575f735711319"
+  },
+  {
+    "id": "内在拥抱_154",
+    "group": "内在拥抱",
+    "number": "154",
+    "image": "内在拥抱_154.jpg",
+    "text": "内在拥抱_154.txt",
+    "caption": "#内在拥抱\n遇见受伤的自己，可以从哪个内在位置伸出手？",
+    "quote": "我们必须转化未解决的情绪能量，我们必须坚定地锚定在内在父母的空间，拥抱我们受伤的内在空间。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》结语 个人成长与全球疗愈",
+    "photo": "https://www.pexels.com/photo/stunning-aerial-shot-of-fuego-volcano-eruption-38135492/",
+    "photographer": "Diego Girón",
+    "duplicate_of": "",
+    "image_sha256": "290a1b22dad46e87f24a47bafd5f7ef839704904d17fce03b7ec31d17e09b815"
   },
   {
     "id": "内在拥抱_156",
