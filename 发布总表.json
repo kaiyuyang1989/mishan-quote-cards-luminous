@@ -1026,13 +1026,13 @@
     "number": "061",
     "image": "内在拥抱_061.jpg",
     "text": "内在拥抱_061.txt",
-    "caption": "#内在拥抱\n在你想实现的梦背后，哪些内在因素是主要驱动力？",
+    "caption": "#内在拥抱\n当你想靠近一个梦想，什么会在背后推动你？",
     "quote": "我们的感受和思维模式是我们梦背后的主要驱动力。",
     "signature": "米杉《内在父母与内在小孩的拥抱》第五章 系统心理学",
-    "photo": "https://www.pexels.com/photo/short-eared-owl-in-flight-over-grassy-field-36057993/",
-    "photographer": "Veronika Andrews",
+    "photo": "https://www.pexels.com/photo/dramatic-winter-scene-with-flowing-red-fabric-36457118/",
+    "photographer": "Esra Bürçün Erşahin",
     "duplicate_of": "",
-    "image_sha256": "d8890b79164b2e1a041c342090d09bac1bd6310816fbf1d9d95ef15c687138de"
+    "image_sha256": "62193d8f49e005e9da61ae34a1f930299b1829fc3a0576f68f3f58ffdc9e60c5"
   },
   {
     "id": "内在拥抱_062",
@@ -1371,6 +1371,20 @@
     "image_sha256": "4734584ca05383a821de296f96a55bf80ad28d3f953a19960612eaf8ed8d9e36"
   },
   {
+    "id": "内在拥抱_119",
+    "group": "内在拥抱",
+    "number": "119",
+    "image": "内在拥抱_119.jpg",
+    "text": "内在拥抱_119.txt",
+    "caption": "#内在拥抱\n问题迟迟不散时，我们是否愿意先与哪份感受同在？",
+    "quote": "如果我们不能与和问题相关的感受同在，问题就会一直持续。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/mother-and-daughter-embracing-outdoors-36393879/",
+    "photographer": "Letícia Alvares",
+    "duplicate_of": "",
+    "image_sha256": "e7c00ad552914abfcf5ae1d4079fb8f42cb20bfb93ee910dcfe2e950705b4dc7"
+  },
+  {
     "id": "内在拥抱_123",
     "group": "内在拥抱",
     "number": "123",
@@ -1446,13 +1460,13 @@
     "number": "131",
     "image": "内在拥抱_131.jpg",
     "text": "内在拥抱_131.txt",
-    "caption": "#内在拥抱\n当一段经历把你困住，原文提醒你区分什么？",
+    "caption": "#内在拥抱\n经历过的事，真的定义了你是谁吗？",
     "quote": "我们的经历并非我们所是，我们所观察到的也并非我们所是。",
     "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
-    "photo": "https://www.pexels.com/photo/friends-enjoying-a-beach-sunset-view-36930033/",
-    "photographer": "Clarence Gaspar",
+    "photo": "https://www.pexels.com/de-de/foto/natur-wald-baume-tief-18796586/",
+    "photographer": "Finn Semmer",
     "duplicate_of": "",
-    "image_sha256": "14b4496e038f30d279216647d1e0c8e75e1814c3fb2bc3be0825b345a1fc8264"
+    "image_sha256": "40ef57d251bc30a8b387e374eaebfc0e1797ef5f6960a55f9a12028ccc82ad70"
   },
   {
     "id": "内在拥抱_132",
