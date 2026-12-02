@@ -140,6 +140,20 @@
     "image_sha256": "bfa7d84827c09cae406e6633a547b0a042064856f3c0677bbad37690f20a9219"
   },
   {
+    "id": "由心咨询_031",
+    "group": "由心咨询",
+    "number": "031",
+    "image": "由心咨询_031.jpg",
+    "text": "由心咨询_031.txt",
+    "caption": "#由心咨询\n你会怎样看待一个正在受困的人，才能真正把力量还给他？",
+    "quote": "如果你关心的是赋予你的来访者力量，那么，你这样认为是妥当的：他是一个完全可以为其自身负责的人，他拥有所有应对和解决挑战的必要资源。",
+    "signature": "米杉《由心咨询》第三章 与来访者面对面 匹配、倾听、镜射、赋力",
+    "photo": "https://www.pexels.com/photo/camel-caravan-in-the-moroccan-sahara-desert-37640527/",
+    "photographer": "Mehdi El Marouazi",
+    "duplicate_of": "",
+    "image_sha256": "7a7e4fb8e966c69d1ad8fc4f20a4380666f257400be1b08cd78390ee17ad9580"
+  },
+  {
     "id": "由心咨询_033",
     "group": "由心咨询",
     "number": "033",
@@ -1369,6 +1383,20 @@
     "photographer": "Hakeem James Hausley",
     "duplicate_of": "",
     "image_sha256": "0a4c046a3ce9a2a242de6b2f34c7b71345002d5a3101743ade0ad5dcee19a4f2"
+  },
+  {
+    "id": "内在拥抱_064",
+    "group": "内在拥抱",
+    "number": "064",
+    "image": "内在拥抱_064.jpg",
+    "text": "内在拥抱_064.txt",
+    "caption": "#内在拥抱\n旧的反应方式反复出现时，什么能帮你打开新的生活可能？",
+    "quote": "通过疗愈和成长的过程，我们会重新获得适宜的软件，把最好的东西吸引到我们的生活里。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第五章 系统心理学",
+    "photo": "https://www.pexels.com/photo/view-of-alpine-fields-in-summer-with-a-valley-in-the-background-17054031/",
+    "photographer": "Alexis Ricardo Alaurin",
+    "duplicate_of": "",
+    "image_sha256": "140ca613ab7163e1b059d54adc567be8385725c7c65be856e88c683a80f8c46d"
   },
   {
     "id": "内在拥抱_065",
