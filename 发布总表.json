@@ -1126,10 +1126,10 @@
     "caption": "#内在拥抱\n如果人格只是生命旅程的行李，真正驱使你出发的是哪一部分？",
     "quote": "人格并非我们真正所是，它并不包含我们的意识。人格是我们生命的一个媒介，是我们生命这趟旅程所要携带的，包括我们所需的所有行李。人格与本性正好相反，本性是驱使我们去经历体验的那部分。",
     "signature": "米杉《内在父母与内在小孩的拥抱》第一章 我不是什么：人格",
-    "photo": "https://www.pexels.com/photo/golden-sunrise-over-misty-forest-pathway-35283674/",
-    "photographer": "Philipp Fahlbusch",
+    "photo": "https://www.pexels.com/photo/a-man-in-gray-sweater-standing-near-the-body-of-water-while-looking-at-the-mountain-11389730/",
+    "photographer": "Victor Dunn",
     "duplicate_of": "",
-    "image_sha256": "b707d54e991972c018e01720d377dfba2fae06de09a5440c69c7a72e1e51200a"
+    "image_sha256": "f1b78b073666882e047258305d4eb6ebd8d1625fe0aadb511206b0aea97fe9c7"
   },
   {
     "id": "内在拥抱_014",
@@ -1144,6 +1144,20 @@
     "photographer": "Tara Robinson",
     "duplicate_of": "",
     "image_sha256": "bfc1a9a2f825d77382b17c4b9e84565d4726a6c3ce64cb54f7369d7b3b6244c5"
+  },
+  {
+    "id": "内在拥抱_015",
+    "group": "内在拥抱",
+    "number": "015",
+    "image": "内在拥抱_015.jpg",
+    "text": "内在拥抱_015.txt",
+    "caption": "#内在拥抱\n你从不同人生角色里学到的东西，怎样塑造着今天的你？",
+    "quote": "人格内化整合了一系列我们在生活中经由不同角色习得的技能、特质及行为模式，这些以不同的“子人格”在发挥着作用。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第一章 我不是什么：人格",
+    "photo": "https://www.pexels.com/photo/rural-worker-engaged-in-traditional-farming-40664275/",
+    "photographer": "Tahamie Farooqui",
+    "duplicate_of": "",
+    "image_sha256": "5424c977fc0c107212f5e8b3ab9ccdfe3d19d016f32e3f9d7ac121658de8df43"
   },
   {
     "id": "内在拥抱_016",
