@@ -406,6 +406,19 @@
     "image_sha256": "a5c735722f707eaa8b4eb1144fcb09483e72868620c9210e06a3b72a9e1c60e9"
   },
   {
+    "id": "由心咨询_130",
+    "group": "由心咨询",
+    "number": "130",
+    "image": "由心咨询_130.jpg",
+    "text": "由心咨询_130.txt",
+    "caption": "#由心咨询\n快乐若不必等到得到之后，它可以先成为哪一种力量？",
+    "quote": "快乐并非是在得到什么“之后”而来，开心喜乐是吸引想要的现实的前提条件，他们是在“之前”到来。",
+    "signature": "米杉《由心咨询》第八章 设定目标",
+    "photo": "https://www.pexels.com/photo/tourists-enjoying-sunset-on-lencois-maranhenses-dunes-33424742/",
+    "photographer": "Renata Meneses",
+    "image_sha256": "c50a0b1911d2253a4e8aad3644beb01533296a2401554f288297810dda1c0609"
+  },
+  {
     "id": "由心咨询_132",
     "group": "由心咨询",
     "number": "132",
@@ -1030,10 +1043,10 @@
     "caption": "#内在拥抱\n别人身上那个让你反感的点，可能在提醒你清理什么？",
     "quote": "当你指出另一个人身上你所不喜欢的东西，可以肯定的是你自己身上也有。而你接下来的工作就是要清除那个你不喜欢的点。",
     "signature": "米杉《内在父母与内在小孩的拥抱》第五章 系统心理学",
-    "photo": "https://www.pexels.com/photo/hand-casting-shadow-on-wall-18725571/",
-    "photographer": "EVA VAR",
+    "photo": "https://www.pexels.com/photo/minimalist-tree-in-misty-huacho-field-38256640/",
+    "photographer": "Andy Yoshikawa",
     "duplicate_of": "",
-    "image_sha256": "a075d8121330bb1065bb1fbbe4a00a38ab63ca2f7740f332cc8cc872ee31f393"
+    "image_sha256": "9accc2cac940076b967886667197d3ac3cca39656003cebcfde9381c7a7042d5"
   },
   {
     "id": "内在拥抱_077",
