@@ -546,6 +546,20 @@
     "image_sha256": "8c4f4bf13afbab2055f7bcb467378276f88ea580d7b952fec1bfa3e6628dfcff"
   },
   {
+    "id": "由心咨询_128",
+    "group": "由心咨询",
+    "number": "128",
+    "image": "由心咨询_128.jpg",
+    "text": "由心咨询_128.txt",
+    "caption": "#由心咨询\n面对同一场经历，你愿意成为受害者，还是谁？",
+    "quote": "在每一场经历面前，问题都保持不变：\n我选择无能为力还是充满力量信心？\n选择成为内在小孩还是内在父母？\n受害者还是创造者？\n痛苦还是喜乐？……\n我选择在哪里存在？……",
+    "signature": "米杉《由心咨询》第八章 设定目标",
+    "photo": "https://www.pexels.com/photo/dynamic-boxer-training-with-punch-bag-in-studio-40671477/",
+    "photographer": "Dwi Setyo",
+    "duplicate_of": "",
+    "image_sha256": "57358839c6cdf90db9e2fb69192d098f1bda0464380f0ed430c48f4bc3248fe3"
+  },
+  {
     "id": "由心咨询_129",
     "group": "由心咨询",
     "number": "129",
@@ -697,6 +711,20 @@
     "photographer": "Ray Bilcliff",
     "duplicate_of": "",
     "image_sha256": "d4a5f4243ecf07b422701bb5093e6ea8d9b837c1e53256e9314c7cfb1f5740e8"
+  },
+  {
+    "id": "由心咨询_162",
+    "group": "由心咨询",
+    "number": "162",
+    "image": "由心咨询_162.jpg",
+    "text": "由心咨询_162.txt",
+    "caption": "#由心咨询\n当别人替你解释梦，你真正需要的是什么？",
+    "quote": "咨询师应尽最大可能避免提供准备好的解释。梦者不需要对他的梦的聪明的分析，他需要的是“洞见”。洞见来自“内在”所以，考虑多花时间来做这项工作……即使提供小的线索也能够帮助释放意义。",
+    "signature": "米杉《由心咨询》第九章 对梦工作",
+    "photo": "https://www.pexels.com/photo/paragliding-adventure-over-breathtaking-oludeniz-35576326/",
+    "photographer": "Adem Percem",
+    "duplicate_of": "",
+    "image_sha256": "3442d22bab220065612d09eca09e35b65fd08be516b853d4f7c6351936cf4d38"
   },
   {
     "id": "由心咨询_177",
@@ -1747,6 +1775,20 @@
     "photographer": "Mohamed Saied",
     "duplicate_of": "",
     "image_sha256": "4734584ca05383a821de296f96a55bf80ad28d3f953a19960612eaf8ed8d9e36"
+  },
+  {
+    "id": "内在拥抱_118",
+    "group": "内在拥抱",
+    "number": "118",
+    "image": "内在拥抱_118.jpg",
+    "text": "内在拥抱_118.txt",
+    "caption": "#内在拥抱\n忙着做眼前的事时，如何同时照看自己的内在？",
+    "quote": "我们可以训练自己发展出一种双重意识，即一边正常地关注我们的外在活动，同时把我们一部分的注意力转向我们的内在世界。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/silhouette-basketball-game-near-national-monument-40297868/",
+    "photographer": "Ari Mustofa",
+    "duplicate_of": "",
+    "image_sha256": "e2a0a18a0d7f9a052c695c4f1990ed51c027be3a045b1e7df3ec70d083603d6a"
   },
   {
     "id": "内在拥抱_119",
