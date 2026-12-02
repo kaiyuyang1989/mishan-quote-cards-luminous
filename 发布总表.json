@@ -2154,6 +2154,20 @@
     "image_sha256": "92bb010c2456d156782c2eb577fde1dc2cf032ab8695fec4d03b6ed7a04d07b9"
   },
   {
+    "id": "内在拥抱_089",
+    "group": "内在拥抱",
+    "number": "089",
+    "image": "内在拥抱_089.jpg",
+    "text": "内在拥抱_089.txt",
+    "caption": "#内在拥抱\n听一个人讲述困境时，你还能听见什么尚未被照顾到？",
+    "quote": "倾听，是让来访者接触到潜在的情绪能量，咨询师便可以镜射和具体化究竟是什么受伤了，什么依然有反应或没有得到解决。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/scenic-view-of-mount-fuji-with-cherry-blossoms-in-spring-33368124/",
+    "photographer": "Vinny Anugraha",
+    "duplicate_of": "",
+    "image_sha256": "c50b34e15ccf0b948d5994ae79b217bd32b1b5fe6a2203dfbf0874bd41c70275"
+  },
+  {
     "id": "内在拥抱_091",
     "group": "内在拥抱",
     "number": "091",
@@ -2698,6 +2712,20 @@
     "photographer": "Austin Sullivan",
     "duplicate_of": "",
     "image_sha256": "ec7eb89470850304a6392c7742b9f36fd3e86f15fd34a48a99eddc7718210c96"
+  },
+  {
+    "id": "内在拥抱_135",
+    "group": "内在拥抱",
+    "number": "135",
+    "image": "内在拥抱_135.jpg",
+    "text": "内在拥抱_135.txt",
+    "caption": "#内在拥抱\n问题取向的想法响起时，哪个内在部分可能在说“我不行”？",
+    "quote": "消极的认知模式是内在小孩制造的状态，它们表达了它们的无能为力，它们是问题取向的。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/silhouette-of-person-walking-through-smoke-indoors-32094571/",
+    "photographer": "Raihan Ali",
+    "duplicate_of": "",
+    "image_sha256": "ad0b7f6b7969f2cba2eaa7b09871fdeb7553382dea8c2dbba5a29de762a4a827"
   },
   {
     "id": "内在拥抱_136",
