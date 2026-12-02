@@ -504,6 +504,20 @@
     "image_sha256": "73a555467275fa4d0d7d1d26dbbc71a94e52b93c815a770f7219e05cc000afef"
   },
   {
+    "id": "由心咨询_099",
+    "group": "由心咨询",
+    "number": "099",
+    "image": "由心咨询_099.jpg",
+    "text": "由心咨询_099.txt",
+    "caption": "#由心咨询\n我们心里认定的“真实”，会怎样影响眼前所见？",
+    "quote": "生活不断地给予我们所要求的，我们得到的就是我们所想的。我们认为什么是真实的，我们就会看到什么，除非我们有开放的思维，看事物如其所是。",
+    "signature": "米杉《由心咨询》第七章 对认知模式进行工作",
+    "photo": "https://www.pexels.com/photo/portrait-of-a-man-with-traditional-face-paint-32151652/",
+    "photographer": "Alva Shoot",
+    "duplicate_of": "由心咨询_097",
+    "image_sha256": "21085ed7b1378481f68e9b80e2cac502275149cd451c8375aa13669c84320ef4"
+  },
+  {
     "id": "由心咨询_101",
     "group": "由心咨询",
     "number": "101",
@@ -1679,6 +1693,20 @@
     "image_sha256": "abdce4dbc1f9bdc8464a42ce7eb7cc68de01f80eb8f355716d7c3809426478f4"
   },
   {
+    "id": "内在拥抱_088",
+    "group": "内在拥抱",
+    "number": "088",
+    "image": "内在拥抱_088.jpg",
+    "text": "内在拥抱_088.txt",
+    "caption": "#内在拥抱\n当咨询师安静地陪一个人时，比技巧更重要的是什么？",
+    "quote": "本性咨询师知道咨询技术是一种有关存在(being)的技能，而不仅仅是技巧。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/woman-standing-on-balcony-at-dawn-20647793/",
+    "photographer": "Seats Photographix",
+    "duplicate_of": "",
+    "image_sha256": "92bb010c2456d156782c2eb577fde1dc2cf032ab8695fec4d03b6ed7a04d07b9"
+  },
+  {
     "id": "内在拥抱_091",
     "group": "内在拥抱",
     "number": "091",
@@ -1831,6 +1859,20 @@
     "photographer": "Michael Schlierf",
     "duplicate_of": "",
     "image_sha256": "97ba9ad53ccd4d1bc7c8c8d2242989d07ad804509b65969a2e997a90d17e7c70"
+  },
+  {
+    "id": "内在拥抱_108",
+    "group": "内在拥抱",
+    "number": "108",
+    "image": "内在拥抱_108.jpg",
+    "text": "内在拥抱_108.txt",
+    "caption": "#内在拥抱\n冥想为何不只靠让头脑安静？",
+    "quote": "如果受伤的内在空间和消极的程序还没有被清除，就不可能拥有完全成功的冥想。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/st-peter-s-basilica-through-open-window-in-rome-36585072/",
+    "photographer": "Brian Williams",
+    "duplicate_of": "",
+    "image_sha256": "de289b1d5242c4952dc4a4b37bee4a1c70aef8ef413b49e48c76def687710a61"
   },
   {
     "id": "内在拥抱_109",
