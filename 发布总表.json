@@ -791,10 +791,10 @@
     "caption": "#内在拥抱\n你以为还在未来的哪一部分自己，已经在此刻存在？",
     "quote": "我们的高我不只是一个“潜能”，它更是一个在当下的实在，是同样的“我”在另一个实相层面。",
     "signature": "米杉《内在父母与内在小孩的拥抱》第二章 我是谁：自我",
-    "photo": "https://www.pexels.com/photo/serene-sunrise-over-misty-meadow-36742376/",
-    "photographer": "Tonmoy Bhakta",
+    "photo": "https://www.pexels.com/photo/scenic-sunrise-over-rice-fields-in-west-nusa-tenggara-37550289/",
+    "photographer": "Ilham Zovanka",
     "duplicate_of": "",
-    "image_sha256": "87d84f4aa9d59f6211ad4eed653053db578b449ebf10ce0f76fdd516e43462b3"
+    "image_sha256": "d2d468c3ccad00c60c7bd6dc9ea1979949804b0f85764457c55fd4d994f93ffc"
   },
   {
     "id": "内在拥抱_025",
@@ -809,6 +809,20 @@
     "photographer": "Matthew DeVries",
     "duplicate_of": "",
     "image_sha256": "dabb7233ee5ba138c4961a7a7c281b189515c0388f7149ee82920b08dc885f4a"
+  },
+  {
+    "id": "内在拥抱_026",
+    "group": "内在拥抱",
+    "number": "026",
+    "image": "内在拥抱_026.jpg",
+    "text": "内在拥抱_026.txt",
+    "caption": "#内在拥抱\n你身上哪些看似普通的人性特质，也扎根于更深的本性？",
+    "quote": "实际上，所有人性的特质都与超个人特质紧密关联。如果没有本性，就没有所谓的“人”的特性。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第二章 我是谁：自我",
+    "photo": "https://www.pexels.com/photo/smiling-woman-in-white-dress-20160000/",
+    "photographer": "Muhammad-Taha Ibrahim",
+    "duplicate_of": "",
+    "image_sha256": "878ea3b3ce8f0a93d5a9bc70cd0f60e8f3ba8b657c009b849cac9525a7c4c7ad"
   },
   {
     "id": "内在拥抱_027",
@@ -993,6 +1007,34 @@
     "image_sha256": "53205bc641b9c371a3afa29158b3be2d70172c006ac5fad3d5b3921f9d83cfa5"
   },
   {
+    "id": "内在拥抱_048",
+    "group": "内在拥抱",
+    "number": "048",
+    "image": "内在拥抱_048.jpg",
+    "text": "内在拥抱_048.txt",
+    "caption": "#内在拥抱\n当思想与物质不再分离，你会怎样理解它们共同的来源？",
+    "quote": "宇宙是能量，能量是意识，思想和物质都是同样的潜藏于宇宙意识的两个方面。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第四章 能量心理学",
+    "photo": "https://www.pexels.com/photo/27960066/",
+    "photographer": "travelers_tw",
+    "duplicate_of": "",
+    "image_sha256": "cfbd19daf736f761b29b0037c1e0c4388689a7d5088154b5895dfe5e4081300e"
+  },
+  {
+    "id": "内在拥抱_050",
+    "group": "内在拥抱",
+    "number": "050",
+    "image": "内在拥抱_050.jpg",
+    "text": "内在拥抱_050.txt",
+    "caption": "#内在拥抱\n哪一次成长，让你感到自己的状态正在悄悄转化？",
+    "quote": "成长和疗愈，甚至是躯体健康，都与能量振动水平的转换、能量的转化密切相关。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第四章 能量心理学",
+    "photo": "https://www.pexels.com/photo/suspension-bridge-in-lush-banten-forest-37877837/",
+    "photographer": "Andreas Suwardy",
+    "duplicate_of": "",
+    "image_sha256": "057ef3c2a1febc1c69caa865aec38f0085c9ac22a51fd775f1c51c23a2821db9"
+  },
+  {
     "id": "内在拥抱_051",
     "group": "内在拥抱",
     "number": "051",
@@ -1159,6 +1201,20 @@
     "photographer": "Nico Marín",
     "duplicate_of": "",
     "image_sha256": "2f649af7a79348ce885fafcfd45d3ddd3dae584bfe16f70fc7f1b9793e794c99"
+  },
+  {
+    "id": "内在拥抱_067",
+    "group": "内在拥抱",
+    "number": "067",
+    "image": "内在拥抱_067.jpg",
+    "text": "内在拥抱_067.txt",
+    "caption": "#内在拥抱\n面对不妥与美好，我们分别能作出什么选择？",
+    "quote": "如果我们遇到不妥的事情，我们可以选择去清理它。如果我们碰到美好的事情，我们可以声明那就是我们自己的。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第五章 系统心理学",
+    "photo": "https://www.pexels.com/photo/36335010/",
+    "photographer": "Jonathan Walker",
+    "duplicate_of": "",
+    "image_sha256": "aa5086fa89908f3d413b914c247030be7722f717aaaf72871dc2ba63f578c2d0"
   },
   {
     "id": "内在拥抱_068",
