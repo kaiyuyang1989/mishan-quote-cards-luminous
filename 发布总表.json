@@ -616,6 +616,20 @@
     "image_sha256": "8c4f4bf13afbab2055f7bcb467378276f88ea580d7b952fec1bfa3e6628dfcff"
   },
   {
+    "id": "由心咨询_125",
+    "group": "由心咨询",
+    "number": "125",
+    "image": "由心咨询_125.jpg",
+    "text": "由心咨询_125.txt",
+    "caption": "#由心咨询\n外界这面镜子，正在提醒你把什么给予自己？",
+    "quote": "当我们理解我们周围的世界是一面大镜子，我们就可以从中看出任何我们需要拥有的，即我们还未给予自身的。\n我们的需要表明我们还未给予自身。",
+    "signature": "米杉《由心咨询》第八章 设定目标",
+    "photo": "https://www.pexels.com/photo/person-lying-down-on-barren-desert-17317339/",
+    "photographer": "Vasilis Karkalas",
+    "duplicate_of": "",
+    "image_sha256": "a740a3c550c28eb933706a8f10b03a9f7edfc24fef27b580375d7f218a7a9725"
+  },
+  {
     "id": "由心咨询_128",
     "group": "由心咨询",
     "number": "128",
@@ -2027,6 +2041,20 @@
     "photographer": "Consuelo Borroni",
     "duplicate_of": "",
     "image_sha256": "6cd380d3cf3c6495152ce52151538dd11d3da0f679540fe28cd23b324fd8e62b"
+  },
+  {
+    "id": "内在拥抱_122",
+    "group": "内在拥抱",
+    "number": "122",
+    "image": "内在拥抱_122.jpg",
+    "text": "内在拥抱_122.txt",
+    "caption": "#内在拥抱\n阻碍冥想深入的，可能不只是杂念，还有什么未被照看？",
+    "quote": "如果受伤的内在空间和消极的程序还没有被清除，就不可能拥有完全成功的冥想。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/sloth-in-sunlit-costa-rican-jungle-39150475/",
+    "photographer": "Alberth Osorio",
+    "duplicate_of": "内在拥抱_108",
+    "image_sha256": "c4d989fdb48eb4526fd6e085012c8490c9b46296b4f9e87f86e9bcd912af17a7"
   },
   {
     "id": "内在拥抱_123",
