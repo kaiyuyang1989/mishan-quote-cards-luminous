@@ -84,6 +84,20 @@
     "image_sha256": "3cfc2698e2a4847894810c0197b050b2752ca003e2465eb6bb02d08e84c68b16"
   },
   {
+    "id": "由心咨询_017",
+    "group": "由心咨询",
+    "number": "017",
+    "image": "由心咨询_017.jpg",
+    "text": "由心咨询_017.txt",
+    "caption": "#由心咨询\n如果暂时放下“我应该是谁”，此刻的你会更接近什么？",
+    "quote": "你“认为”自己是谁没有任何的意义。你越少与你“认为的”一致，你感觉将会越好，越是在“生活”，成为“当下存在”。",
+    "signature": "米杉《由心咨询》第一章扎根本性",
+    "photo": "https://www.pexels.com/photo/28496924/",
+    "photographer": "Luis Erives",
+    "duplicate_of": "",
+    "image_sha256": "1be2b9aaa27a75eb4d79e5de746b738f93db2c8e833f7a0479bac5a15af6e624"
+  },
+  {
     "id": "由心咨询_025",
     "group": "由心咨询",
     "number": "025",
@@ -152,6 +166,20 @@
     "photographer": "Christina Watkins",
     "duplicate_of": "",
     "image_sha256": "665c571b8df2bf3fb363001a282a1a17178fbc4220d2be3c7fb6ea1967df3ad2"
+  },
+  {
+    "id": "由心咨询_036",
+    "group": "由心咨询",
+    "number": "036",
+    "image": "由心咨询_036.jpg",
+    "text": "由心咨询_036.txt",
+    "caption": "#由心咨询\n当你急着替一个人找答案时，怎样把寻找的空间还给他？",
+    "quote": "来访者并非在寻求咨询师的答案，他是在寻找自己的答案和洞见。每个人都必须根据自己的节奏寻找和发现自己的步调与方法。",
+    "signature": "米杉《由心咨询》第三章 与来访者面对面 匹配、倾听、镜射、赋力",
+    "photo": "https://www.pexels.com/photo/37561295/",
+    "photographer": "Vurzie Kim",
+    "duplicate_of": "",
+    "image_sha256": "260de02251b3036a1e408bbbf4d275c585a6d90a8a0b678b1105aff700ed3494"
   },
   {
     "id": "由心咨询_048",
@@ -474,6 +502,20 @@
     "photographer": "Thomas P",
     "duplicate_of": "",
     "image_sha256": "64dec6a8cebfa019867dc1b93796e42d7de436652112fb0cacde59267efb4376"
+  },
+  {
+    "id": "由心咨询_120",
+    "group": "由心咨询",
+    "number": "120",
+    "image": "由心咨询_120.jpg",
+    "text": "由心咨询_120.txt",
+    "caption": "#由心咨询\n当你感到匮乏时，可以回到哪里寻找内在资源？",
+    "quote": "每个人最深的渴望，不论意识到与否，主要来说，都是与其本性的结合，与内在那个有着无尽的资源——信心、喜乐、爱和创造性的内在力量空间联结。",
+    "signature": "米杉《由心咨询》第八章 设定目标",
+    "photo": "https://www.pexels.com/photo/32377231/",
+    "photographer": "Jordi Costa Tomé",
+    "duplicate_of": "",
+    "image_sha256": "9253286e06f3cf17bb5e70fa020af7feb16e97aa8e5ff54d09cabaf9bdc35c10"
   },
   {
     "id": "由心咨询_121",
@@ -1481,6 +1523,20 @@
     "photographer": "Anyela Málaga",
     "duplicate_of": "",
     "image_sha256": "ad53c851aca2c7344b1313fb341c78b400d4710e19dcca4623b1a7f65020def6"
+  },
+  {
+    "id": "内在拥抱_101",
+    "group": "内在拥抱",
+    "number": "101",
+    "image": "内在拥抱_101.jpg",
+    "text": "内在拥抱_101.txt",
+    "caption": "#内在拥抱\n总想着“到了那里就好了”时，这句话邀请你回到哪里？",
+    "quote": "我们必须要清楚地知道没有“在那里”这样的地方，这一切只发生“在这里”。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/laundry-on-a-clothesline-20104844/",
+    "photographer": "Alisa Velieva",
+    "duplicate_of": "",
+    "image_sha256": "769cd0ea9a97fe95042f86550226f56f8da06a7740792bf750d240465ac797c0"
   },
   {
     "id": "内在拥抱_102",
