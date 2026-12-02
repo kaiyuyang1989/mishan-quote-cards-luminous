@@ -210,6 +210,20 @@
     "image_sha256": "10d6e75e693be0957c91f11d02b5b3f7321b4fed667471ed9f40ea95e7d4ffb1"
   },
   {
+    "id": "由心咨询_050",
+    "group": "由心咨询",
+    "number": "050",
+    "image": "由心咨询_050.jpg",
+    "text": "由心咨询_050.txt",
+    "caption": "#由心咨询\n当你不再把自己放在受害者的位置，想重新认领什么？",
+    "quote": "不论你经历了什么，是你的选择在让经验发生。无人能对你做出什么！选择绝不做一个受害者！拥有你的感受，拥有你的选择。",
+    "signature": "米杉《由心咨询》第四章 做出选择：从受害意识到肩负责任",
+    "photo": "https://www.pexels.com/photo/33302855/",
+    "photographer": "Federico Tomasoni",
+    "duplicate_of": "",
+    "image_sha256": "76cc2dd96700cdf66a76ef04490d4f7d2c67602bb5825cff525fea468d0beb17"
+  },
+  {
     "id": "由心咨询_052",
     "group": "由心咨询",
     "number": "052",
@@ -1855,10 +1869,10 @@
     "caption": "#内在拥抱\n受伤的内在空间向你靠近时，它真正等待的是什么？",
     "quote": "受伤的内在空间只是身体里的能量，所有那些都是在寻求我们的关爱接纳。",
     "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
-    "photo": "https://unsplash.com/photos/woman-embracing-herself-in-a-dark-forest-zbFAH9cZZ7s",
-    "photographer": "Hanna Lazar",
+    "photo": "https://www.pexels.com/photo/photo-of-a-woman-with-short-hair-standing-on-a-beach-and-smiling-20153289/",
+    "photographer": "Dana Gabriela Nechifor",
     "duplicate_of": "",
-    "image_sha256": "6b3c97843124c9f8a952bb82129d221a6639b5b2f81daabeb6cecd791b241b61"
+    "image_sha256": "beabcba2d56ee1c37b770008682bc675c016ed41b3073935f043e96d011ed5aa"
   },
   {
     "id": "内在拥抱_134",
