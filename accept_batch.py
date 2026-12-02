@@ -63,7 +63,7 @@ def validate_award(record: dict, ident: str) -> None:
         raise ValueError(f'{ident}: selection or unknown award is not a prize')
     if re.search(r'(?i)top\s*\d+\s*winner', str(verification)):
         raise ValueError(f'{ident}: evidence describes a Top-N selection, not an eligible prize')
-    if not re.search(r'(?i)(?:\b(?:1st|2nd|3rd)\s+(?:place|prize)\b|\bgrand\s+prize\b|\bwinner\b|\bbest\s+photo\b|\b(?:first|second|third)\s+prize\b|第[一二三]名|[123]等奖)', str(rank)):
+    if not re.search(r'(?i)(?:\b(?:1st|2nd|3rd)\s+(?:place|prize)\b|\bgrand\s+prize\b|\bwinner\b|\brunner[\s-]?up\b|\bbest\s+photo\b|\b(?:first|second|third)\s+prize\b|第[一二三]名|[123]等奖)', str(rank)):
         raise ValueError(f'{ident}: rank does not identify a winner or placed work')
     if not str(page).startswith('https://'):
         raise ValueError(f'{ident}: official award page must be HTTPS')
