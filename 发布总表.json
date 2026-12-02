@@ -386,10 +386,10 @@
     "caption": "#由心咨询\n想靠近受伤的内在小孩，此刻可以先留意什么？",
     "quote": "内在小孩在我们的感受中存在，不是在过去，而是在当下。感受是去往创伤记忆的入口。我们感兴趣的是感受，而非对当前“问题”的描述。",
     "signature": "米杉《由心咨询》第六章 对情绪能量进行工作：会见内在小孩",
-    "photo": "https://www.pexels.com/photo/calm-body-of-water-near-mountain-during-golden-hour-1926872/",
-    "photographer": "Brett Sayles",
+    "photo": "https://www.pexels.com/photo/serene-fishing-boat-in-xiapu-bamboo-fields-38986390/",
+    "photographer": "Man Fong Wong",
     "duplicate_of": "",
-    "image_sha256": "8f2acf448a0f57bccfa6888c62f56137541652552bacd71e8c5cac938f80ce38"
+    "image_sha256": "2767eb656bd6b35c322bc93108a67c393d1859fb162ac27db3aea7859262a308"
   },
   {
     "id": "由心咨询_078",
@@ -558,6 +558,20 @@
     "photographer": "Mehdi El Marouazi",
     "duplicate_of": "",
     "image_sha256": "d5f3859b8997a732eab0a3b60849f4d363097980e6b73dda094fc5d016d4b580"
+  },
+  {
+    "id": "由心咨询_102",
+    "group": "由心咨询",
+    "number": "102",
+    "image": "由心咨询_102.jpg",
+    "text": "由心咨询_102.txt",
+    "caption": "#由心咨询\n那些像是天生的想法，可能从哪些记忆里来？",
+    "quote": "我们的认知模式来源于记忆，不管是个人的记忆，从父母那里继承的记忆，还是群体的记忆。我们在意识层面携带着记忆，当然也在潜意识层面承接着记忆。",
+    "signature": "米杉《由心咨询》第七章 对认知模式进行工作",
+    "photo": "https://www.pexels.com/photo/capitol-building-at-the-end-of-the-road-22677989/",
+    "photographer": "Nicholas Sarro",
+    "duplicate_of": "",
+    "image_sha256": "0c4103130a19ace7a205835089ea08ddc019ece1e8870c2f253a738051d6e0a5"
   },
   {
     "id": "由心咨询_105",
