@@ -1020,6 +1020,20 @@
     "image_sha256": "8e1a2364a583e398edcc1ce2e8c05f109e56a56fa7e386db36d2a0c4a03cd728"
   },
   {
+    "id": "由心咨询_175",
+    "group": "由心咨询",
+    "number": "175",
+    "image": "由心咨询_175.jpg",
+    "text": "由心咨询_175.txt",
+    "caption": "#由心咨询\n面对一个症状，除了问“怎么了”，还可以追问什么？",
+    "quote": "当咨询师面对任意一种躯体症状时，为了简单易行，可以探索这样的问题：这个症状的深层意义是什么？这个症状符合对其目的的更广泛意义上的理解吗？",
+    "signature": "米杉《由心咨询》第十章身体语言：获取身体信号的讯息",
+    "photo": "https://www.pexels.com/photo/lighthouse-on-mountain-area-11470337/",
+    "photographer": "Jonathan Cooper",
+    "duplicate_of": "",
+    "image_sha256": "94c292a25aa88b1ecbe380f40d70e8a384a1911f6e501e4a63b0bc989dd2e668"
+  },
+  {
     "id": "由心咨询_177",
     "group": "由心咨询",
     "number": "177",
@@ -2210,6 +2224,20 @@
     "image_sha256": "fcb2b100d2caaad9f266febd982129c7f68598180097cff2424721feba788b20"
   },
   {
+    "id": "内在拥抱_094",
+    "group": "内在拥抱",
+    "number": "094",
+    "image": "内在拥抱_094.jpg",
+    "text": "内在拥抱_094.txt",
+    "caption": "#内在拥抱\n比直接解决外部问题更重要的，是帮助来访者看见什么？",
+    "quote": "咨询师的目的并非是要直接解决一个外部的问题，而是帮助来访者看到他的选择：他选择成为谁，他选择如何经验这些外在环境。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/silhouette-of-a-man-climbing-up-a-narrow-ravine-17139491/",
+    "photographer": "Riccardo Vespa",
+    "duplicate_of": "",
+    "image_sha256": "ce21ba936a68e79b3788b2f70b835d87d0798e92e46532dba1b5a3d9a28a1b8e"
+  },
+  {
     "id": "内在拥抱_096",
     "group": "内在拥抱",
     "number": "096",
@@ -2530,6 +2558,20 @@
     "photographer": "Letícia Alvares",
     "duplicate_of": "",
     "image_sha256": "e7c00ad552914abfcf5ae1d4079fb8f42cb20bfb93ee910dcfe2e950705b4dc7"
+  },
+  {
+    "id": "内在拥抱_120",
+    "group": "内在拥抱",
+    "number": "120",
+    "image": "内在拥抱_120.jpg",
+    "text": "内在拥抱_120.txt",
+    "caption": "#内在拥抱\n咨询中的语言，怎样陪伴来访者走进真正需要看见的地方？",
+    "quote": "咨询师的技巧就在于用语言过程有效地引导来访者进入敏感区域，识别并进入受伤的内在空间和局限的认知模式。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/snowy-mountains-of-oukaimeden-morocco-30251304/",
+    "photographer": "ANASS ELOUIHI",
+    "duplicate_of": "",
+    "image_sha256": "a3aceef64fb43df9728939c4a20c2bea8024df70855680d021498f457ecb28e2"
   },
   {
     "id": "内在拥抱_121",
