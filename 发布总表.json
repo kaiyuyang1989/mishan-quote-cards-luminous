@@ -1287,6 +1287,20 @@
     "image_sha256": "00e397b08070b95b181da5d93819e31d411d52425dacf484659ffebe5918a124"
   },
   {
+    "id": "内在拥抱_087",
+    "group": "内在拥抱",
+    "number": "087",
+    "image": "内在拥抱_087.jpg",
+    "text": "内在拥抱_087.txt",
+    "caption": "#内在拥抱\n成长和疗愈最深处，是在回答哪两个关于“我”的问题？",
+    "quote": "成长、疗愈与转化都是基本的同一性问题：我选择做谁？我选择认同内在现实的哪一部分？",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/elk-bugling-in-colorado-during-fall-rut-28933802/",
+    "photographer": "Steve Burcham",
+    "duplicate_of": "",
+    "image_sha256": "abdce4dbc1f9bdc8464a42ce7eb7cc68de01f80eb8f355716d7c3809426478f4"
+  },
+  {
     "id": "内在拥抱_091",
     "group": "内在拥抱",
     "number": "091",
@@ -1411,6 +1425,20 @@
     "photographer": "Esra Bürcün Erşahin",
     "duplicate_of": "",
     "image_sha256": "55067b827301adcf03b05ba19f987023978c115b511714de3b1ceeb37709c02b"
+  },
+  {
+    "id": "内在拥抱_112",
+    "group": "内在拥抱",
+    "number": "112",
+    "image": "内在拥抱_112.jpg",
+    "text": "内在拥抱_112.txt",
+    "caption": "#内在拥抱\n此刻，你能怎样与身体、呼吸和正在发生的一切同在？",
+    "quote": "关注身体里的感受、感受呼吸、完全与发生在你身上的任何事情同在。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/surfer-on-wave-in-black-and-white-21908642/",
+    "photographer": "Gabriel Rissi",
+    "duplicate_of": "",
+    "image_sha256": "0a3e55d1e6201750518fbc4c1a229adb6c3be8469281d567d3e7d95b59d0064c"
   },
   {
     "id": "内在拥抱_113",
