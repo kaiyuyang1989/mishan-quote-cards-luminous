@@ -1637,6 +1637,20 @@
     "image_sha256": "6b3c97843124c9f8a952bb82129d221a6639b5b2f81daabeb6cecd791b241b61"
   },
   {
+    "id": "内在拥抱_134",
+    "group": "内在拥抱",
+    "number": "134",
+    "image": "内在拥抱_134.jpg",
+    "text": "内在拥抱_134.txt",
+    "caption": "#内在拥抱\n成长中，哪些旧认知值得重新辨认与改写？",
+    "quote": "识别和重构消极或有限的认知模式是任何成长过程中的一个重要部分。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/28975820/",
+    "photographer": "Austin Sullivan",
+    "duplicate_of": "",
+    "image_sha256": "ec7eb89470850304a6392c7742b9f36fd3e86f15fd34a48a99eddc7718210c96"
+  },
+  {
     "id": "内在拥抱_137",
     "group": "内在拥抱",
     "number": "137",
@@ -1775,5 +1789,19 @@
     "photographer": "Dmytro Koplyk",
     "duplicate_of": "",
     "image_sha256": "2c19ef66055fd5ff5b3a7b6e3a0603d7a7160e7849722b96c17f8d8e47b36879"
+  },
+  {
+    "id": "内在拥抱_156",
+    "group": "内在拥抱",
+    "number": "156",
+    "image": "内在拥抱_156.jpg",
+    "text": "内在拥抱_156.txt",
+    "caption": "#内在拥抱\n当孤单感袭来时，什么样的内在联结能让你重新感到被陪伴？",
+    "quote": "当我们找到内在的父母，这一生就不会孤单无助。当我们和自己的本性联结，死亡就不再是一种悲剧。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》译后记",
+    "photo": "https://www.pexels.com/photo/charming-coastal-house-on-danish-shoreline-38235551/",
+    "photographer": "Christina & Peter",
+    "duplicate_of": "",
+    "image_sha256": "f9fefd5e75955ab9ede717709a0ceaff741ddd068fb5e08f6bd227858e6ccbd0"
   }
 ]
