@@ -237,6 +237,20 @@
     "image_sha256": "c84334a1e904b2a21656c6c124f4baee48958abd9a51bd1533ed5865620ad7b3"
   },
   {
+    "id": "由心咨询_045",
+    "group": "由心咨询",
+    "number": "045",
+    "image": "由心咨询_045.jpg",
+    "text": "由心咨询_045.txt",
+    "caption": "#由心咨询\n一件事发生后，你最想重新选择的是行动、看法，还是感受？",
+    "quote": "不论我们做什么，不论什么事情发生在我们头上，总是我们的选择决定着我们去做所做的事情，去看我们所看的事情，去想我们所想的事情，或者去感受我们所感受的事情。",
+    "signature": "米杉《由心咨询》第四章 做出选择：从受害意识到肩负责任",
+    "photo": "https://www.pexels.com/photo/adventurous-off-road-desert-jeep-ride-37563751/",
+    "photographer": "Youhana Nassif",
+    "duplicate_of": "",
+    "image_sha256": "4d0519bc1b6ba74b931c8101b9a93428a003794a4403a71ade775bd9c8fab6df"
+  },
+  {
     "id": "由心咨询_048",
     "group": "由心咨询",
     "number": "048",
@@ -1368,6 +1382,20 @@
     "photographer": "Yuliya Duzhaya",
     "duplicate_of": "",
     "image_sha256": "729162e757f12e27532a83abcffe2c3e729ba8a46414a8cd775dad205960b4f9"
+  },
+  {
+    "id": "内在拥抱_041",
+    "group": "内在拥抱",
+    "number": "041",
+    "image": "内在拥抱_041.jpg",
+    "text": "内在拥抱_041.txt",
+    "caption": "#内在拥抱\n当你只照顾身体却仍觉得失衡，还有哪些部分值得被看见？",
+    "quote": "成长是一个整体的过程，只有我们把身体、情感、精神以及心灵的所有这些因素都考虑在内时，才能达到真正的平衡及深层的疗愈。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第三章 成长与疗愈的过程",
+    "photo": "https://www.pexels.com/photo/stargazer-under-the-milky-way-at-night-35109028/",
+    "photographer": "Horacio Lander",
+    "duplicate_of": "",
+    "image_sha256": "2b5be6d94f68adda084096431fbe9db0eea220ebdfbc210c15328667269d984f"
   },
   {
     "id": "内在拥抱_043",
