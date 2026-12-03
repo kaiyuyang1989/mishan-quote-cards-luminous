@@ -902,10 +902,10 @@
     "caption": "#由心咨询\n梦除了指出正在面对的问题，还会带来什么线索？",
     "quote": "梦为梦者和咨询师都提供了指引。梦会指示出来访者当前正在面对或处理（有意识或无意识）的问题的性质，也会透露出来访者可以得到的资源和可能找到的解决办法。那些最可能记住的梦常常是最有帮助的梦。",
     "signature": "米杉《由心咨询》第九章 对梦工作",
-    "photo": "https://www.pexels.com/photo/cozy-morning-sunlight-on-a-tidy-bed-28513847/",
-    "photographer": "Diana ✨",
+    "photo": "https://www.pexels.com/photo/person-walking-with-flashlight-among-rocks-at-night-22940322/",
+    "photographer": "Horacio Lander",
     "duplicate_of": "",
-    "image_sha256": "bc40babd650a35868e9a980d48472e8f967e7569b63fda6223c94e06626de7b7"
+    "image_sha256": "e7166d041709ce338ef0bc44c4c27f6c4e74ee2baf31b9276485129a2c05cd04"
   },
   {
     "id": "由心咨询_139",
@@ -1214,6 +1214,20 @@
     "photographer": "Eva Hamitaj",
     "duplicate_of": "",
     "image_sha256": "563c9816d97789d6030f7b1b0e02e14d1f10934eb59e80a97b4e500024aa43c4"
+  },
+  {
+    "id": "内在拥抱_002",
+    "group": "内在拥抱",
+    "number": "002",
+    "image": "内在拥抱_002.jpg",
+    "text": "内在拥抱_002.txt",
+    "caption": "#内在拥抱\n当“我就是这样的人”让你感到受限，你还能与什么重新联结？",
+    "quote": "我们把自己装进错误的认同里，让自己活得很狭隘，而其实正是这些认同导致了我们的无力感、痛苦和无知。反之，我们和本性联结对于解决问题最有价值。事实上，这也是得到真正的疗愈和成长的唯一办法。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》前言",
+    "photo": "https://www.pexels.com/photo/village-on-sea-shore-in-norway-in-winter-at-night-18925457/",
+    "photographer": "Petr Slováček",
+    "duplicate_of": "",
+    "image_sha256": "46e7a913971fbb113302b77bc7dad65d9bd120fde0c8eac56fe63f13aeaf500c"
   },
   {
     "id": "内在拥抱_007",
