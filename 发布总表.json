@@ -280,6 +280,20 @@
     "image_sha256": "260de02251b3036a1e408bbbf4d275c585a6d90a8a0b678b1105aff700ed3494"
   },
   {
+    "id": "由心咨询_038",
+    "group": "由心咨询",
+    "number": "038",
+    "image": "由心咨询_038.jpg",
+    "text": "由心咨询_038.txt",
+    "caption": "#由心咨询\n生活像一团乱麻时，你能从中看见自己内心的什么？",
+    "quote": "事实上，我们的外在生活总是反射出我们内心之所在。如果事情一团乱麻，这反映出我们自身的混乱不堪。如果我们的周围在攻击挑衅我们，这反映出我们内在未解决的暴力和愤怒。",
+    "signature": "米杉《由心咨询》第三章 与来访者面对面 匹配、倾听、镜射、赋力",
+    "photo": "https://www.pexels.com/photo/sunlit-beach-view-through-historical-arch-36635945/",
+    "photographer": "Rey Mart Ramos",
+    "duplicate_of": "",
+    "image_sha256": "2d3564a891cff4b85f12ca648f656177268ac3ced498660cca397f0b1205b92c"
+  },
+  {
     "id": "由心咨询_039",
     "group": "由心咨询",
     "number": "039",
@@ -1242,6 +1256,20 @@
     "photographer": "Jonathan Cooper",
     "duplicate_of": "",
     "image_sha256": "94c292a25aa88b1ecbe380f40d70e8a384a1911f6e501e4a63b0bc989dd2e668"
+  },
+  {
+    "id": "由心咨询_176",
+    "group": "由心咨询",
+    "number": "176",
+    "image": "由心咨询_176.jpg",
+    "text": "由心咨询_176.txt",
+    "caption": "#由心咨询\n症状像一封信，咨询师怎样帮助来访者读懂它？",
+    "quote": "我们的来访者总会不时出现一些表达他们内在冲突和未解决的情绪感受的躯体症状。咨询师的部分工作就是要觉察出这些信号，引导来访者觉察并内化整合症状潜在的意义。",
+    "signature": "米杉《由心咨询》第十章身体语言：获取身体信号的讯息",
+    "photo": "https://www.pexels.com/photo/woman-weaver-in-traditional-peruvian-clothing-17045048/",
+    "photographer": "Diego Huamani",
+    "duplicate_of": "",
+    "image_sha256": "b8e3438494a26367871b38c6d4db207ddac5c2780166f9090fb586658a812f23"
   },
   {
     "id": "由心咨询_177",
