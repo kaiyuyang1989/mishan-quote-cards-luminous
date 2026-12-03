@@ -14,6 +14,20 @@
     "image_sha256": "8bc20104950b2a3412419f62f92ef7a6f93abbc9474d173d00f61d52f1d9d88d"
   },
   {
+    "id": "由心咨询_005",
+    "group": "由心咨询",
+    "number": "005",
+    "image": "由心咨询_005.jpg",
+    "text": "由心咨询_005.txt",
+    "caption": "#由心咨询\n陪伴一个人时，怎样把成长的力量交还给他自己？",
+    "quote": "咨询师是一面镜子。因为咨询师至多只能是来访者的外在资源，引领来访者回到他自身，与其感受、身体及内在小孩建立起联系，最重要的是与其内在父母、更深的自我、真实的自我或资源的空间相联结，治疗和成长的力量正是从这里涌现。",
+    "signature": "米杉《由心咨询》前言",
+    "photo": "https://www.pexels.com/photo/close-up-of-plains-zebras-in-south-africa-35922768/",
+    "photographer": "Maretha",
+    "duplicate_of": "",
+    "image_sha256": "12b1c55745127a6aa7887c0a607c91b672ec64dd1c42f2fa3e8dcb69e2d36bf4"
+  },
+  {
     "id": "由心咨询_006",
     "group": "由心咨询",
     "number": "006",
@@ -445,6 +459,20 @@
     "photographer": "James Collington",
     "duplicate_of": "",
     "image_sha256": "fdc0843dbc83c00bc386a4db308bcf6993021e270adf48b87af64bd1d720b4cc"
+  },
+  {
+    "id": "由心咨询_053",
+    "group": "由心咨询",
+    "number": "053",
+    "image": "由心咨询_053.jpg",
+    "text": "由心咨询_053.txt",
+    "caption": "#由心咨询\n面对别人的选择，你怎样帮他看见自己的力量？",
+    "quote": "对和你有关系的任何人，如若要赋予他们力量，就要认可他们的选择，让他们识别出他们做出的选择，识别出其他可能的选择，识别出对他们而言最好的选择，让他们感觉到是他们掌管着自己的生活。",
+    "signature": "米杉《由心咨询》第四章 做出选择：从受害意识到肩负责任",
+    "photo": "https://www.pexels.com/photo/women-dancing-outdoors-in-flowing-dresses-37296635/",
+    "photographer": "Ki'ami King",
+    "duplicate_of": "",
+    "image_sha256": "1f3aa343c50ec5714155a90124b67ffc397fbf6481754fe6fe3b749fbca7eb85"
   },
   {
     "id": "由心咨询_056",
@@ -1112,10 +1140,10 @@
     "caption": "#由心咨询\n梦像一座内心剧场时，梦里的每个角色可能代表谁？",
     "quote": "关于梦的最关键、最重要的信息：我们的梦在谈论我们自身。虽然有时有例外情况，不过作为一个原则，我们应把梦的所有元素看作我们自身内在现实的投射，由此开始工作。梦在对我们说，梦在谈论着我们，梦是我们自身内心“剧场”的表达。",
     "signature": "米杉《由心咨询》第九章 对梦工作",
-    "photo": "https://www.pexels.com/photo/elegant-silhouette-behind-sheer-curtains-in-sunlit-room-30337241/",
-    "photographer": "Tiarra Sorte",
+    "photo": "https://www.pexels.com/photo/a-man-on-walk-at-mont-saint-michel-27855607/",
+    "photographer": "Sanat Anghan",
     "duplicate_of": "",
-    "image_sha256": "f0458da3d6e63c01987fbbd9525c69d6ccf6f75169c09c12f2ac84e937f15ddb"
+    "image_sha256": "55ce37db135a82af19f6bfee43ddd108342d1393e4bc5d678f4fb5357404c68e"
   },
   {
     "id": "由心咨询_140",
@@ -1312,6 +1340,20 @@
     "photographer": "Angelo Herreras",
     "duplicate_of": "",
     "image_sha256": "97de3d1832f15ae555cfe4730dd08f21918321c8e9e9ce2ceb337780e99e85b8"
+  },
+  {
+    "id": "由心咨询_172",
+    "group": "由心咨询",
+    "number": "172",
+    "image": "由心咨询_172.jpg",
+    "text": "由心咨询_172.txt",
+    "caption": "#由心咨询\n当身体出现失衡时，除了看见症状，你还愿意了解自己怎样的内在状态？",
+    "quote": "身体的各个部位的确是整个系统中的一部分，每个组成原件都有其位置和意义。我们身体的形态，其功能、障碍、疾病、化学和生物的不平衡，所有这些都与我们具体的内在状态相关。",
+    "signature": "米杉《由心咨询》第十章身体语言：获取身体信号的讯息",
+    "photo": "https://www.pexels.com/photo/bearded-man-playing-basketball-on-court-18078520/",
+    "photographer": "Jamaal Hutchinson",
+    "duplicate_of": "",
+    "image_sha256": "34e5ca99f97c212a18b9b86e1e8b83d2d003991d48b45f4900ffaea2ef29ef0f"
   },
   {
     "id": "由心咨询_173",
