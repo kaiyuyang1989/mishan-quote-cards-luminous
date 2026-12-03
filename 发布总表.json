@@ -455,10 +455,10 @@
     "caption": "#由心咨询\n眼前的难题一直解不开时，回到内在可能带来什么变化？",
     "quote": "当开始内在工作时，外在的问题不是变得不那么重要了就是突然之间容易处理了。内在工作总是比外在工作更为重要！因为，请记住，我们创造了自己的现实，我们吸引了自己的现实，这是对我们是谁、我们所发出的信息的回应。",
     "signature": "米杉《由心咨询》第五章 锚定资源：联结内在父母",
-    "photo": "https://www.pexels.com/photo/misty-golden-sunrise-over-lush-hillside-30407736/",
-    "photographer": "Fabián Jiménez Román",
+    "photo": "https://www.pexels.com/photo/brunette-woman-standing-in-red-traditional-jacket-20192535/",
+    "photographer": "Matej Simko",
     "duplicate_of": "",
-    "image_sha256": "27829122931866e77d13220c33435ee3fb3e2ed56762a4e80c66214f635ee9e1"
+    "image_sha256": "43b87d31af124ec836860ae8124ebd8f7d829ce2e1912fa21e6d856d285d24a7"
   },
   {
     "id": "由心咨询_077",
@@ -1020,6 +1020,20 @@
     "image_sha256": "fad30aed78b414c7d6358ad3dcbf71af3ba33626c8ca0372bad77c3315144e84"
   },
   {
+    "id": "由心咨询_158",
+    "group": "由心咨询",
+    "number": "158",
+    "image": "由心咨询_158.jpg",
+    "text": "由心咨询_158.txt",
+    "caption": "#由心咨询\n想更懂他人的梦，你愿意先怎样熟悉自己的梦？",
+    "quote": "咨询师在对来访者的梦进行工作之前，需要做的第一件事就是开始对自己的梦进行工作，熟悉、了解、倾听梦所传递的信息，梦工作坊肯定是对积累经验最有帮助的方式",
+    "signature": "米杉《由心咨询》第九章 对梦工作",
+    "photo": "https://www.pexels.com/photo/elegant-portrait-of-woman-in-blue-dress-with-floral-accents-37690833/",
+    "photographer": "Thanh Xuan Nguyen Ly",
+    "duplicate_of": "",
+    "image_sha256": "db6e39eaa7e79f804e99af90f9c207bc5ecf6194849b240fabc904f53eff4180"
+  },
+  {
     "id": "由心咨询_159",
     "group": "由心咨询",
     "number": "159",
@@ -1130,6 +1144,20 @@
     "photographer": "Vasilis Karkalas",
     "duplicate_of": "",
     "image_sha256": "2a4b6ba59bcfe001857fbf4afe71ff4a9dd83d89195ea4deb7f6dff455f2194e"
+  },
+  {
+    "id": "由心咨询_193",
+    "group": "由心咨询",
+    "number": "193",
+    "image": "由心咨询_193.jpg",
+    "text": "由心咨询_193.txt",
+    "caption": "#由心咨询\n什么时候，一次引导练习才成为书中所说的“治疗”？",
+    "quote": "只要我们识别出内在问题、局限的认知模式、感受和痛苦，显示出要做一些内在工作、要去审视并放下一些重负，这个时候我就会提供做这些引导练习的选择，这是“治疗”。",
+    "signature": "米杉《由心咨询》第十一章呼吸、放松与观想",
+    "photo": "https://www.pexels.com/photo/statue-of-christ-on-cerro-de-los-angeles-in-spain-against-the-background-of-setting-sun-21820339/",
+    "photographer": "John Arellano Riera",
+    "duplicate_of": "",
+    "image_sha256": "f2f29d8f81d0154b7b620a6ec88d26ca47f2f8957eee5c0c6aae24cfe2815480"
   },
   {
     "id": "由心咨询_197",
