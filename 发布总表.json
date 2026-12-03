@@ -769,6 +769,20 @@
     "image_sha256": "21085ed7b1378481f68e9b80e2cac502275149cd451c8375aa13669c84320ef4"
   },
   {
+    "id": "由心咨询_100",
+    "group": "由心咨询",
+    "number": "100",
+    "image": "由心咨询_100.jpg",
+    "text": "由心咨询_100.txt",
+    "caption": "#由心咨询\n情绪与想法一起指向的，可能是哪个仍在等待拥抱的自己？",
+    "quote": "情绪和认知是一次经历中的两个方面，不可分割，你需要确保把两者有机地联结在一起。\n不论是感受还是认知模式，都将导向受伤的内在空间：识别并敞开面对受伤的内在小孩，那个需要被认可和拥抱的内在小孩。",
+    "signature": "米杉《由心咨询》第七章 对认知模式进行工作",
+    "photo": "https://www.pexels.com/photo/portrait-of-african-women-hugging-20285987/",
+    "photographer": "Biola Visuals",
+    "duplicate_of": "",
+    "image_sha256": "c1e8ae62a7445b7292c283eedfd9cf44a625aa491a241ee0a51e18f8572f4d72"
+  },
+  {
     "id": "由心咨询_101",
     "group": "由心咨询",
     "number": "101",
@@ -1032,6 +1046,20 @@
     "photographer": "ABCDee David",
     "duplicate_of": "",
     "image_sha256": "365228f41577857ff31fe8a2571e7164dc6333e157bdea2e8424331eaaa108b0"
+  },
+  {
+    "id": "由心咨询_133",
+    "group": "由心咨询",
+    "number": "133",
+    "image": "由心咨询_133.jpg",
+    "text": "由心咨询_133.txt",
+    "caption": "#由心咨询\n一个好目标，怎样说才能让下一步看得见？",
+    "quote": "好的目标会以清晰具体的形式呈现，表明具体的态度或行动。所陈述的行为要可以被观察和测量。什么（what）和怎样（how）的问题会使得来访者更容易做出行动取向的回答。",
+    "signature": "米杉《由心咨询》第八章 设定目标",
+    "photo": "https://www.pexels.com/photo/fisherman-casting-net-in-serene-river-scene-33374520/",
+    "photographer": "Umar Aliyu",
+    "duplicate_of": "",
+    "image_sha256": "ea3112065d68c38dc700043d54f7bca6d4e2b0f8dfab00d10a38b2661a48e34c"
   },
   {
     "id": "由心咨询_136",
