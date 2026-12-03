@@ -335,6 +335,20 @@
     "image_sha256": "c84334a1e904b2a21656c6c124f4baee48958abd9a51bd1533ed5865620ad7b3"
   },
   {
+    "id": "由心咨询_043",
+    "group": "由心咨询",
+    "number": "043",
+    "image": "由心咨询_043.jpg",
+    "text": "由心咨询_043.txt",
+    "caption": "#由心咨询\n面对来访者，比复杂技巧更值得练习的是什么？",
+    "quote": "你真正面对的一个问题是你如何处在内心的信心当中，并把这种真正的信心传递给来访者。关注这个呼吸、放松。这一切比你认为的要简单得多。这里不需要应用什么复杂的技术，只是存在，驻扎在内心、在当下，开放，信任，看，说......这是你最棒的学校！",
+    "signature": "米杉《由心咨询》第三章 与来访者面对面 匹配、倾听、镜射、赋力",
+    "photo": "https://www.pexels.com/photo/happy-mechanic-working-in-auto-repair-shop-40658647/",
+    "photographer": "Anna Kapustina",
+    "duplicate_of": "",
+    "image_sha256": "a441e68a2eaaedb68ae5d4441936bbdc7137462e4856b8567c7be27d35e4d5e9"
+  },
+  {
     "id": "由心咨询_045",
     "group": "由心咨询",
     "number": "045",
@@ -1424,6 +1438,20 @@
     "photographer": "John Arellano Riera",
     "duplicate_of": "",
     "image_sha256": "f2f29d8f81d0154b7b620a6ec88d26ca47f2f8957eee5c0c6aae24cfe2815480"
+  },
+  {
+    "id": "由心咨询_195",
+    "group": "由心咨询",
+    "number": "195",
+    "image": "由心咨询_195.jpg",
+    "text": "由心咨询_195.txt",
+    "caption": "#由心咨询\n不论一个人是谁，他都值得被怎样对待？",
+    "quote": "超个人范式为人类发展与问题解决提供了可能的最开阔的视角。这一视角把个体置于最为神圣的位置，完全尊重个体的存在，不论这个人是谁。这个视角同样让咨询师联结其自身最深层的资源。",
+    "signature": "米杉《由心咨询》结语",
+    "photo": "https://www.pexels.com/photo/20229612/",
+    "photographer": "Ulkar Batista",
+    "duplicate_of": "",
+    "image_sha256": "42b07e9943e700ddb79470371aabfc2f804c495064e4f56745202b30d57659d2"
   },
   {
     "id": "由心咨询_197",
@@ -3496,6 +3524,20 @@
     "photographer": "Natalia Olivera",
     "duplicate_of": "",
     "image_sha256": "0138c50d0bfeaaa6dad811b24fcf73fa7479dfc29592061cc50884c4f5f37bc9"
+  },
+  {
+    "id": "内在拥抱_152",
+    "group": "内在拥抱",
+    "number": "152",
+    "image": "内在拥抱_152.jpg",
+    "text": "内在拥抱_152.txt",
+    "caption": "#内在拥抱\n如果教育是一种唤醒，它要唤醒什么？",
+    "quote": "每个个体都由内在成长，对休眠在深层内在或只是潜伏在表面之下的技能和特质敞开……教育便可以找到其真实的意义，教育是一个唤醒及让创造性绽放的过程，而不是吸收外在知识和模型的过程。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第七章 情感教育与超个人教育",
+    "photo": "https://www.pexels.com/photo/lilac-breasted-roller-in-kruger-park-south-africa-35572940/",
+    "photographer": "Chané Timmerman",
+    "duplicate_of": "",
+    "image_sha256": "32fd31b5e285cf4bec429c70bb62db2cf09b2ea48b82bf17fcf3ede5d86fe744"
   },
   {
     "id": "内在拥抱_153",
