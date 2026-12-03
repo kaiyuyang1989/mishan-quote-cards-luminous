@@ -357,10 +357,10 @@
     "caption": "#由心咨询\n想回到内在力量空间，可以怎样对待自己？",
     "quote": "“内在父母”是我们可以真诚地表达关爱、无条件接纳、没有任何评判的那一部分。进入我们的内在父母，就是“回到我们内在力量空间”的另一种表达。内在父母是以心灵为中心的爱与信心的内在空间。它保持着与我们内在资源的联结，平和而快乐，热情而有信心。",
     "signature": "米杉《由心咨询》第五章 锚定资源：联结内在父母",
-    "photo": "https://www.pexels.com/photo/a-green-plant-near-the-white-wall-6928488/",
-    "photographer": "cottonbro studio",
+    "photo": "https://www.pexels.com/photo/hand-of-a-man-holding-a-head-of-a-white-blooming-rose-15674985/",
+    "photographer": "Brandon Ricketts",
     "duplicate_of": "",
-    "image_sha256": "e319c7df266df91a56797b7518c2bfaf5b5a20958a76444f86d235cefa86eeac"
+    "image_sha256": "78ca50a69b88c81c4eab6a3e1532a593e1a2799fa7f4c52bc7c35bb0bf609fcb"
   },
   {
     "id": "由心咨询_059",
@@ -2376,6 +2376,20 @@
     "photographer": "Pyae Phyo Aung",
     "duplicate_of": "",
     "image_sha256": "cd320cf225edeacae4b87fe4d10be6f35ae3b0f9cc52c8ab33dc728df8520925"
+  },
+  {
+    "id": "内在拥抱_100",
+    "group": "内在拥抱",
+    "number": "100",
+    "image": "内在拥抱_100.jpg",
+    "text": "内在拥抱_100.txt",
+    "caption": "#内在拥抱\n一件事反复触动你时，它让你看见了自己怎样的模式？",
+    "quote": "我们需要看待的问题是：“这些告诉了我关于我自己、关于我自己的模式是什么？”即使是我们唯一见证的事情，我们可以自问：“为什么我见证了这些？这在告诉我什么？”",
+    "signature": "米杉《内在父母与内在小孩的拥抱》第六章 本性治疗",
+    "photo": "https://www.pexels.com/photo/berlin-tv-tower-and-modern-building-contrast-37643002/",
+    "photographer": "Marina Endzhirgli",
+    "duplicate_of": "",
+    "image_sha256": "759e6034dda4581055cd487b70c1da2a4bb8a0b7816d24416d490c862a955e62"
   },
   {
     "id": "内在拥抱_101",
