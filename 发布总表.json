@@ -246,10 +246,10 @@
     "caption": "#由心咨询\n听到一个人的往事时，除了“发生了什么”，更值得一起看见什么？",
     "quote": "一个最主要的原则是必须关注来访者过去经历的“过程”而非“内容”，即你真正要看的不是那些经历本身，而是那些经历带来的影响，这也是需要邀请你的来访者去看的。不是去分析事实，而是去认清感受、思维模式、应对策略、态度与沟通技能。",
     "signature": "米杉《由心咨询》第三章 与来访者面对面 匹配、倾听、镜射、赋力",
-    "photo": "https://www.pexels.com/photo/a-mountain-valley-in-mist-17477394/",
-    "photographer": "Gülşah Aydoğan",
+    "photo": "https://www.pexels.com/photo/34944952/",
+    "photographer": "kevin yung",
     "duplicate_of": "",
-    "image_sha256": "bfa7d84827c09cae406e6633a547b0a042064856f3c0677bbad37690f20a9219"
+    "image_sha256": "e2cd663c3d07a201537fc527ef94e0cb8116a52f590e3710f310ca266fc746d3"
   },
   {
     "id": "由心咨询_031",
@@ -375,6 +375,20 @@
     "photographer": "Anna Kapustina",
     "duplicate_of": "",
     "image_sha256": "a441e68a2eaaedb68ae5d4441936bbdc7137462e4856b8567c7be27d35e4d5e9"
+  },
+  {
+    "id": "由心咨询_044",
+    "group": "由心咨询",
+    "number": "044",
+    "image": "由心咨询_044.jpg",
+    "text": "由心咨询_044.txt",
+    "caption": "#由心咨询\n一个人感到无力时，怎样的帮助能让他找回自己的力量？",
+    "quote": "咨询师的任务主要是帮助这个人从无力的状态进入有力的状态，让每件事都变成是有可能的。咨询师并不提供准备好的方案，而是要帮助来访者识别他自己的解决方案，并做出适当的选择。提供建议对个人变化的影响微乎其微。",
+    "signature": "米杉《由心咨询》第四章 做出选择：从受害意识到肩负责任",
+    "photo": "https://www.pexels.com/ru-ru/photo/34992782/",
+    "photographer": "Liuuu _61",
+    "duplicate_of": "",
+    "image_sha256": "f9b9ea92dc5277ac74721140a9efa0729c867be32b57cf16bdea1dd4afc9c8a0"
   },
   {
     "id": "由心咨询_045",
