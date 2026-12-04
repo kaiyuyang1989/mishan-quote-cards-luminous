@@ -754,6 +754,20 @@
     "image_sha256": "8f50c47d4c3158f910282540dc8f05a9329f1ada5c9326c01bc35b338f02b25a"
   },
   {
+    "id": "由心咨询_081",
+    "group": "由心咨询",
+    "number": "081",
+    "image": "由心咨询_081.jpg",
+    "text": "由心咨询_081.txt",
+    "caption": "#由心咨询\n如果只留一分钟给自己，你愿意怎样跟随呼吸回到此刻？",
+    "quote": "有意识地呼吸是一个帮助头脑聚焦在当下和身体的极好方式：\n——把外在的事情先放在一边一会儿，把注意力集中在你的呼吸上......只是呼吸......与你的身体在一起......怎样的感觉......",
+    "signature": "米杉《由心咨询》第六章 对情绪能量进行工作：会见内在小孩",
+    "photo": "https://www.pexels.com/ru-ru/photo/36546507/",
+    "photographer": "Valentina Sergi",
+    "duplicate_of": "",
+    "image_sha256": "f2180eb0068ee962c87a1dfc2955c4ebb06bf431a26c784acb625a33e0534da8"
+  },
+  {
     "id": "由心咨询_083",
     "group": "由心咨询",
     "number": "083",
@@ -1353,6 +1367,20 @@
     "photographer": "Ante Emmanuel",
     "duplicate_of": "",
     "image_sha256": "ae378961de6853c55f96981aabf440dd1d645ff58690a7f6e944f43f752b2c70"
+  },
+  {
+    "id": "由心咨询_147",
+    "group": "由心咨询",
+    "number": "147",
+    "image": "由心咨询_147.jpg",
+    "text": "由心咨询_147.txt",
+    "caption": "#由心咨询\n梦呈现某种现实之后，我们还拥有改变什么的力量？",
+    "quote": "我们日常生活的“现实”是我们自身创造的结果，这个结果存在于我们“内心世界”中并由内在携带着。而我们完全有力量去改变我们的内在现实，这又必然会影响我们的“外在现实”。所以，我们总是有力量把事情变得与梦展示给我们的景象不同。",
+    "signature": "米杉《由心咨询》第九章 对梦工作",
+    "photo": "https://www.pexels.com/photo/town-on-sea-coast-20230667/",
+    "photographer": "Lena Khrupina",
+    "duplicate_of": "",
+    "image_sha256": "22c14156453ddbc99f127bcfb52631783e754081b77e9cc9da84ffe3f77a224b"
   },
   {
     "id": "由心咨询_149",
