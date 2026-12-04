@@ -1587,10 +1587,10 @@
     "caption": "#由心咨询\n想理解一个症状，过去和当下分别该问什么？",
     "quote": "任何病理都需要带回到来访者个人的历史中：是什么导致这个生理反应的启动？咨询师在目的的探寻中，当然需要去探究症状的根源。具体是什么时候发生的？来访者的生活中发生了什么？不过，当前的情境也很重要，是什么使这个症状得以维持？",
     "signature": "米杉《由心咨询》第十章身体语言：获取身体信号的讯息",
-    "photo": "https://www.pexels.com/photo/brown-deer-surrounded-by-grass-during-sunset-88230/",
-    "photographer": "Piet Bakker",
+    "photo": "https://www.pexels.com/photo/beautiful-autumn-forest-with-sunlight-filtering-40570755/",
+    "photographer": "Krystian B",
     "duplicate_of": "",
-    "image_sha256": "4dc834ceb2d83281c0be306b33676be2e01c6e46fc81ba0e499ad3a1960c297b"
+    "image_sha256": "8842b351d38e473ac1366d389bfc7ecaac15f8f57cecf592f775a2b44c3cf320"
   },
   {
     "id": "由心咨询_180",
@@ -1759,6 +1759,20 @@
     "photographer": "Petr Slováček",
     "duplicate_of": "",
     "image_sha256": "46e7a913971fbb113302b77bc7dad65d9bd120fde0c8eac56fe63f13aeaf500c"
+  },
+  {
+    "id": "内在拥抱_006",
+    "group": "内在拥抱",
+    "number": "006",
+    "image": "内在拥抱_006.jpg",
+    "text": "内在拥抱_006.txt",
+    "caption": "#内在拥抱\n探索自己时，怎样既保持开放，又不丢掉自主权？",
+    "quote": "超个人心理学提供了一个范式，一种理解生活和意识的视角，即一种连贯的、基于经验和研究同时又保持开放的态度。每个人都可以自我决定自己在这个方面走多远、走多深，每个人都可以发展自己的工具和方法。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》前言",
+    "photo": "https://www.pexels.com/photo/aerial-black-and-white-view-of-tennis-courts-34669081/",
+    "photographer": "Chris F",
+    "duplicate_of": "",
+    "image_sha256": "9a0b4c9fe9c9ed49f623c6dbdf510c1137616fcc9de7e792c7abef26e845463c"
   },
   {
     "id": "内在拥抱_007",
