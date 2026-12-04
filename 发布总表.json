@@ -194,6 +194,20 @@
     "image_sha256": "909ec2bc71bbfb92e57c88cb0d7695351c8c2a32b2fd283b662cda6fb3385f25"
   },
   {
+    "id": "由心咨询_021",
+    "group": "由心咨询",
+    "number": "021",
+    "image": "由心咨询_021.jpg",
+    "text": "由心咨询_021.txt",
+    "caption": "#由心咨询\n当忧虑把你带离眼前，回到“此时此地”会重新带来什么？\n\n摄影：Repuli｜原图：https://commons.wikimedia.org/wiki/File:Prato_di_papaveri.jpg\n许可：CC BY 4.0 https://creativecommons.org/licenses/by/4.0（原片经裁切、调光、天空延展及叠字）",
+    "quote": "回到此时此地的结果是惊人的。它让我们回到接纳的状态，找回内在自由，对生活持开放态度，感觉能够胜任，富有创造性，并相信“事情如其本有，没有任何必要顾虑担忧”。这意味着敞开面对我们内在的力量，与我们更深的自我、我们灵感的源泉同在，这同样是我们个人成长中资源增进之所在。",
+    "signature": "米杉《由心咨询》第二章安于当下",
+    "photo": "https://commons.wikimedia.org/wiki/File:Prato_di_papaveri.jpg",
+    "photographer": "Repuli",
+    "duplicate_of": "",
+    "image_sha256": "7246af18a2d7336102425d1ad94fe67eec37d7383368a5981625b39ea8535287"
+  },
+  {
     "id": "由心咨询_022",
     "group": "由心咨询",
     "number": "022",
@@ -206,6 +220,20 @@
     "photographer": "Esra Afşar",
     "duplicate_of": "",
     "image_sha256": "b39d69fcbd8ae516f210c94bb7e255149e044f83e976ab6b96ac0a1e43183519"
+  },
+  {
+    "id": "由心咨询_023",
+    "group": "由心咨询",
+    "number": "023",
+    "image": "由心咨询_023.jpg",
+    "text": "由心咨询_023.txt",
+    "caption": "#由心咨询\n当你觉得事情非得按计划发展，哪句话能把你带回当下？",
+    "quote": "回到此时此地的结果是惊人的。它让我们回到接纳的状态，找回内在自由，对生活持开放态度，感觉能够胜任，富有创造性，并相信“事情如其本有，没有任何必要顾虑担忧”。这意味着敞开面对我们内在的力量，与我们更深的自我、我们灵感的源泉同在，这同样是我们个人成长中资源增进之所在。",
+    "signature": "米杉《由心咨询》第二章安于当下",
+    "photo": "https://www.pexels.com/photo/man-wearing-blue-shorts-about-to-dive-on-body-of-water-1098365/",
+    "photographer": "Oliver Sjöström",
+    "duplicate_of": "由心咨询_021",
+    "image_sha256": "d0e1734f49f38c41c373360c1d78d08240c9b418091442b2074d084c650d4300"
   },
   {
     "id": "由心咨询_024",
@@ -2248,6 +2276,34 @@
     "photographer": "Petr Slováček",
     "duplicate_of": "",
     "image_sha256": "46e7a913971fbb113302b77bc7dad65d9bd120fde0c8eac56fe63f13aeaf500c"
+  },
+  {
+    "id": "内在拥抱_003",
+    "group": "内在拥抱",
+    "number": "003",
+    "image": "内在拥抱_003.jpg",
+    "text": "内在拥抱_003.txt",
+    "caption": "#内在拥抱\n当你把意识等同于清醒时的头脑，可能忽略了什么？",
+    "quote": "基于研究，超个人心理学发现大脑并不是意识产生的源头。大脑只是意识和身体之间的一个复杂而精密的界面。大脑是信息的接收器，信息在这里被翻译成电信号，这电信号就按照我们“意识”的指示让身体运作。显然，这个“意识”要比我们的头脑意识——也就是我们在正常的清醒状态下的意识，宽广很多。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》前言",
+    "photo": "https://www.pexels.com/photo/stream-in-a-valley-18666531/",
+    "photographer": "Björn Austmar Þórsson",
+    "duplicate_of": "",
+    "image_sha256": "92604c450d3e89582d878369ce6e87af8373daa967862f9707ed4a81d8b2c172"
+  },
+  {
+    "id": "内在拥抱_004",
+    "group": "内在拥抱",
+    "number": "004",
+    "image": "内在拥抱_004.jpg",
+    "text": "内在拥抱_004.txt",
+    "caption": "#内在拥抱\n当你只从一个层面理解生活时，可能错过了什么？\n\n摄影：Julian Herzog｜原图：https://commons.wikimedia.org/wiki/File:Red_Arrows_Formation_Duxford_Flying_Finale_2024_01.jpg\n许可：CC BY 4.0 https://creativecommons.org/licenses/by/4.0/（原片经柔焦、调光及叠字）",
+    "quote": "超个人范式打开了整体、多维科学的大门，终于认识到生命其实是不同层面的存在复杂交互作用的结果，这些层面包括物质的和非物质的、线性的和非线性的，而且它们都存在于且同时又超越了我们对时间和空间的相对感知。它视生命为一个系统的存在，是源于意识的能量的呈现。宇宙是能量，能量是意识。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》前言",
+    "photo": "https://commons.wikimedia.org/wiki/File:Red_Arrows_Formation_Duxford_Flying_Finale_2024_01.jpg",
+    "photographer": "Julian Herzog",
+    "duplicate_of": "",
+    "image_sha256": "a55e95e7524a23d6c0f53fa528cae1ee48fbde5e9509e97d5419a42e9a2179ff"
   },
   {
     "id": "内在拥抱_005",
