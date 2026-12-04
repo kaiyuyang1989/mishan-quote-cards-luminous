@@ -69,6 +69,23 @@ def validate_award(record: dict, ident: str) -> None:
         raise ValueError(f'{ident}: official award page must be HTTPS')
 
 
+def split_caption_and_photo_credit(caption: str, record: dict, ident: str) -> tuple[str, bool]:
+    """Keep the sharing question concise while preserving required CC BY credit."""
+    question, separator, credit = caption.partition('\n\n')
+    if str(record.get('license', '')).startswith('CC BY 4.0'):
+        if not separator or not credit:
+            raise ValueError(f'{ident}: CC BY 4.0 photo needs a source and license note after the question')
+        required = (record['photographer'], record['photo_url'], record['license_url'])
+        if not all(piece in credit for piece in required):
+            raise ValueError(f'{ident}: photo note needs photographer, original URL, and license URL')
+        if not any(word in credit for word in ('改作', '裁切', '调光', '延展')):
+            raise ValueError(f'{ident}: photo note must identify the adaptation')
+        return question.strip(), True
+    if separator:
+        raise ValueError(f'{ident}: unexpected note after the sharing question')
+    return caption.strip(), False
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('candidate_dir', type=Path)
@@ -106,16 +123,19 @@ def main():
         if not all(row.get(field) is True for field in ('quote_exact', 'attribution_exact', 'caption_exact')):
             raise ValueError(f'{ident}: quote, attribution, or caption check failed')
         caption = txt.read_text(encoding='utf-8').strip()
-        caption_revised = caption != baseline[ident]['caption'].strip()
+        question, photo_credit = split_caption_and_photo_credit(caption, record, ident)
+        caption_revised = question != baseline[ident]['caption'].strip()
         if caption_revised:
             if ident not in args.caption_revision:
                 raise ValueError(f'{ident}: caption differs from official V3 copy; review and pass --caption-revision {ident}')
-            if row.get('caption') != caption or not row.get('caption_review'):
+            if row.get('caption') != question or not row.get('caption_review'):
                 raise ValueError(f'{ident}: revised caption needs matching QA text and editorial reason')
-            if not caption.startswith('#' + baseline[ident]['group'] + '\n') or not caption.endswith('？'):
-                raise ValueError(f'{ident}: revised caption needs the matching book tag and one question')
         elif ident in args.caption_revision:
             raise ValueError(f'{ident}: caption revision was requested, but the caption is unchanged')
+        if not question.startswith('#' + baseline[ident]['group'] + '\n') or not question.endswith('？'):
+            raise ValueError(f'{ident}: sharing question needs the matching book tag and a final question mark')
+        if photo_credit and row.get('photo_credit_review') is not True:
+            raise ValueError(f'{ident}: CC BY 4.0 photo note needs a reviewed QA flag')
         if not all(row.get('qr_scans', {}).get(str(size)) for size in (1080, 720, 480)):
             raise ValueError(f'{ident}: QR evidence incomplete')
         contrast = row.get('contrast_p10', {})
@@ -156,6 +176,7 @@ def main():
         previous = DELIVERY / '卡片' / jpg.name
         checks.append({'id': ident, 'image_sha256': sha(jpg), 'caption_sha256': sha(txt),
                        'caption_revised_from_v3': caption_revised,
+                       'photo_credit_in_caption': photo_credit,
                        'caption_review': row.get('caption_review') if caption_revised else None,
                        'previous_image_sha256': sha(previous) if previous.exists() else None,
                        'photo_url': record['photo_url'], 'body_font_size': row['font_size'],

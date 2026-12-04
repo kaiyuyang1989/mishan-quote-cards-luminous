@@ -9,6 +9,7 @@ from pathlib import Path
 
 from PIL import Image
 import zxingcpp
+from accept_batch import split_caption_and_photo_credit
 
 ROOT = Path(__file__).resolve().parent
 DELIVERY = Path('/Users/mac/Downloads/米杉著作金句卡片_晨光升级版_发布目录')
@@ -76,9 +77,11 @@ def main() -> None:
         if (ident, sha(photo)) not in mobile_qa:
             raise ValueError(f'{ident}: missing phone readability acceptance for this exact image')
         caption = copy.read_text(encoding='utf-8').strip()
-        if caption != row['caption'].strip():
+        question, photo_credit = split_caption_and_photo_credit(caption, sources[ident], ident)
+        if question != row['caption'].strip():
             if not sources[ident].get('caption_revision_from_v3') or not sources[ident].get('caption_revision_reason'):
                 raise ValueError(f'{ident}: caption differs from approved baseline without reviewed revision')
+        if question != row['caption'].strip() or photo_credit:
             row['caption'] = caption
         image_sha = sha(photo)
         with Image.open(photo) as im:
