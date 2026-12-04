@@ -294,6 +294,20 @@
     "image_sha256": "665c571b8df2bf3fb363001a282a1a17178fbc4220d2be3c7fb6ea1967df3ad2"
   },
   {
+    "id": "由心咨询_035",
+    "group": "由心咨询",
+    "number": "035",
+    "image": "由心咨询_035.jpg",
+    "text": "由心咨询_035.txt",
+    "caption": "#由心咨询\n一句话除了被听见，还可能抵达对方内心的哪里？",
+    "quote": "我们应当在头脑中铭记，我们传递出的信息不仅对来访者的意识发挥作用，对他们的无意识思维同样产生影响。实际上，未受他们意识思维过滤而达到他们无意识层面的信息，将会产生更为深远的影响。",
+    "signature": "米杉《由心咨询》第三章 与来访者面对面 匹配、倾听、镜射、赋力",
+    "photo": "https://www.pexels.com/photo/beach-soccer-at-sunset-in-praia-grande-39993022/",
+    "photographer": "Juan Pablo Daniel",
+    "duplicate_of": "",
+    "image_sha256": "df07cc42cd71c0614ec92976c8858ce6c539aa773aa5f666d8f42faec55c13fe"
+  },
+  {
     "id": "由心咨询_036",
     "group": "由心咨询",
     "number": "036",
@@ -1196,10 +1210,10 @@
     "caption": "#由心咨询\n梦若讲到外在冲突，最先该问它在对谁说话？",
     "quote": "梦也可能的确指向“外在”关系或可能的冲突，不过依然是对梦者发出信息，而非其他人，只是这个信息包括了外在环境而已。在这种情况下，通常有表示“外在”方面的要素，也就是存在于外在的事物，或者是从外界而来的事物。",
     "signature": "米杉《由心咨询》第九章 对梦工作",
-    "photo": "https://www.pexels.com/photo/sunlit-corridor-with-arched-windows-in-kuala-lumpur-37025335/",
-    "photographer": "Afiqah Ct",
+    "photo": "https://www.pexels.com/photo/33507836/",
+    "photographer": "Ante Emmanuel",
     "duplicate_of": "",
-    "image_sha256": "132b06d313e6ab76624f624f10d205f46879c8d69fdb69b81142588c9ad111fb"
+    "image_sha256": "ae378961de6853c55f96981aabf440dd1d645ff58690a7f6e944f43f752b2c70"
   },
   {
     "id": "由心咨询_149",
