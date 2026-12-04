@@ -30,6 +30,8 @@
     button,.actions a { font:inherit; font-size:15px; padding:11px 16px; border-radius:7px; cursor:pointer; text-decoration:none }
     button { color:#fff; background:var(--accent); border:1px solid var(--accent) }
     .actions a { color:var(--ink); background:#fff; border:1px solid var(--edge) }
+    .back { display:inline-block; margin:18px auto 0; color:var(--ink); text-decoration:underline; text-underline-offset:4px }
+    [hidden] { display:none!important }
     .hint { color:var(--muted); font-size:13px; line-height:1.6; margin-top:13px }
     #more { display:none; margin:4px auto 42px; min-width:140px }
     footer { text-align:center; color:var(--muted); font-size:13px; padding:0 20px 38px }
@@ -57,6 +59,7 @@
     const cards = document.getElementById('cards');
     const more = document.getElementById('more');
     function posterUrl(item){ return '卡片/' + encodeURIComponent(item.image) }
+    function cardUrl(item){ const url=new URL(location.href); url.search=''; url.hash=''; url.searchParams.set('card',item.id); return url.href }
     function createCard(item){
       const article = document.createElement('article');
       const photo = document.createElement('a'); photo.className='poster'; photo.href=posterUrl(item); photo.target='_blank'; photo.rel='noopener'; photo.title='打开高清原图';
@@ -69,8 +72,9 @@
       const actions=document.createElement('div'); actions.className='actions';
       const copy=document.createElement('button'); copy.type='button'; copy.textContent='复制文案'; copy.onclick=()=>copyCaption(item.caption,copy);
       const save=document.createElement('a'); save.href=posterUrl(item); save.download=item.image; save.textContent='保存海报';
+      const single=document.createElement('a'); single.href=cardUrl(item); single.textContent='单张分享页';
       const hint=document.createElement('div'); hint.className='hint'; hint.textContent='图片与文案同编号；点击图片可打开原图。';
-      actions.append(copy,save); details.append(id,caption); if(creditParts.length) details.append(credit); details.append(actions,hint); article.append(photo,details); return article;
+      actions.append(copy,save); if(new URL(location.href).searchParams.get('card')!==item.id) actions.append(single); details.append(id,caption); if(creditParts.length) details.append(credit); details.append(actions,hint); article.append(photo,details); return article;
     }
     async function copyCaption(value,button){
       let ok=false;
@@ -81,7 +85,23 @@
     function appendPage(){ const end=Math.min(shown+pageSize,filtered.length); const fragment=document.createDocumentFragment(); for(;shown<end;shown++)fragment.append(createCard(filtered[shown])); cards.append(fragment); more.style.display=shown<filtered.length?'block':'none' }
     function filterCards(){ const book=document.getElementById('book').value; const q=document.getElementById('search').value.trim(); filtered=all.filter(item=>(!book||item.group===book)&&(!q||(item.id+' '+item.quote+' '+item.caption).includes(q))); cards.replaceChildren(); shown=0; document.getElementById('count').textContent='找到 '+filtered.length+' 张'; appendPage() }
     more.onclick=appendPage; document.getElementById('book').onchange=filterCards; document.getElementById('search').oninput=filterCards;
-    fetch('发布总表.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{ all=data; document.getElementById('progress').textContent='已完成 '+all.length+' / 353 张，逐张验收后持续更新。';filterCards() }).catch(()=>{document.getElementById('progress').textContent='卡片暂时无法载入，请稍后刷新。'});
+    fetch('发布总表.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{
+      all=data;
+      const requested=new URL(location.href).searchParams.get('card');
+      if(requested){
+        const selected=all.find(item=>item.id===requested);
+        if(selected){
+          document.title=selected.id+' · 米杉金句卡片';
+          document.getElementById('progress').textContent='这张卡片的原图与提问可以直接保存和复制。';
+          document.querySelector('.tools').hidden=true;
+          const back=document.createElement('a'); back.className='back'; back.href='./'; back.textContent='返回全部卡片'; document.querySelector('header').append(back);
+          filtered=[selected]; shown=0; appendPage();
+          return;
+        }
+      }
+      document.getElementById('progress').textContent='已完成 '+all.length+' / 353 张，逐张验收后持续更新。';
+      filterCards();
+    }).catch(()=>{document.getElementById('progress').textContent='卡片暂时无法载入，请稍后刷新。'});
   </script>
 </body>
 </html>
