@@ -28,6 +28,20 @@
     "image_sha256": "fbb92804ace1a039ffc003fc6f0e511840af0819b13f09463b304fa50b9a966f"
   },
   {
+    "id": "由心咨询_004",
+    "group": "由心咨询",
+    "number": "004",
+    "image": "由心咨询_004.jpg",
+    "text": "由心咨询_004.txt",
+    "caption": "#由心咨询\n如果想陪伴别人找回力量，自己需要先与什么相连？",
+    "quote": "咨询就是镜射，咨询就是赋力。如果一个人与其自身内在的力量空间没有一个强有力的联结，他就不可能赋予旁人力量，这个联结是指与其更深的自我相连，与其本性相连。这只有在直面、拥抱、治疗其“内在小孩”——这个情绪不平衡的易感的内在空间之后，才会发展起来。",
+    "signature": "米杉《由心咨询》前言",
+    "photo": "https://commons.wikimedia.org/wiki/File:Baum_in_K%C3%A4rnten_037.jpg",
+    "photographer": "zause01",
+    "duplicate_of": "",
+    "image_sha256": "a9cd3c043019080af2f5c0547b49700307c4462398b2cf73a6cd295b65bbe190"
+  },
+  {
     "id": "由心咨询_005",
     "group": "由心咨询",
     "number": "005",
@@ -1243,6 +1257,20 @@
     "image_sha256": "c7783b97100b9c471de84a01df891e32eddf7a784c8a521561f30804132f9291"
   },
   {
+    "id": "由心咨询_111",
+    "group": "由心咨询",
+    "number": "111",
+    "image": "由心咨询_111.jpg",
+    "text": "由心咨询_111.txt",
+    "caption": "#由心咨询\n一个念头越抗拒越强，注意力还能转向哪里？\n\n摄影：Sadarama｜原图：https://commons.wikimedia.org/wiki/File:Seifenblase.jpg\n许可：CC BY 4.0 https://creativecommons.org/licenses/by/4.0/（照片已裁切、调光并延展原图散景）",
+    "quote": "注意力强化思维。围绕着某个想法的注意力给予想法能量，这是试图不想某事却不起作用的原因，因为与某个想法对抗就是给予其能量。媒体对负面事件的关注几乎不可能解决相关的任何问题，反而在不断强化问题。对于个体同样如此，对更好的思维模式和特质的关注将为更好的现实创造出条件。",
+    "signature": "米杉《由心咨询》第七章 对认知模式进行工作",
+    "photo": "https://commons.wikimedia.org/wiki/File:Seifenblase.jpg",
+    "photographer": "Sadarama",
+    "duplicate_of": "",
+    "image_sha256": "baf62a5794a4e17052392cc00f59c36a928baf6f2fc8672b659892a2fe0b6ca2"
+  },
+  {
     "id": "由心咨询_112",
     "group": "由心咨询",
     "number": "112",
@@ -1688,6 +1716,20 @@
     "photographer": "eberhard grossgasteiger",
     "duplicate_of": "",
     "image_sha256": "05067b6e8cceabac0cb8d0b555a522a297a4799d65a03c00962b320f35380401"
+  },
+  {
+    "id": "由心咨询_146",
+    "group": "由心咨询",
+    "number": "146",
+    "image": "由心咨询_146.jpg",
+    "text": "由心咨询_146.txt",
+    "caption": "#由心咨询\n梦把时间与空间缩成“此时此地”，想提醒我们进入哪里？\n\n摄影：Julian Herzog｜原图：https://commons.wikimedia.org/wiki/File:Bl%C3%A9riot_XI_Thulin_A_Mikael_Carlson_OTT_2013_10_silhouette.jpg\n许可：CC BY 4.0 https://creativecommons.org/licenses/by/4.0/（已缩放、调光并延展同片天空）\n待小扎发送",
+    "quote": "梦来自我们超越时间存在的那个维度，在那里时间并不存在。\n我们的思维稍微延伸一下就可以理解，有一种意识状态，“这里”和“每一处”是一回事，“现在”和“每一刻”也是一回事：我们整个宇宙也可以被看做一个点，看作此时此地。我们的梦来自我们内在这个存在的空间，就是那个超越时间和空间的点。",
+    "signature": "米杉《由心咨询》第九章 对梦工作",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bl%C3%A9riot_XI_Thulin_A_Mikael_Carlson_OTT_2013_10_silhouette.jpg",
+    "photographer": "Julian Herzog",
+    "duplicate_of": "",
+    "image_sha256": "deaa41166a55d2d2bec71501d20685836957925c355caa14704d183db6da98bb"
   },
   {
     "id": "由心咨询_147",
