@@ -585,6 +585,20 @@
     "image_sha256": "1f3aa343c50ec5714155a90124b67ffc397fbf6481754fe6fe3b749fbca7eb85"
   },
   {
+    "id": "由心咨询_054",
+    "group": "由心咨询",
+    "number": "054",
+    "image": "由心咨询_054.jpg",
+    "text": "由心咨询_054.txt",
+    "caption": "#由心咨询\n当你试图替别人做选择，双方为什么会变得无力？",
+    "quote": "当你不认可他人的选择，当你施加压力时，你就在剥夺别人的力量、动力和能量，你就不可能获得创造性的结果。你将只会在无力的挣扎中耗尽你自己的能量，因为你不可能真的为另一个人做选择。结果只会使双方都无力，两败俱伤。",
+    "signature": "米杉《由心咨询》第四章 做出选择：从受害意识到肩负责任",
+    "photo": "https://www.pexels.com/photo/lone-figure-in-dullstroom-landscape-at-sunset-39864214/",
+    "photographer": "Shaun Putter",
+    "duplicate_of": "",
+    "image_sha256": "afa95e1b1340c48b31cd4db053693a09725df9631fdf78bf52cae9113b2a5f22"
+  },
+  {
     "id": "由心咨询_055",
     "group": "由心咨询",
     "number": "055",
@@ -1723,13 +1737,13 @@
     "number": "157",
     "image": "由心咨询_157.jpg",
     "text": "由心咨询_157.txt",
-    "caption": "#由心咨询\n在陪别人探索梦之前，你会怎样先与自己的梦相遇？",
+    "caption": "#由心咨询\n陪别人探索梦之前，咨询师需要先熟悉谁的梦？",
     "quote": "咨询师在对来访者的梦进行工作之前，需要做的第一件事就是开始对自己的梦进行工作，熟悉、了解、倾听梦多传递的信息，梦工作坊肯定是对积累经验最有帮助的方式",
     "signature": "米杉《由心咨询》第九章 对梦工作",
-    "photo": "https://www.pexels.com/id-id/foto/bangunan-beton-coklat-di-bawah-langit-biru-4118917/",
-    "photographer": "Jeffrey Czum",
+    "photo": "https://commons.wikimedia.org/wiki/File:Rientro_al_tramonto.jpg",
+    "photographer": "Repuli",
     "duplicate_of": "",
-    "image_sha256": "265f3c438de004380a81880c55f85c285ee15d0a580936db96291188ce7977a9"
+    "image_sha256": "500d2aab62839d4cb1a8f02aadba57f0686e826df8bdb7e27bfdec64071a060e"
   },
   {
     "id": "由心咨询_158",
@@ -2026,6 +2040,20 @@
     "image_sha256": "3380e96715612f04077c5a1475ed62dcf340bd50181f229085a8a0552257a035"
   },
   {
+    "id": "由心咨询_186",
+    "group": "由心咨询",
+    "number": "186",
+    "image": "由心咨询_186.jpg",
+    "text": "由心咨询_186.txt",
+    "caption": "#由心咨询\n面对身体症状，真正的“敞开”要让什么转化？",
+    "quote": "在任何情况下，咨询师的角色都包括帮助来访者敞开面对身体症状的信息和潜在的问题。这个敞开面对并非指知性的理解或分析，而是释放思维和情绪能量并使其转化。只有这样，我们才可以肯定，生理机制可以被带回到完全平衡的状态，各方面的技能得到新生。",
+    "signature": "米杉《由心咨询》第十章身体语言：获取身体信号的讯息",
+    "photo": "https://commons.wikimedia.org/wiki/File:Heal_thy_life.jpg",
+    "photographer": "Tn.kuvat",
+    "duplicate_of": "",
+    "image_sha256": "ac6ae46213f4874d40bebefea1fdc2f96865d5b8b335ae3a50e8dff8abc52b67"
+  },
+  {
     "id": "由心咨询_187",
     "group": "由心咨询",
     "number": "187",
@@ -2192,6 +2220,20 @@
     "photographer": "Petr Slováček",
     "duplicate_of": "",
     "image_sha256": "46e7a913971fbb113302b77bc7dad65d9bd120fde0c8eac56fe63f13aeaf500c"
+  },
+  {
+    "id": "内在拥抱_005",
+    "group": "内在拥抱",
+    "number": "005",
+    "image": "内在拥抱_005.jpg",
+    "text": "内在拥抱_005.txt",
+    "caption": "#内在拥抱\n如果不只沿着一条直线解释生命，还可能看见什么？\n\n摄影：Anna.Massini｜原图：https://commons.wikimedia.org/wiki/File:Water_drops_on_glass_in_the_sun.jpg\n许可：CC BY 4.0 https://creativecommons.org/licenses/by/4.0/（原片经柔焦、调光及叠字）",
+    "quote": "超个人观点有所突破进入到科学的舞台上。它不是宗教或哲学，也不再是一个简单的信念。它是科学，在很多学术领域都获得了被认可的地位。它开启了一个完整的方法，一个非线性的整合的观念，为所有研究领域的进一步发展提供了重要的新的可能性。",
+    "signature": "米杉《内在父母与内在小孩的拥抱》前言",
+    "photo": "https://commons.wikimedia.org/wiki/File:Water_drops_on_glass_in_the_sun.jpg",
+    "photographer": "Anna.Massini",
+    "duplicate_of": "",
+    "image_sha256": "9f79315ffbb75e08f4c31517f663d59ff313045061e902e4511195e6b5fb6966"
   },
   {
     "id": "内在拥抱_006",
