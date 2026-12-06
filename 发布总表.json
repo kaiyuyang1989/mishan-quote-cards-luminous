@@ -140,6 +140,20 @@
     "image_sha256": "23315216d6f398dafb3ad5b4013992d0826765b0ace7fd25644ec82dcb54ad4c"
   },
   {
+    "id": "由心咨询_011",
+    "group": "由心咨询",
+    "number": "011",
+    "image": "由心咨询_011.jpg",
+    "text": "由心咨询_011.txt",
+    "caption": "#由心咨询\n当一段经历让你想抗拒，内在的哪一部分还能接住它？",
+    "quote": "盖伊写道：“本性远不止是一个概念。当你可以巧妙地走进它，它将具有巨大的临床价值与疗愈功效。本性是人类清晰、开放而非局限的那部分。本性与人格的区别，在于它固有的与宇宙万物的联结，它是纯粹的意识。因而，它也无须去努力建立什么。它是开放的内在空间，无内容的存在，没有任何的感受或想法，只是存在。”\n这意味着本心本性具有无条件接纳一切的能力，这也是平和、信任、信心的基本要求。",
+    "signature": "米杉《由心咨询》第一章扎根本性",
+    "photo": "https://www.flickr.com/photos/alaska_region/48959083028/",
+    "photographer": "Eric Castro",
+    "duplicate_of": "",
+    "image_sha256": "e73b2737c4c95ccc7bb2980f053f206739f2948c8b556654da1d425fbc4ef83f"
+  },
+  {
     "id": "由心咨询_012",
     "group": "由心咨询",
     "number": "012",
@@ -158,13 +172,13 @@
     "number": "013",
     "image": "由心咨询_013.jpg",
     "text": "由心咨询_013.txt",
-    "caption": "#由心咨询\n当你四处寻找答案，最容易忽略的那个地方在哪里？",
+    "caption": "#由心咨询\n当你四处寻找答案，最容易忽略的那个地方在哪里？\n\n摄影：Martinovmejl《Evening glow meadow》；原图：https://commons.wikimedia.org/wiki/File:Evening_glow_meadow.jpg；授权：CC BY-SA 4.0（本卡裁切、调光、加字，摄影部分同许可）https://creativecommons.org/licenses/by-sa/4.0/",
     "quote": "在这样一个状态中，与我们内在“更高的存在”相联结，敞开面对智慧与指引，面对直觉与正确的创造性行动。这是一片自由之地、力量之地，是无尽的关爱与信心的乐土，是完全活在当下的地方；没有时间，没有空间，一切都在“此时此地”。在本性中，你深知每一件事情都有其意义，所有的答案都在“内在”，当意识和行动与内在的存在一起时，每件事情都有其可能性。",
     "signature": "米杉《由心咨询》第一章扎根本性",
-    "photo": "https://www.pexels.com/photo/scenic-view-of-mountain-during-dawn-1881621/",
-    "photographer": "Miriam Espacio",
+    "photo": "https://commons.wikimedia.org/wiki/File:Evening_glow_meadow.jpg",
+    "photographer": "Martinovmejl",
     "duplicate_of": "",
-    "image_sha256": "2511f92682b0d669e439c22b17ea92d62f17343e214150ffdab8434093fa5ccc"
+    "image_sha256": "c3a72ffa27571abceff1bb34df0bf061baa5aad6129cad1e185b3c319f2c6ca2"
   },
   {
     "id": "由心咨询_014",

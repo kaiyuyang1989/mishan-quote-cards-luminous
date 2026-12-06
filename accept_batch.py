@@ -72,9 +72,9 @@ def validate_award(record: dict, ident: str) -> None:
 def split_caption_and_photo_credit(caption: str, record: dict, ident: str) -> tuple[str, bool]:
     """Keep the sharing question concise while preserving required CC BY credit."""
     question, separator, credit = caption.partition('\n\n')
-    if str(record.get('license', '')).strip().startswith('CC BY '):
+    if str(record.get('license', '')).strip().startswith(('CC BY ', 'CC BY-SA ')):
         if not separator or not credit:
-            raise ValueError(f'{ident}: CC BY photo needs a source and license note after the question')
+            raise ValueError(f'{ident}: CC BY or CC BY-SA photo needs a source and license note after the question')
         required = (record['photographer'], record['photo_url'], record['license_url'])
         if not all(piece in credit for piece in required):
             raise ValueError(f'{ident}: photo note needs photographer, original URL, and license URL')
