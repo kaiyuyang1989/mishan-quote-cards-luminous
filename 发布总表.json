@@ -1033,6 +1033,20 @@
     "image_sha256": "a5d27f9c4675174f1d77388a6d515b0bfb79a74dfaa63f9f3eec6e3cf3aff2b5"
   },
   {
+    "id": "由心咨询_085",
+    "group": "由心咨询",
+    "number": "085",
+    "image": "由心咨询_085.jpg",
+    "text": "由心咨询_085.txt",
+    "caption": "#由心咨询\n当强烈情绪出现，怎样站稳自己，让转变有机会开始？",
+    "quote": "不论情绪感受如何表现，没有什么情绪能量是不能面对和转化的。如果你的来访者感觉不安全，不用给他施压。但是，你自己不应对任何事情感到害怕，应牢牢地扎根于自身内在的自信。让你自己保持自信与勇气，让这些能量出来。这些都只是能量，以最平静的方式面对它们，就像接地的天线在输送转化能量。当没有了恐惧，转变就开始了。",
+    "signature": "米杉《由心咨询》第六章 对情绪能量进行工作：会见内在小孩",
+    "photo": "https://commons.wikimedia.org/wiki/File:1st_Place-Scenic-Chugach-SLS-010_(51615006133).jpg",
+    "photographer": "Sarah Schuh",
+    "duplicate_of": "",
+    "image_sha256": "c1bc3d4667e0443b65dbed9837e5afa4612f0781f4017167ebe9a0d7d8cf9123"
+  },
+  {
     "id": "由心咨询_086",
     "group": "由心咨询",
     "number": "086",
@@ -1199,6 +1213,20 @@
     "photographer": "Nico Marín",
     "duplicate_of": "",
     "image_sha256": "73a555467275fa4d0d7d1d26dbbc71a94e52b93c815a770f7219e05cc000afef"
+  },
+  {
+    "id": "由心咨询_098",
+    "group": "由心咨询",
+    "number": "098",
+    "image": "由心咨询_098.jpg",
+    "text": "由心咨询_098.txt",
+    "caption": "#由心咨询\n当外界反复印证你的旧看法，你可能在透过什么看它？",
+    "quote": "痛苦的经验让我们陷入狭隘的意识状态，导致负面的认知观念被强化。负面的认知方式不断强化负面的情绪和感受，因为它们就像有色眼镜一样，对我们看待事物的方式产生作用，对我们如何看待自身、看待他人产生作用。同样影响我们周围的现实，我们将会吸引外在环境，验证我们原本所认为的都是对的。",
+    "signature": "米杉《由心咨询》第七章 对认知模式进行工作",
+    "photo": "https://commons.wikimedia.org/wiki/File:Lacks_Creek_Management_Area_(54181987178).jpg",
+    "photographer": "Jennifer Wheeler, BLM",
+    "duplicate_of": "由心咨询_096",
+    "image_sha256": "87a14240294e160aab8fe717c3c163036c0fca5075575883b761e3e029f92044"
   },
   {
     "id": "由心咨询_099",
