@@ -58,7 +58,7 @@ def validate_award(record: dict, ident: str) -> None:
     if not page or not rank or not verification:
         raise ValueError(f'{ident}: missing work-level award page, result, or image match')
     original_rank = record.get('award_rank_original') or ''
-    disqualified_rank = r'(?i)shortlist|selected|finalist|top\s*\d+|入围|精选|未找到|无作品级|不标注'
+    disqualified_rank = r'(?i)shortlist|selected|finalist|honou?rable\s+mention|top\s*\d+|入围|精选|荣誉提名|未找到|无作品级|不标注'
     if any(re.search(disqualified_rank, str(value)) for value in (rank, original_rank)):
         raise ValueError(f'{ident}: selection or unknown award is not a prize')
     if re.search(r'(?i)top\s*\d+\s*winner', str(verification)):
