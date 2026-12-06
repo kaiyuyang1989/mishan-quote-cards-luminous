@@ -879,6 +879,20 @@
     "image_sha256": "9b44f824ea58b52d3cd8d932af3c70847ab1e43b7d9035e2314285475fd00cc4"
   },
   {
+    "id": "由心咨询_072",
+    "group": "由心咨询",
+    "number": "072",
+    "image": "由心咨询_072.jpg",
+    "text": "由心咨询_072.txt",
+    "caption": "#由心咨询\n如果身体是一艘船，你会如何让它知道要驶向哪里？",
+    "quote": "我们的身体像是一艘轮船，它需要船长强有力的指挥驶向平衡和谐。我们的器官和细胞与独立生命体一样，也需要引领。\n我们想要什么？我们要到哪里去？......面对你的身体，告诉你的身体，打消它的疑虑，让想象在你的身体里注入你想要的现实，完美的平衡和健康，让它知道“一切都很美好”，没有什么可害怕的，因为你在哪里......如果你可以做到，你将会感觉到活力与健康。",
+    "signature": "米杉《由心咨询》第五章 锚定资源：联结内在父母",
+    "photo": "https://commons.wikimedia.org/wiki/File:Point_Pinos%2C_California_Coastal_NM_-_Ben_Hoke_-_Landscape%2C_3rd_Place_%28tie%29_%2855685368707%29.jpg",
+    "photographer": "Ben Hoke, BLM California",
+    "duplicate_of": "",
+    "image_sha256": "da78d9120b085654e8890b6e223adcd19da0e29c104be24ca59e5ee501683ffb"
+  },
+  {
     "id": "由心咨询_073",
     "group": "由心咨询",
     "number": "073",
@@ -1283,6 +1297,20 @@
     "photographer": "Nicholas Sarro",
     "duplicate_of": "",
     "image_sha256": "0c4103130a19ace7a205835089ea08ddc019ece1e8870c2f253a738051d6e0a5"
+  },
+  {
+    "id": "由心咨询_103",
+    "group": "由心咨询",
+    "number": "103",
+    "image": "由心咨询_103.jpg",
+    "text": "由心咨询_103.txt",
+    "caption": "#由心咨询\n身体带你认出旧伤后，还要看清什么？\n\n摄影：Andrew Oltman《Galesville Dam at the Umpqua watershed》｜原图：https://www.flickr.com/photos/blmoregon/54349392240/\n许可：CC BY 2.0 https://creativecommons.org/licenses/by/2.0/（照片已调光、暖色及文字排版）",
+    "quote": "识别出记忆与回溯工作有关，倾听我们的过去，接受保持在我们内心世界庞大的图书馆中的讯息。与记忆联结的最佳方式是那些仍然活跃在我们体内的感受，我们的身体知道，我们的感受将把我们带回我们需要去的地方。一旦过去的创伤性事件被识别出来，最重要的是清楚地分辨出根植于那些创伤性体验中的思维模式和认知系统。",
+    "signature": "米杉《由心咨询》第七章 对认知模式进行工作",
+    "photo": "https://www.flickr.com/photos/blmoregon/54349392240/",
+    "photographer": "Andrew Oltman",
+    "duplicate_of": "",
+    "image_sha256": "cc1abb1699e272fabdbd628eeb216ef236c7efc3dab9f62e7911b1b93a88251c"
   },
   {
     "id": "由心咨询_104",
