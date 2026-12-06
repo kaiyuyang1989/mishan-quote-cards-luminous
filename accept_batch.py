@@ -72,9 +72,9 @@ def validate_award(record: dict, ident: str) -> None:
 def split_caption_and_photo_credit(caption: str, record: dict, ident: str) -> tuple[str, bool]:
     """Keep the sharing question concise while preserving required CC BY credit."""
     question, separator, credit = caption.partition('\n\n')
-    if str(record.get('license', '')).startswith('CC BY 4.0'):
+    if str(record.get('license', '')).strip().startswith('CC BY '):
         if not separator or not credit:
-            raise ValueError(f'{ident}: CC BY 4.0 photo needs a source and license note after the question')
+            raise ValueError(f'{ident}: CC BY photo needs a source and license note after the question')
         required = (record['photographer'], record['photo_url'], record['license_url'])
         if not all(piece in credit for piece in required):
             raise ValueError(f'{ident}: photo note needs photographer, original URL, and license URL')
@@ -135,7 +135,7 @@ def main():
         if not question.startswith('#' + baseline[ident]['group'] + '\n') or not question.endswith('？'):
             raise ValueError(f'{ident}: sharing question needs the matching book tag and a final question mark')
         if photo_credit and row.get('photo_credit_review') is not True:
-            raise ValueError(f'{ident}: CC BY 4.0 photo note needs a reviewed QA flag')
+            raise ValueError(f'{ident}: CC BY photo note needs a reviewed QA flag')
         if not all(row.get('qr_scans', {}).get(str(size)) for size in (1080, 720, 480)):
             raise ValueError(f'{ident}: QR evidence incomplete')
         contrast = row.get('contrast_p10', {})
