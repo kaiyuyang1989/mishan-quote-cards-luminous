@@ -13,7 +13,7 @@ import json
 import re
 import shutil
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 
 from PIL import Image
 import zxingcpp
@@ -36,7 +36,15 @@ def photo_key(url: str):
     """Match the same photo across localized pages and direct image URLs."""
     parsed = urlparse(url.strip())
     host = parsed.netloc.lower()
-    path = parsed.path.rstrip('/')
+    path = unquote(parsed.path.rstrip('/'))
+    if host.endswith('flickr.com'):
+        match = re.search(r'/photos/[^/]+/(\d{10,})(?:/|$)', path)
+        if match:
+            return 'flickr:' + match.group(1)
+    if host.endswith('wikimedia.org'):
+        match = re.search(r'\((\d{10,})\)\.(?:jpe?g|png)$', path, re.I)
+        if match:
+            return 'flickr:' + match.group(1)
     if host.endswith('pexels.com'):
         direct = re.search(r'/photos/(\d+)(?:/|$)', path)
         page = re.search(r'/(?:photo|foto)/(?:[^/]*-)?(\d{4,})$', path)
@@ -111,6 +119,7 @@ def main():
         raise ValueError('Photo source records must be keyed by card ID')
     checks = []
     batch_urls = set()
+    batch_hashes = set()
     for ident in args.ids:
         if ident not in baseline or ident not in qa_rows or ident not in sources:
             raise ValueError(f'{ident}: missing baseline, QA, or source record')
@@ -159,9 +168,16 @@ def main():
                      if other != ident and photo_key(data['photo_url']) == key]
         if colliding:
             raise ValueError(f'{ident}: photo source already used by {colliding}')
+        same_original = [other for other, data in current_sources.items()
+                         if other != ident and data.get('download_sha256') == record['download_sha256']]
+        if same_original:
+            raise ValueError(f'{ident}: identical original photo already used by {same_original}')
         if key in batch_urls:
             raise ValueError(f'{ident}: photo source repeated in this batch')
+        if record['download_sha256'] in batch_hashes:
+            raise ValueError(f'{ident}: identical original photo repeated in this batch')
         batch_urls.add(key)
+        batch_hashes.add(record['download_sha256'])
         v3_collision = [other for other, data in v3_photos.items()
                         if other != ident and photo_key(data['photo']) == key]
         if v3_collision:
@@ -169,8 +185,8 @@ def main():
         with Image.open(jpg) as img:
             if img.size != (1080, 1080) or img.format != 'JPEG':
                 raise ValueError(f'{ident}: expected 1080x1080 JPG')
-            for size in (1080, 720, 480):
-                check = img if size == 1080 else img.resize((size, size))
+            for size in (1080, 720, 480, 390):
+                check = img if size == 1080 else img.resize((size, size), Image.Resampling.LANCZOS)
                 if QR not in [code.text for code in zxingcpp.read_barcodes(check)]:
                     raise ValueError(f'{ident}: QR cannot be read at {size}px')
         previous = DELIVERY / '卡片' / jpg.name
