@@ -195,6 +195,20 @@
     "image_sha256": "693eb72e24a317dd76582eef004cef7a4b166f4be882fc61001ce1fd824a04f8"
   },
   {
+    "id": "由心咨询_015",
+    "group": "由心咨询",
+    "number": "015",
+    "image": "由心咨询_015.jpg",
+    "text": "由心咨询_015.txt",
+    "caption": "#由心咨询\n当一种感受反复出现，你怎样记得自己并不等于它？",
+    "quote": "不论我们正在经历什么，不论我们喜欢还是痛恨，这些都只是经历，是我们在生命特定时段的体验。即使我们好像觉察出自己有什么反复上演的模式，这些也并非就是我们所在。\n我们不是我们的感受，不是我们的想法，不是我们的身体，更不是我们的姓名、我们的过去、我们的历史、我们的各种角色、我们拥有或欠缺的技能......",
+    "signature": "米杉《由心咨询》第一章扎根本性",
+    "photo": "https://npgallery.nps.gov/AssetDetail/3b301dab-9226-435a-b156-8505630fd693",
+    "photographer": "Adam Trovao",
+    "duplicate_of": "",
+    "image_sha256": "f756c47c818df8d3ba947a43010317fbc8e8bc5835aa9586f2ee9e721eec2d72"
+  },
+  {
     "id": "由心咨询_016",
     "group": "由心咨询",
     "number": "016",
@@ -1675,6 +1689,20 @@
     "photographer": "Jyron Barclay",
     "duplicate_of": "",
     "image_sha256": "69865687901a143f5315937daa6cb36ed23ece4dc0683ddb32951f571d00a302"
+  },
+  {
+    "id": "由心咨询_123",
+    "group": "由心咨询",
+    "number": "123",
+    "image": "由心咨询_123.jpg",
+    "text": "由心咨询_123.txt",
+    "caption": "#由心咨询\n把需要与某个具体条件分开，会打开什么新的可能？\n\n摄影：Thiago Campi (Thiagomarcelcampi)《Parque estadual ilha do cardoso》；原图：https://commons.wikimedia.org/wiki/File:Parque_estadual_ilha_do_cardoso-THIAGO_CAMPI_02.jpg；授权：CC BY-SA 4.0（本卡裁切、调光、加字，摄影部分同许可）https://creativecommons.org/licenses/by-sa/4.0/",
+    "quote": "让我们澄清：需要是非特定性的。需要在得到任何具体实在的回应之前，与抽象的观察有关。当需要以具体特定的条件表达时，我们更可能是在表达期望或想要，认识到这些同样有帮助。更重要的是识别出它自身的需要，这留下满足需要的很多可能的方式。我们将在所有需要的背后进行探索，有一个基本需要包括所有：与本性融合的需要，回到那个所有需要都得到满足的内在空间。",
+    "signature": "米杉《由心咨询》第八章 设定目标",
+    "photo": "https://commons.wikimedia.org/wiki/File:Parque_estadual_ilha_do_cardoso-THIAGO_CAMPI_02.jpg",
+    "photographer": "Thiago Campi (Thiagomarcelcampi)",
+    "duplicate_of": "",
+    "image_sha256": "326eaab31999b1e15eab20d51c163c922446ea4bca041ffdc38a0a5b6c60bedd"
   },
   {
     "id": "由心咨询_124",
